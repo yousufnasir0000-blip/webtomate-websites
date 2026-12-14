@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>/* Set before first paint: gates the scroll-reveal CSS so a JS-less visitor
+  never sees a blank section, and applies the saved language to <html lang>
+  immediately rather than after main.js defers. */
+(function(){var d=document.documentElement;d.className=d.className.replace('no-js','js');
+try{var l=localStorage.getItem('nv_lang');if(l)d.lang=l;}catch(e){}})();</script>
+<title>Practice admin (demo) | Novara Dental Clinic</title>
+<meta name="description" content="Demo practice admin for Novara Dental: appointment requests and contact enquiries sent through the website, behind a staff sign-in.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://novara.webtomate.site/admin-dashboard.html">
+<meta name="theme-color" content="#121212">
+<meta name="author" content="Novara Dental Clinic">
+<meta name="geo.region" content="US-NY">
+<meta name="geo.placename" content="New York">
+<meta name="geo.position" content="40.7457;-73.9851">
+<meta name="ICBM" content="40.7457, -73.9851">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Novara Dental Clinic">
+<meta property="og:title" content="Practice admin (demo) | Novara Dental Clinic">
+<meta property="og:description" content="Demo practice admin for Novara Dental: appointment requests and contact enquiries sent through the website, behind a staff sign-in.">
+<meta property="og:url" content="https://novara.webtomate.site/admin-dashboard.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:title" content="Practice admin (demo) | Novara Dental Clinic">
+<meta name="twitter:description" content="Demo practice admin for Novara Dental: appointment requests and contact enquiries sent through the website, behind a staff sign-in.">
+<!-- iOS does not render SVG apple-touch-icons; pointing this at favicon.svg
+     produced a blank tile on "Add to Home Screen". PNG only. The browser-tab
+     icon above stays SVG, which every current browser handles. -->
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Fonts are self-hosted (static/fonts, @font-face in style.css). They are NOT
+     preloaded: with <link rel="preload" as="font"> Chrome never recorded a first
+     contentful paint on the homepage, which breaks Lighthouse and field metrics. -->
+<link rel="stylesheet" href="css/style.css?v=p2">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Dentist","LocalBusiness","MedicalBusiness"],"@id":"https://novara.webtomate.site/#organization","name":"Novara Dental Clinic","alternateName":"Novara Dental","description":"Premium family and cosmetic dental clinic in New York. Implants, orthodontics, whitening and 24/7 emergency dental care.","url":"https://novara.webtomate.site","logo":"https://novara.webtomate.site/img/logo.svg","image":"https://novara.webtomate.site/img/og-default.jpg","telephone":"+12125550134","email":"hello@novaradental.com","priceRange":"$$$","currenciesAccepted":"USD","paymentAccepted":"Cash, Credit Card, Insurance, CareCredit","address":{"@type":"PostalAddress","streetAddress":"123 Madison Avenue","addressLocality":"New York","addressRegion":"NY","postalCode":"10016","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":40.7457,"longitude":-73.9851},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"08:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday"],"opens":"08:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"09:00","closes":"16:00"}],"sameAs":["https://instagram.com/novaradental","https://facebook.com/novaradental","https://linkedin.com/company/novaradental","https://youtube.com/@novaradental"],"areaServed":[{"@type":"City","name":"New York"},{"@type":"City","name":"Brooklyn"},{"@type":"City","name":"Jersey City"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Dental Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Dental checkup and exam","url":"https://novara.webtomate.site/services/dental-checkup.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Teeth cleaning","url":"https://novara.webtomate.site/services/teeth-cleaning.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Dental fillings","url":"https://novara.webtomate.site/services/dental-fillings.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Tooth extractions","url":"https://novara.webtomate.site/services/tooth-extractions.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Root canal treatment","url":"https://novara.webtomate.site/services/root-canal-treatment.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Dental crowns","url":"https://novara.webtomate.site/services/dental-crowns.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Dental X-ray","url":"https://novara.webtomate.site/services/dental-x-ray.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Emergency dental care","url":"https://novara.webtomate.site/services/emergency-dental-care.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Braces and orthodontics","url":"https://novara.webtomate.site/services/braces.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Dental implants","url":"https://novara.webtomate.site/services/dental-implants.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Teeth whitening","url":"https://novara.webtomate.site/services/teeth-whitening.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Pediatric dentistry","url":"https://novara.webtomate.site/services/pediatric-dentistry.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Gum treatment","url":"https://novara.webtomate.site/services/gum-treatment.html"}},{"@type":"Offer","itemOffered":{"@type":"MedicalProcedure","name":"Wisdom teeth removal","url":"https://novara.webtomate.site/services/wisdom-teeth-removal.html"}}]}}</script>
+<link rel="icon" type="image/png" href="/demos/novara/favicon.png"><link rel="apple-touch-icon" href="/demos/novara/apple-touch-icon.png"><meta property="og:image" content="https://novara-dental-webtomate.pages.dev/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://novara-dental-webtomate.pages.dev/og-image.jpg"><link rel="stylesheet" href="/demos/novara/premium/elite.css?v=i5">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<header class="site-header site-header--minimal">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Novara Dental Clinic — home"><span class="brand__name">Novara</span> <span class="brand__sub">Dental Clinic</span></a>
+      <a class="link-arrow nav__back" href="index.html"><span data-i18n="acct.back">Back to the website</span> <span aria-hidden="true">&rarr;</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<h1 class="visually-hidden">Novara Dental practice admin (demo)</h1>
+
+<section class="section section--still acct" id="admin-gate" data-auth-pending>
+  <div class="container grid-12 acct__grid">
+    <div class="acct__intro">
+      <p class="eyebrow"><span data-i18n="admin.eyebrow">Practice admin</span> <span aria-hidden="true">·</span> <span data-i18n="acct.demo">Demo</span></p>
+      <h2 class="acct__h" data-i18n="admin.h">The front desk, behind a sign-in</h2>
+      <p class="acct__lead" data-i18n="admin.lead">For clinic staff: appointment requests and messages sent through this website.</p>
+      
+      <p class="acct__demo" data-i18n="acct.demoNote">Demo. This sign-in runs on a test database for the demonstration. Please do not enter real health information.</p>
+    </div>
+    <div class="acct__panel">
+      <noscript><p class="acct__msg acct__msg--err"><span data-i18n="acct.nojs">Signing in needs JavaScript. Please enable it, or call the clinic.</span> <a href="tel:+12125550134">(212) 555-0134</a></p></noscript>
+      
+<form id="admin-login-form" class="acct__form" novalidate>
+  <div class="acct__msg acct__msg--err" id="admin-login-error" role="alert" hidden><p id="admin-login-error-text"></p></div>
+  
+<label class="field acct__field" for="admin-email">
+  <span class="field__label" data-i18n="acct.email">Email</span>
+  <input class="input" type="email" id="admin-email" name="admin-email" autocomplete="username" required>
+  
+</label>
+  
+<label class="field acct__field" for="admin-password">
+  <span class="field__label" data-i18n="acct.password">Password</span>
+  <input class="input" type="password" id="admin-password" name="admin-password" autocomplete="current-password" required>
+  
+</label>
+  <button class="btn btn--primary btn--lg btn--block" type="submit" id="admin-login-submit" data-i18n="acct.signin">Sign in</button>
+</form>
+      <p class="acct__fine" data-i18n="acct.rls">Your records are private: only you and the clinic can see them.</p>
+      <p class="acct__fine"><a class="link-arrow" href="index.html"><span data-i18n="acct.back">Back to the website</span> <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<div id="admin-shell" hidden>
+<div class="acct-dash">
+  <aside class="acct-dash__side">
+    <p class="acct-dash__mark">Novara</p>
+    <p class="acct-dash__label"><span data-i18n="admin.side">Practice admin</span> <span aria-hidden="true">·</span> <span data-i18n="acct.demo">Demo</span></p>
+    
+<nav class="acct-dash__nav" aria-label="Sections">
+  <ol>
+    <li><a class="acct-dash__link" href="#overview"><span data-i18n="admin.overview">Overview</span></a></li><li><a class="acct-dash__link" href="#appointments"><span data-i18n="admin.appts">Appointment requests</span></a></li><li><a class="acct-dash__link" href="#enquiries"><span data-i18n="admin.enq">Contact enquiries</span></a></li>
+  </ol>
+</nav>
+    <div class="acct-dash__who">
+      <p class="acct-dash__label" data-i18n="acct.signedIn">Signed in as</p>
+      <p class="acct-dash__email" id="admin-whoami">—</p>
+      <p class="acct-dash__role" data-i18n="admin.role">Administrator</p>
+      <button class="btn btn--ghost-light btn--sm btn--block" type="button" id="admin-logout" data-i18n="acct.logout">Log out</button>
+      <a class="acct-dash__back" href="index.html"><span data-i18n="acct.back">Back to the website</span> <span aria-hidden="true">→</span></a>
+    </div>
+  </aside>
+  <div class="acct-dash__main">
+    <p class="acct__demo acct__demo--top" data-i18n="acct.demoNote">Demo. This sign-in runs on a test database for the demonstration. Please do not enter real health information.</p>
+    
+<div class="acct__msg acct__msg--warn" id="admin-rls-hint" hidden>
+  <p><strong>Both tables returned zero rows.</strong> If you expected data, the SELECT policies for
+  authenticated users may not be applied yet. Run the RLS SQL from the handover notes in the
+  Supabase SQL Editor, then refresh.</p>
+</div>
+
+<section id="overview" class="acct-dash__sec">
+  <div class="acct-dash__head">
+    <div>
+      <p class="eyebrow" data-i18n="admin.overview">Overview</p>
+      <h2 class="acct-dash__h" data-i18n="admin.desk">Front desk</h2>
+      <p class="acct-dash__sub" data-i18n="admin.deskSub">Requests and enquiries sent from the website, newest first.</p>
+    </div>
+    <button class="btn btn--outline btn--sm" type="button" id="admin-refresh" data-i18n="admin.refresh">Refresh</button>
+  </div>
+  <dl class="acct-kpis">
+    <div class="acct-kpis__item"><dt data-i18n="admin.k1">Appointment requests</dt><dd id="kpi-appts-total">—</dd></div><div class="acct-kpis__item"><dt data-i18n="admin.k2">Requests this month</dt><dd id="kpi-appts-month">—</dd></div><div class="acct-kpis__item"><dt data-i18n="admin.k3">Contact enquiries</dt><dd id="kpi-contacts-total">—</dd></div><div class="acct-kpis__item"><dt data-i18n="admin.k4">Most recent</dt><dd id="kpi-latest" class="acct-kpis__date">—</dd></div>
+  </dl>
+</section>
+
+<section id="appointments" class="acct-dash__sec">
+  <h3 class="acct-dash__h3" data-i18n="admin.appts">Appointment requests</h3>
+  <div class="table-wrap acct-table-wrap" tabindex="0" role="region" aria-label="Appointment requests">
+    <table class="data-table acct-table">
+      <thead><tr><th>Patient</th><th>Phone</th><th>Service</th><th>Preferred date</th><th>Status</th><th>Submitted</th></tr></thead>
+      <tbody id="admin-appointments-body">
+        <tr><td colspan="6" class="acct-table__empty">Loading…</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="enquiries" class="acct-dash__sec">
+  <h3 class="acct-dash__h3" data-i18n="admin.enq">Contact enquiries</h3>
+  <div class="table-wrap acct-table-wrap" tabindex="0" role="region" aria-label="Contact enquiries">
+    <table class="data-table acct-table">
+      <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Message</th><th>Submitted</th></tr></thead>
+      <tbody id="admin-contacts-body">
+        <tr><td colspan="5" class="acct-table__empty">Loading…</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+  </div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div class="footer__col footer__brand">
+        <a class="brand" href="index.html"><span class="brand__name">Novara</span> <span class="brand__sub">Dental Clinic</span></a>
+        <p data-i18n="footer.blurb">Cosmetic, implant and family dentistry on Madison Avenue, New York.</p>
+        <ul class="footer__follow">
+          <li><a href="https://instagram.com/novaradental" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://facebook.com/novaradental" rel="noopener" target="_blank">Facebook</a></li><li><a href="https://linkedin.com/company/novaradental" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="https://youtube.com/@novaradental" rel="noopener" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--explore">
+        <h3 class="footer__col-title" data-i18n="footer.explore">Explore</h3>
+        <ul><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="team.html" data-i18n="nav.doctors">Our doctors</a></li><li><a href="testimonials.html" data-i18n="nav.testimonials">Testimonials</a></li><li><a href="blog.html" data-i18n="nav.journal">Journal</a></li><li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li><li><a href="contact.html" data-i18n="nav.contact">Contact</a></li><li><a href="smile-gallery.html" data-i18n="nav.results">Results</a></li><li><a href="plan-your-smile.html" data-i18n="nav.plan">Plan your smile</a></li><li><a href="book-appointment.html" data-i18n="nav.book">Book a visit</a></li></ul>
+      </div>
+
+      <div class="footer__col footer__col--treat">
+        <h3 class="footer__col-title" data-i18n="nav.treatments">Treatments</h3>
+        <ul><li><a href="services/dental-checkup.html" data-i18n="svc.dental-checkup">Dental checkup and exam</a></li><li><a href="services/teeth-cleaning.html" data-i18n="svc.teeth-cleaning">Teeth cleaning</a></li><li><a href="services/dental-fillings.html" data-i18n="svc.dental-fillings">Dental fillings</a></li><li><a href="services/tooth-extractions.html" data-i18n="svc.tooth-extractions">Tooth extractions</a></li><li><a href="services/root-canal-treatment.html" data-i18n="svc.root-canal-treatment">Root canal treatment</a></li><li><a href="services/dental-crowns.html" data-i18n="svc.dental-crowns">Dental crowns</a></li><li><a href="services.html" data-i18n="mega.allServices">All 14 treatments</a></li></ul>
+      </div>
+
+      <div class="footer__col footer__col--contact">
+        <h3 class="footer__col-title" data-i18n="nav.contact">Contact</h3>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=123%20Madison%20Avenue%2C%20New%20York%2C%20NY%2010016" rel="noopener" target="_blank">123 Madison Avenue<br>New York, NY 10016</a></li>
+          <li><a href="tel:+12125550134">(212) 555-0134</a></li>
+          <li><a href="mailto:hello@novaradental.com">hello@novaradental.com</a></li>
+        </ul>
+        <h3 class="footer__col-title footer__col-title--sub" data-i18n="footer.hours">Opening hours</h3>
+        <dl class="footer__hours">
+          <div><dt data-i18n="hours.monThu">Monday – Thursday</dt><dd>8:00 AM – 7:00 PM</dd></div><div><dt data-i18n="hours.friday">Friday</dt><dd>8:00 AM – 5:00 PM</dd></div><div><dt data-i18n="hours.saturday">Saturday</dt><dd>9:00 AM – 4:00 PM</dd></div><div><dt data-i18n="hours.sunday">Sunday</dt><dd data-i18n="hours.closed">Closed</dd></div>
+        </dl>
+        <p class="footer__emergency"><span data-i18n="footer.emergency">Emergency 24/7:</span> <a href="tel:+12125550199">(212) 555-0199</a></p>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span data-year>2026</span> Novara Dental Clinic. <span data-i18n="footer.rights">All rights reserved. Dummy demo content.</span></p>
+      <nav aria-label="Legal">
+        <a href="privacy-policy.html" data-i18n="legal.privacy">Privacy policy</a><a href="terms.html" data-i18n="legal.terms">Terms and conditions</a><a href="patient-portal.html" data-i18n="legal.portal">Patient Portal</a><a href="admin-dashboard.html" data-i18n="legal.admin">Admin</a>
+        <a href="sitemap.html" data-i18n="legal.sitemap">Sitemap</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox__close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <div class="lightbox__box" id="lightbox-content"></div>
+</div>
+<!-- Deferred scripts execute in document order, so the CDN bundle is guaranteed
+     to be parsed before supabase-client.js reads window.supabase, and the client
+     handle exists before main.js uses it. -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="js/supabase-client.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/admin-auth.js" defer></script>
+<script src="wt-forms.js" data-site="novara" defer></script>
+<script src="wt-fab.js?v=d4" data-site="novara" defer></script>
+<script src="/demos/novara/premium/elite.js?v=e1" defer></script>
+<script src="wt-mobilefix.js?v=2" defer></script>
+</body>
+</html>

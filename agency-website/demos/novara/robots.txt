@@ -1,0 +1,5 @@
+# Novara Dental Clinic
+User-agent: *
+Allow: /
+
+Sitemap: https://novara.webtomate.site/sitemap.xml

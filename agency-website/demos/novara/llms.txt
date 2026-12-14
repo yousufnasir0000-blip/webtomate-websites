@@ -1,0 +1,11 @@
+# Novara Dental Clinic
+> Cosmetic, implant and family dentistry at 123 Madison Avenue, New York, NY 10016. Five specialists, evening and Saturday hours, in-network with 30+ PPO plans, emergency line answered 24 hours. Phone (212) 555-0134.
+
+## Key pages
+- [Treatments](services.html): 14 treatments with fees from, e.g. implants from $3,200, crowns from $1,150, whitening from $295
+- [Book a visit](book-appointment.html)
+- [New patient forms](new-patient-forms.html)
+- [Plan your smile estimate](plan-your-smile.html)
+- [Membership plan](index.html#membership): Novara Care, $29 per month for patients without insurance
+- [FAQ](faq.html)
+- [Contact](contact.html)

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140" role="img" aria-label="Novara Dental Clinic">
+  <title>Novara Dental Clinic</title>
+  <rect width="560" height="140" fill="#FFFFFF"/>
+  <g transform="translate(24 22) scale(2)">
+    <rect width="48" height="48" rx="14" fill="#1F4D40"/>
+    <path d="M24 12.5c-2.5-2-4.7-2.8-6.9-2.8-3.9 0-6.2 3-6.2 7.4 0 3.4.9 5 2 8.5.9 3 1.1 5.5 1.5 7.6.5 2.2 1.4 3 2.8 3 2.3 0 2.8-2.6 3.5-6.1.6-2.6 1.1-4 3.3-4s2.7 1.4 3.3 4c.7 3.5 1.2 6.1 3.5 6.1 1.4 0 2.3-.8 2.8-3 .4-2.1.6-4.6 1.5-7.6 1.1-3.5 2-5.1 2-8.5 0-4.4-2.3-7.4-6.2-7.4-2.2 0-4.4.8-6.9 2.8Z" fill="#F8F7F4"/>
+    <circle cx="34" cy="15" r="3.5" fill="#CBAE6E"/>
+  </g>
+  <text x="152" y="76" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="52" font-weight="700" fill="#1F4D40" letter-spacing="-0.5">Novara</text>
+  <text x="155" y="104" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7C6226" letter-spacing="4.6">DENTAL CLINIC</text>
+</svg>
