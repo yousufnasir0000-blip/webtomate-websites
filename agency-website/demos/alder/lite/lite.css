@@ -1,0 +1,14 @@
+/* Webtomate dental lite layer v1 — focus, cookie notice, scroll progress, motion helpers */
+:focus-visible{outline:2px solid var(--wl-accent,#12857b)!important;outline-offset:3px!important}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+.wl-progress{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--wl-accent,#12857b);z-index:9999;pointer-events:none}
+.wl-cookie{position:fixed;left:16px;bottom:16px;z-index:9990;max-width:300px;background:#fff;color:#1d2a27;border:1px solid rgba(0,0,0,.1);border-radius:12px;padding:14px 16px;box-shadow:0 24px 60px -24px rgba(0,0,0,.35);font-size:.8rem;line-height:1.5;transform:translateY(140%);transition:transform .6s cubic-bezier(.2,.75,.15,1)}
+.wl-cookie.show{transform:none}.wl-cookie p{margin:0 0 10px}.wl-cookie a{color:inherit}
+.wl-cookie div{display:flex;gap:8px}
+.wl-cookie button{font:inherit;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;padding:.5rem .85rem;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;border-radius:999px}
+.wl-cookie button.wl-ok{background:var(--wl-accent,#1d2a27);border-color:var(--wl-accent,#1d2a27);color:#fff}
+@media(max-width:700px){.wl-cookie{left:10px;right:10px;max-width:none;bottom:84px;display:flex;gap:12px;align-items:center;padding:12px 14px}.wl-cookie p{margin:0;font-size:.72rem}.wl-cookie div{flex-direction:column;gap:6px}}
+.wl-rise{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.75,.15,1),transform .9s cubic-bezier(.2,.75,.15,1)}
+.wl-rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.wl-rise{opacity:1;transform:none;transition:none}}
+@media(max-width:700px){.wl-cookie p{flex:1;min-width:0}.wl-cookie div{flex-shrink:0}.wl-cookie button{padding:.4rem .7rem;font-size:.66rem;white-space:nowrap}}
