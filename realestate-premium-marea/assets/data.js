@@ -1,0 +1,50 @@
+/* MAREA Estates — sample waterfront estates for the demonstration site. Brand, homes, prices and people are fictional.
+   When Supabase is reachable, assets/marea.js replaces these with the live listings from the re_listings table. */
+window.MAREA = {
+  homes: [
+    {id:"lagoon-house",n:"Lagoon House",d:"Jumeirah Bay",t:"Mansion",s:"Ready",tag:"Signature",p:142000000,b:7,ba:9,a:19800,plot:24500,y:2025,v:"Lagoon and skyline",park:8,img:["lakenight","grand","suite","poolchairs"],
+     desc:"A long, low mansion on the inner lagoon of Jumeirah Bay, its living rooms opening straight onto the water. Lit from within at dusk, it reflects across the bay like a lantern.",
+     f:["Private lagoon frontage","Berth for a 30 m yacht","Double-height salon","Wellness floor with hammam","Cinema and wine gallery","Eight-car gallery"],x:47,yy:30,feat:1},
+    {id:"harbour-light",n:"Harbour Light Villa",d:"Palm Jumeirah",t:"Villa",s:"Ready",tag:"Beachfront",p:68500000,b:6,ba:7,a:12400,plot:15600,y:2024,v:"Atlantis and the Gulf",park:5,img:["waterhouse","livingm","suite","nightpool"],
+     desc:"A beachfront villa on the fronds of the Palm with its own jetty, warm limestone floors and a terrace that catches the last light over the Gulf.",
+     f:["Private beach and jetty","Infinity pool","Sky lounge","Chef's kitchen","Staff wing","Five-car garage"],x:23,yy:41,feat:1},
+    {id:"marina-crown",n:"The Marina Crown",d:"Dubai Harbour",t:"Penthouse",s:"Ready",tag:"Penthouse",p:56000000,b:5,ba:6,a:9700,plot:0,y:2025,v:"Superyacht marina",park:4,img:["pavilion","nightboat","grand","stair","rooftop"],
+     desc:"A full-floor penthouse above Dubai Harbour's superyacht marina, with a wraparound terrace, a private pool deck and a lift that opens into the hallway.",
+     f:["Private lift","Wraparound terrace","Rooftop pool deck","Marina berth on request","Concierge","Four parking bays"],x:19,yy:55,feat:1},
+    {id:"blue-pavilion",n:"Blue Pavilion",d:"Bluewaters Island",t:"Villa",s:"Ready",tag:"Island",p:39800000,b:5,ba:6,a:8800,plot:9100,y:2023,v:"Ain Dubai and the sea",park:3,img:["villa-sky","nightpool","livingm","poolchairs","suite"],
+     desc:"A glass-and-stone pavilion around a lit pool, minutes from the island promenade. Every bedroom opens onto the water garden.",
+     f:["Lit infinity pool","Water garden","Outdoor cinema","Island promenade","Smart home","Three-car garage"],x:15,yy:49,feat:1},
+    {id:"palm-night-estate",n:"Palm Night Estate",d:"Palm Jumeirah",t:"Mansion",s:"Ready",tag:"Trophy",p:118000000,b:8,ba:10,a:22600,plot:27000,y:2022,v:"Sunset over the Gulf",park:8,img:["palmnight","grand","stair","poolchairs"],
+     desc:"A classical mansion behind a wall of royal palms, with a ballroom, two pools and a guest house large enough for a second family.",
+     f:["Ballroom","Two pools","Guest house","Spa and gym","Private beach","Eight-car garage"],x:26,yy:38,feat:1},
+    {id:"creek-residence",n:"Creek Residence",d:"Dubai Creek Harbour",t:"Penthouse",s:"Off-plan",tag:"Off-plan",p:24500000,b:4,ba:5,a:6200,plot:0,y:2028,v:"Creek and Downtown skyline",park:3,img:["villa-bodrum","rooftop","livingm","suite","stair"],
+     desc:"A sky residence on the creek with a rooftop garden terrace and views across the water to Downtown. Completion 2028 with a 60/40 payment plan.",
+     f:["Rooftop garden","Skyline views","Payment plan 60/40","Club and spa","Marina promenade","Three parking bays"],x:82,yy:21,feat:0},
+    {id:"pearl-villa",n:"Pearl Villa",d:"Pearl Jumeirah",t:"Villa",s:"Off-plan",tag:"Off-plan",p:46000000,b:6,ba:7,a:10900,plot:12000,y:2027,v:"Open sea",park:4,img:["villa-court","walkway","poolhouse","suite","livingm"],
+     desc:"A white, minimal villa on Pearl Jumeirah's beachfront, built around a central courtyard and a long reflecting pool.",
+     f:["Reflecting pool","Central courtyard","Beach access","Gym and sauna","Smart home","Four-car garage"],x:54,yy:25,feat:0},
+    {id:"lake-view-house",n:"Lake View House",d:"Emirates Hills",t:"Villa",s:"Ready",tag:"Golf",p:52000000,b:6,ba:8,a:13800,plot:21000,y:2021,v:"Lake and fairway",park:6,img:["villa-glass","poolhouse","grand","suite","poolchairs"],
+     desc:"A contemporary villa on the lake at Emirates Hills, with a pool terrace that steps down to the water and the fairway beyond.",
+     f:["Lake frontage","Pool terrace","Library","Wine room","Staff quarters","Six-car garage"],x:27,yy:72,feat:0},
+    {id:"garden-pavilion",n:"Garden Pavilion",d:"Al Barari",t:"Villa",s:"Ready",tag:"Garden",p:31500000,b:5,ba:6,a:9200,plot:16500,y:2022,v:"Botanical gardens",park:4,img:["villa-lawn","poolchairs","livingm","suite","walkway"],
+     desc:"A pavilion set in water gardens, with a shaded loggia for evenings, a lap pool and a separate guest suite.",
+     f:["Shaded loggia","Lap pool","Guest suite","Water gardens","Family kitchen","Four-car garage"],x:60,yy:74,feat:0},
+    {id:"yacht-club-duplex",n:"Yacht Club Duplex",d:"Dubai Harbour",t:"Penthouse",s:"Ready",tag:"Marina",p:28900000,b:4,ba:5,a:5400,plot:0,y:2024,v:"Marina and the Palm",park:2,img:["yacht","rooftop","stair","suite"],
+     desc:"A duplex above the yacht club with a terrace that looks straight down onto the berths and across to the Palm.",
+     f:["Duplex with stair","Marina terrace","Yacht club membership","Concierge","Gym and spa","Two parking bays"],x:21,yy:57,feat:0},
+    {id:"island-mansion",n:"Island Mansion",d:"Jumeirah Bay",t:"Mansion",s:"Ready",tag:"Island",p:165000000,b:9,ba:11,a:25500,plot:31000,y:2026,v:"Open sea and skyline",park:10,img:["villa-pool","yachthome","grand","suite","nightpool"],
+     desc:"One of the largest homes on the island, with a deep-water berth, a 45-metre pool and a separate staff and guest house.",
+     f:["Deep-water berth","45 m pool","Guest and staff house","Ballroom","Spa floor","Ten-car gallery"],x:49,yy:27,feat:1},
+    {id:"canal-townhouse",n:"Canal Townhouse",d:"Dubai Creek Harbour",t:"Townhouse",s:"Off-plan",tag:"Family",p:9800000,b:4,ba:5,a:4300,plot:2600,y:2027,v:"Canal and park",park:2,img:["villa-entry","walkway","livingm","suite","poolhouse"],
+     desc:"A four-bedroom canal townhouse with a private garden, a roof terrace and the creek promenade at the end of the street.",
+     f:["Private garden","Roof terrace","Canal views","Community pool","Study","Two parking bays"],x:80,yy:24,feat:0}
+  ],
+  districts:["Jumeirah Bay","Palm Jumeirah","Dubai Harbour","Bluewaters Island","Pearl Jumeirah","Dubai Creek Harbour","Emirates Hills","Al Barari"],
+  rates:{AED:1,USD:1/3.6725,GBP:1/4.65,EUR:1/3.95},
+  sym:{AED:"AED ",USD:"$",GBP:"£",EUR:"€"},
+  cur:(()=>{try{return JSON.parse(localStorage.getItem("marea-cur")||'"AED"')}catch(e){return "AED"}})(),
+  aed(n){const c=this.cur,v=Math.round(n*this.rates[c]);return this.sym[c]+v.toLocaleString("en-US")},
+  short(n){const c=this.cur,v=n*this.rates[c];return this.sym[c]+(v>=1e6?(v/1e6).toFixed(v%1e6&&v<1e8?1:0).replace(/\.0$/,"")+"M":Math.round(v).toLocaleString("en-US"))}
+};
+/* listings saved by the last visit from the live database (kept in sync by marea.js) */
+try{const live=JSON.parse(localStorage.getItem("marea-live")||"null");if(Array.isArray(live)&&live.length&&live.every(h=>h&&h.id&&h.img))MAREA.homes=live}catch(e){}
