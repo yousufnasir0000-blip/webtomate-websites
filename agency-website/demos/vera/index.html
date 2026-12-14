@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VÉRA — Modern Clothing, Made to Be Lived In</title>
+<meta name="description" content="VÉRA makes premium T-shirts: Supima essentials, slub tees and heavyweight boxy tees, knit slowly and made to last. Free shipping over $150, 30-day returns.">
+<meta property="og:title" content="VÉRA — Modern Clothing">
+<meta property="og:description" content="Premium T-shirts, knit slowly and made to last.">
+<meta property="og:image" content="img/l/c46.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23141210%27/%3E%3Ctext x=%2732%27 y=%2746%27 font-family=%27Arial Black,Arial%27 font-weight=%27900%27 font-size=%2738%27 fill=%27%23F3EFE8%27 text-anchor=%27middle%27%3EV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F3EFE8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/l/c46.webp">
+<link rel="stylesheet" href="css/app.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"VÉRA","description":"Premium T-shirt label — essentials, slub and heavyweight tees.","priceRange":"$$$"}</script>
+<style id="vera-fix-v1">#dyeAdd{position:relative;z-index:3}</style>
+<style id="vera-fix-v2">.wt-lx:not(.fx){color:inherit!important}.wt-lx:not(.fx)>.wt-lb{color:inherit!important;background:transparent!important;border-color:color-mix(in srgb,currentColor 30%,transparent)!important}</style>
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-word"><span>V</span><span>É</span><span>R</span><span>A</span></div>
+  <div class="loader-count"><span id="lc">0</span>%</div>
+  <div class="loader-panel lp1"></div><div class="loader-panel lp2"></div>
+</div>
+
+<!-- Page transition -->
+<div class="pt" aria-hidden="true"><div class="pt-a"></div><div class="pt-b"><span>VÉRA</span></div></div>
+
+<!-- Cursor -->
+<div class="cur" aria-hidden="true"><div class="cur-dot"></div><div class="cur-ring"><span></span></div></div>
+
+<!-- Announcement -->
+<div class="announce"><div class="announce-track">
+  <span>Free shipping over $150</span><span>30-day free returns</span><span>New: garment-dyed colours</span><span>Members get 10% off the first order</span>
+  <span>Free shipping over $150</span><span>30-day free returns</span><span>New: garment-dyed colours</span><span>Members get 10% off the first order</span>
+</div></div>
+
+<header class="nav" id="nav">
+  <nav class="nav-l">
+    <a href="#/shop?cat=essential" data-link>Essentials</a>
+    <a href="#/shop?cat=heavy" data-link>Heavyweight</a>
+    <a href="#/shop" data-link>Shop all</a>
+    <a href="#/lookbook" data-link>Lookbook</a>
+  </nav>
+  <a href="#/" class="logo" data-link aria-label="VÉRA home">VÉRA</a>
+  <div class="nav-r">
+    <select id="cur" class="cur-sel" aria-label="Currency">
+      <option value="USD">USD $</option><option value="GBP">GBP £</option><option value="EUR">EUR €</option>
+    </select>
+    <button class="ic" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button class="ic" id="themeBtn" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <a href="#/wishlist" class="ic" data-link aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><i class="badge" id="wishCount">0</i></a>
+    <button class="ic" id="bagBtn" aria-label="Bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i class="badge" id="bagCount">0</i></button>
+    <button class="ic burger" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mmenu" id="mmenu">
+  <a href="#/" data-link>Home</a><a href="#/shop?cat=essential" data-link>Essentials</a><a href="#/shop?cat=heavy" data-link>Heavyweight</a>
+  <a href="#/shop" data-link>Shop all</a><a href="#/lookbook" data-link>Lookbook</a><a href="#/about" data-link>About</a><a href="#/contact" data-link>Contact</a>
+</div>
+
+<main id="app"></main>
+
+<footer class="foot" id="foot">
+  <div class="foot-news">
+    <div>
+      <h3>Get 10% off<br><em>your first order.</em></h3>
+      <p>New drops, restocks and private sales. No spam, ever.</p>
+    </div>
+    <form class="news-form" id="newsForm"><input type="email" required placeholder="Your email address" aria-label="Email"><button class="btn">Subscribe</button></form>
+  </div>
+  <div class="foot-cols">
+    <div><h4>Shop</h4><a href="#/shop?cat=essential" data-link>Essential Crew</a><a href="#/shop?cat=heather" data-link>Slub Tees</a><a href="#/shop?cat=heavy" data-link>Heavyweight</a><a href="#/shop" data-link>All products</a></div>
+    <div><h4>VÉRA</h4><a href="#/about" data-link>Our story</a><a href="#/lookbook" data-link>Lookbook</a><a href="#/contact" data-link>Contact</a><a href="#/wishlist" data-link>Wishlist</a></div>
+    <div><h4>Help</h4><a href="#/contact" data-link>Shipping & returns</a><a href="#/contact" data-link>Size guide</a><a href="#/contact" data-link>FAQ</a></div>
+    <div><h4>Studio</h4><p>Open Mon–Sat, 10–7<br>hello@vera-studio.com</p></div>
+  </div>
+  <div class="foot-word" aria-hidden="true"><span>V</span><span>É</span><span>R</span><span>A</span></div>
+  <div class="foot-base"><span>© 2026 VÉRA Studio. Demo store.</span><span>Photography: Unsplash contributors</span></div>
+</footer>
+
+<!-- Bag drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+  <div class="drawer-h"><h3>Your bag <sup id="bagN">0</sup></h3><button class="ic" id="bagClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="ship"><p id="shipMsg"></p><div class="ship-bar"><i id="shipBar"></i></div></div>
+  <div class="drawer-items" id="bagItems"></div>
+  <div class="drawer-f">
+    <div class="row"><span>Subtotal</span><b id="bagSub"></b></div>
+    <a href="#/checkout" class="btn btn-full" data-link id="toCheckout">Checkout</a>
+    <p class="muted">Taxes and shipping calculated at checkout.</p>
+  </div>
+</aside>
+
+<!-- Search -->
+<div class="search" id="search">
+  <div class="search-in"><input id="sq" placeholder="Search tees, colours, fits…" aria-label="Search products"><button class="ic" id="searchClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="search-res" id="sres"></div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal"><div class="modal-box"><button class="ic modal-x" id="modalX" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="modalBody"></div></div></div>
+
+<div class="toast" id="toast"></div>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg></a>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/Flip.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js?v=e1"></script>
+<script data-mb="14" src="wt-tools.js?v=t5" data-mount="#searchBtn" data-mobile="float" data-langs="en,es,fr" defer></script>
+<script src="wt-forms.js" data-site="vera" defer></script>
+<script src="wt-fab.js?v=ud1208" data-site="vera" defer></script>
+</body>
+</html>
