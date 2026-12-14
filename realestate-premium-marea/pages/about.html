@@ -1,0 +1,81 @@
+<!-- title: About Marea Residences -->
+<!-- desc: Marea is a private real estate advisory in Dubai, representing a small number of exceptional residences since 2008. -->
+<!-- page: about -->
+<!-- bodycls: over -->
+<<CSS>>
+.ahero{position:relative;height:100svh;min-height:600px;overflow:hidden;color:#f3ece1}
+.ahero img{position:absolute;inset:0;transform-origin:50% 60%}
+.ahero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,12,26,.5),rgba(4,12,26,.1) 40%,rgba(4,12,26,.85))}
+.ahero .in{position:absolute;z-index:2;left:max(4vw,16px);right:max(4vw,16px);bottom:clamp(30px,6vh,70px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:end}
+.ahero h1{font-size:clamp(60px,10vw,170px);line-height:.92}
+.ahero .cop{background:none;color:#ecd3a0;-webkit-text-fill-color:#ecd3a0}
+@media(max-width:760px){.ahero .in{grid-template-columns:1fr}}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:center}
+.story figure{aspect-ratio:4/5;overflow:hidden;border-radius:6px}
+.story p+p{margin-top:16px}
+@media(max-width:760px){.story{grid-template-columns:1fr}}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.vals div{padding:28px 20px 28px 0;border-right:1px solid var(--line)}.vals div:not(:first-child){padding-left:20px}.vals div:last-child{border-right:0}
+.vals h3{font-family:var(--serif);font-weight:300;font-size:34px;margin:14px 0 8px}
+@media(max-width:860px){.vals{grid-template-columns:1fr 1fr}.vals div:nth-child(2){border-right:0}.vals div:nth-child(3){padding-left:0}.vals div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.tl{position:relative;display:grid;gap:0;border-left:1px solid var(--line2);margin-left:10px}
+.tl .it{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;padding:26px 0 26px 30px;position:relative}
+.tl .it::before{content:"";position:absolute;left:-6px;top:36px;width:11px;height:11px;border-radius:50%;background:var(--cop)}
+.tl .yr{font-weight:200;font-size:clamp(34px,3.6vw,54px);line-height:1}
+.tl h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-bottom:6px}
+.tl .fill{position:absolute;left:-1px;top:0;width:1px;height:100%;background:var(--cop);transform-origin:top;transform:scaleY(0)}
+@media(max-width:600px){.tl .it{grid-template-columns:1fr;gap:6px}}
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.team article{border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--bg2);display:grid;gap:12px}
+.team .av{width:72px;height:72px;border-radius:50%;background:var(--cop);color:var(--on);display:grid;place-items:center;font-family:var(--serif);font-size:28px}
+.team h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1}
+@media(max-width:960px){.team{grid-template-columns:1fr 1fr}}@media(max-width:520px){.team{grid-template-columns:1fr}}
+<<BODY>>
+<section class="ahero">
+  <img src="img/palmnight.webp" alt="Waterfront mansion behind royal palms at night" id="aimg">
+  <div class="in"><h1 class="ser" data-split="now"><span class="ln"><span>Fewer homes,</span></span><span class="ln"><span class="cop">more care</span></span></h1><p style="max-width:40ch;color:#d6d9e0">A private advisory founded in Dubai in 2012. We represent around forty residences at a time and know each one by the way the evening light falls across its floors.</p></div>
+</section>
+<section class="sec wrap">
+  <div class="story">
+    <div><p class="eyebrow" style="margin-bottom:18px">Our story</p><h2 class="ser" data-split style="font-size:clamp(44px,5.6vw,92px);margin-bottom:28px"><span class="ln"><span>An advisory, not</span></span><span class="ln"><span>a brokerage</span></span></h2>
+      <p data-lines style="font-size:18px;max-width:52ch">Marea began with one villa on the Palm and a promise to its owner: no public listing until we had found the right buyer privately. That way of working has not changed.</p>
+      <p data-lines style="font-size:18px;max-width:52ch;color:var(--mute)">Today a team of twelve advisers covers eight districts, from Emirates Hills to Jumeirah Bay, for families and family offices in more than thirty countries.</p></div>
+    <figure data-clip><img src="img/grand.webp" alt="Double-height salon with a sculptural chandelier" loading="lazy"></figure>
+  </div>
+</section>
+<section class="sec wrap" style="padding-top:0">
+  <div class="sechead"><h2 class="ser" data-split><span class="ln"><span>What we</span></span><span class="ln"><span class="cop">stand for</span></span></h2></div>
+  <div class="vals" data-reveal="kids">
+    <div><span class="small">01</span><h3>Discretion</h3><p class="small">Most of our sales never appear on a portal. Owners and buyers stay private.</p></div>
+    <div><span class="small">02</span><h3>Judgement</h3><p class="small">We turn down homes we would not buy ourselves, and say so.</p></div>
+    <div><span class="small">03</span><h3>One adviser</h3><p class="small">The person who shows you the home stays with you after the keys.</p></div>
+    <div><span class="small">04</span><h3>Evidence</h3><p class="small">Every price is set from live Dubai Land Department transactions.</p></div>
+  </div>
+</section>
+<section class="sec wrap" style="padding-top:0">
+  <div class="sechead"><h2 class="ser" data-split><span class="ln"><span>Eighteen</span></span><span class="ln"><span class="cop">years</span></span></h2><p class="small">Milestones for this sample brand.</p></div>
+  <div class="tl" id="tl"><span class="fill" id="tlf"></span>
+    <div class="it"><span class="yr cop">2008</span><div><h3>One villa on the Palm</h3><p class="small">Marea opens with a single instruction on Frond G.</p></div></div>
+    <div class="it"><span class="yr cop">2013</span><div><h3>Emirates Hills</h3><p class="small">A second office and the first estates on the Montgomerie course.</p></div></div>
+    <div class="it"><span class="yr cop">2018</span><div><h3>Private office</h3><p class="small">Interiors, property management and visa guidance join the service.</p></div></div>
+    <div class="it"><span class="yr cop">2022</span><div><h3>Jumeirah Bay</h3><p class="small">Advisers on the island's first resales.</p></div></div>
+    <div class="it"><span class="yr cop">2026</span><div><h3>Bluewaters Island, Dubai</h3><p class="small">A new gallery for private viewings and presentations.</p></div></div>
+  </div>
+</section>
+<section class="sec wrap" style="padding-top:0" id="team">
+  <div class="sechead"><h2 class="ser" data-split><span class="ln"><span>Senior</span></span><span class="ln"><span class="cop">advisers</span></span></h2><p class="small">Sample team for this demonstration site.</p></div>
+  <div class="team" data-reveal="kids">
+    <article><div class="av">LH</div><h3>Layla Haddad</h3><p class="small">Palm Jumeirah and Jumeirah Bay · Arabic, English, French</p></article>
+    <article><div class="av">JW</div><h3>James Whitmore</h3><p class="small">Emirates Hills and Dubai Hills · English</p></article>
+    <article><div class="av">AM</div><h3>Arjun Mehta</h3><p class="small">Downtown and Business Bay · English, Hindi</p></article>
+    <article><div class="av">SL</div><h3>Sofia Laurent</h3><p class="small">Dubai Marina and off-plan · French, Italian, English</p></article>
+  </div>
+</section>
+<<JS>>
+SITE.ready.push(S=>{if(S.static)return;
+  gsap.fromTo("#aimg",{scale:1.25},{scale:1,duration:2.4,ease:"expo.out",delay:.3});
+  gsap.to("#aimg",{yPercent:12,ease:"none",scrollTrigger:{trigger:".ahero",start:"top top",end:"bottom top",scrub:true}});
+  setTimeout(()=>S.heroSplit&&S.heroSplit.play(),500);document.fonts.ready.then(()=>setTimeout(()=>S.heroSplit&&S.heroSplit.play(),400));
+  gsap.to("#tlf",{scaleY:1,ease:"none",scrollTrigger:{trigger:"#tl",start:"top 70%",end:"bottom 60%",scrub:true}});
+  gsap.from("#tl .it",{x:40,opacity:0,stagger:.12,duration:1,ease:"power3.out",scrollTrigger:{trigger:"#tl",start:"top 80%"}});
+});

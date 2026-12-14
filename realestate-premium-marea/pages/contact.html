@@ -1,0 +1,64 @@
+<!-- title: Contact Marea Residences -->
+<!-- desc: Request a call or private viewing with an Marea adviser in Dubai. -->
+<!-- page: contact -->
+<<CSS>>
+.chero{padding-top:clamp(130px,15vw,190px)}
+.chero h1{font-size:clamp(64px,11vw,190px)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,100px);padding-block:clamp(40px,6vw,80px)}
+.office{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}
+.office h3{font-family:var(--serif);font-weight:400;font-size:30px;margin-bottom:6px}
+.cform{border:1px solid var(--line2);border-radius:8px;padding:clamp(22px,3vw,40px);background:var(--bg2);display:grid;gap:20px}
+.choice{display:flex;gap:8px;flex-wrap:wrap}
+.choice button{min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:99px;font-size:13px}
+.choice button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;gap:20px;padding:22px 0;cursor:pointer;font-size:clamp(19px,1.8vw,24px)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;line-height:1;transition:transform .4s;color:var(--copc)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding-bottom:22px;max-width:70ch;color:var(--mute)}
+.cimg{aspect-ratio:16/7;overflow:hidden;border-radius:6px;margin-top:10px}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+<<BODY>>
+<section class="chero wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-label="Marea">Home</a><span>/</span><span>Contact</span></nav>
+  <h1 class="ser" data-split="now"><span class="ln"><span>Let's talk</span></span><span class="ln"><span class="cop">privately</span></span></h1>
+  <figure class="cimg" data-clip><img src="img/nightboat.webp" alt="Superyacht in Dubai Harbour at night" loading="lazy"></figure>
+</section>
+<section class="wrap">
+  <div class="cgrid">
+    <div>
+      <p class="eyebrow">Gallery and offices</p>
+      <div class="office"><h3>Bluewaters Island, Dubai</h3><p class="small">Gallery 2, Bluewaters Island, Dubai</p><p style="margin-top:10px">+971 4 555 0177<br>private@marea-estates.ae</p><p class="small" style="margin-top:6px">Sunday to Friday, 9:00 to 19:00 GST</p></div>
+      <div class="office"><h3>Emirates Hills</h3><p class="small">By appointment, viewings seven days a week</p><p style="margin-top:10px">+971 4 555 0192</p></div>
+      <p class="small" style="margin-top:24px">Sample contact details for this demonstration site.</p>
+    </div>
+    <form class="cform" id="cf" data-enquiry="contact-page" novalidate>
+      <p class="eyebrow">I would like to</p>
+      <div class="choice" id="intent"><button type="button" class="on">Buy an estate</button><button type="button">Sell an estate</button><button type="button">Invest off-plan</button><button type="button">Something else</button></div>
+      <div class="two"><div class="f"><label for="cn">Full name</label><input id="cn" name="name" autocomplete="name"></div><div class="f"><label for="ce">Email</label><input id="ce" name="email" type="email" autocomplete="email"></div></div>
+      <div class="two"><div class="f"><label for="cp">Phone or WhatsApp</label><input id="cp" name="phone" type="tel" autocomplete="tel"></div><div class="f"><label for="cb">Budget</label><select id="cb"><option>AED 5M to 10M</option><option>AED 10M to 30M</option><option>AED 30M to 60M</option><option>Above AED 60M</option></select></div></div>
+      <div class="f"><label for="cm">What are you looking for?</label><textarea id="cm" name="message" placeholder="Districts, number of bedrooms, timing…"></textarea></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><p class="small" style="max-width:34ch">A senior adviser replies within one working day.</p><button class="pill cp" type="submit" style="min-height:52px;padding:0 28px">Send request</button></div>
+      <p class="ok" id="cok" role="status"></p>
+    </form>
+  </div>
+  <div class="sec" style="padding-top:clamp(40px,5vw,60px)">
+    <div class="sechead"><h2 class="ser" data-split><span class="ln"><span>Questions</span></span><span class="ln"><span class="cop">buyers ask</span></span></h2></div>
+    <div class="faq">
+      <details open><summary>Can foreign buyers own freehold property in Dubai?</summary><p>Yes, in designated freehold areas such as Palm Jumeirah, Downtown Dubai, Dubai Marina, Emirates Hills and Dubai Hills Estate. We confirm the status of every home before you view it.</p></details>
+      <details><summary>What costs should I plan for beyond the price?</summary><p>Usually the Dubai Land Department transfer fee of 4% of the price, a small registration fee, agency fees and, if financed, mortgage registration. We give you a written estimate before any offer.</p></details>
+      <details><summary>Do you help with residency visas?</summary><p>Our private office guides eligible buyers through the Golden Visa application with licensed partners. Eligibility depends on current rules and the value of the property.</p></details>
+      <details><summary>Can I view homes remotely?</summary><p>Yes. Your adviser can walk you through a home on a live video call and send a filmed tour before you travel.</p></details>
+    </div>
+  </div>
+</section>
+<<JS>>
+{
+const {$,$$}=SITE;
+$$("#intent button").forEach(b=>b.addEventListener("click",()=>$$("#intent button").forEach(x=>x.classList.toggle("on",x===b))));
+$("#cf").addEventListener("submit",()=>{const m=$("#cm");m.value=`[${$("#intent .on").textContent} · ${$("#cb").value}] `+m.value});
+SITE.ready.push(S=>{if(S.static)return;setTimeout(()=>S.heroSplit&&S.heroSplit.play(),400);document.fonts.ready.then(()=>setTimeout(()=>S.heroSplit&&S.heroSplit.play(),350));
+  gsap.from(".office,.cform",{y:40,opacity:0,stagger:.12,duration:1.1,ease:"power3.out",scrollTrigger:{trigger:".cgrid",start:"top 85%"}});
+  gsap.from(".faq details",{y:30,opacity:0,stagger:.08,duration:.9,ease:"power3.out",scrollTrigger:{trigger:".faq",start:"top 85%"}})});
+}

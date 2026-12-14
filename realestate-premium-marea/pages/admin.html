@@ -1,0 +1,80 @@
+<!-- title: Marea Partners — Admin -->
+<!-- desc: Partner area for Marea Estates: viewings, enquiries and listings. -->
+<!-- page: admin -->
+<!-- bodycls: admin -->
+<!-- bare: 1 -->
+<<CSS>>
+.admin header.site nav.main,.admin #cgfab,.admin #cmpbar{display:none!important}
+.adm{padding:clamp(110px,14vh,140px) max(4vw,16px) 80px;min-height:100svh}
+.login{max-width:420px;margin:6vh auto 0;background:var(--bg2);border:1px solid var(--line2);border-radius:20px;padding:32px}
+.login h1{font-size:44px;margin-bottom:6px}
+.login .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.dash{display:none}.dash.show{display:block}
+.dtop{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.dtop h1{font-size:clamp(40px,4.6vw,72px);line-height:.95}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:26px}
+.kpis div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px}.kpis b{display:block;font-family:var(--serif);font-weight:400;font-size:40px;color:var(--acc);line-height:1}.kpis span{font-size:12px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line2);font-size:13px}.tabs button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:500;padding:10px 8px;border-bottom:1px solid var(--line2)}
+.tbl td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl select,.tbl button{font:inherit;color:inherit;background:var(--bg2);border:1px solid var(--line2);border-radius:8px;padding:6px 8px}
+.tbl .im{width:64px;height:48px;border-radius:8px;object-fit:cover}
+.tw{overflow:auto;border:1px solid var(--line);border-radius:14px;padding:4px 8px}
+.st{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;background:var(--bg3)}.st.new,.st.requested{background:rgba(228,192,122,.2);color:var(--acc)}
+.ed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.ed .w2{grid-column:span 2}.ed .w4{grid-column:1/-1}
+.note{background:var(--bg2);border:1px dashed var(--line2);border-radius:14px;padding:14px;font-size:13px;color:var(--mute);margin-top:16px}
+@media(max-width:800px){.kpis{grid-template-columns:1fr 1fr}.ed{grid-template-columns:1fr 1fr}}
+<<BODY>>
+<section class="adm">
+  <div class="login" id="login">
+    <p class="eyebrow">Marea partners</p><h1>Sign in</h1><p class="small" style="margin-bottom:18px">For Marea partners only. Clients book viewings from the website.</p>
+    <form id="lf" novalidate><label class="f"><span>Email</span><input id="le" type="email" autocomplete="username" required></label><label class="f"><span>Password</span><input id="lp" type="password" autocomplete="current-password" required minlength="8"></label>
+      <div class="row"><button class="pill cp" type="submit">Sign in</button><button class="pill" type="button" id="signup">Create partner account</button></div><p class="small" id="lmsg" role="status" style="margin-top:12px"></p></form>
+  </div>
+  <div class="dash" id="dash">
+    <div class="dtop"><div><p class="eyebrow">Partner dashboard</p><h1>Good <span class="cop" id="greet">evening</span></h1></div><div style="display:flex;gap:8px"><a class="pill" href="index.html">View website</a><button class="pill" id="out">Sign out</button></div></div>
+    <div class="kpis"><div><b id="k1">0</b><span>Viewings requested</span></div><div><b id="k2">0</b><span>New enquiries</span></div><div><b id="k3">0</b><span>Published estates</span></div><div><b id="k4">AED 0</b><span>Value on market</span></div></div>
+    <div class="tabs" role="tablist"><button class="on" data-t="v">Viewings</button><button data-t="e">Enquiries</button><button data-t="l">Listings</button></div>
+    <div id="pane"></div>
+  </div>
+</section>
+<<JS>>
+{
+const {$,$$}=SITE,A=MAREA,U=MAREA_UI,DB=MAREA_DB,sb=DB.sb;
+const msg=t=>$("#lmsg").textContent=t;
+if(!sb){msg("The admin panel needs an internet connection to the Marea database.")}
+let tab="v",data={v:[],e:[],l:[]};
+async function session(){if(!sb)return;const {data:{session}}=await sb.auth.getSession();if(!session){show(false);return}
+  const {data:ok,error}=await sb.rpc("re_am_i_admin");if(error||!ok){msg(`Signed in as ${session.user.email}, but this account is not a Marea partner yet. Ask the owner to add it to re_admins.`);show(false);return}show(true);load()}
+function show(on){$("#login").style.display=on?"none":"";$("#dash").classList.toggle("show",on);const h=new Date().getHours();$("#greet").textContent=h<12?"morning":h<18?"afternoon":"evening"}
+$("#lf").addEventListener("submit",async e=>{e.preventDefault();if(!sb)return;msg("Signing in…");const {error}=await sb.auth.signInWithPassword({email:$("#le").value.trim(),password:$("#lp").value});if(error){msg(error.message);return}session()});
+$("#signup").addEventListener("click",async()=>{if(!sb)return;const em=$("#le").value.trim(),pw=$("#lp").value;if(!/\S+@\S+\.\S+/.test(em)||pw.length<8){msg("Enter your email and a password of at least 8 characters, then press Create partner account.");return}
+  const {error}=await sb.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.href.split("#")[0]}});msg(error?error.message:"Account created. Confirm the link in your email, then sign in here.")});
+$("#out").addEventListener("click",async()=>{await sb.auth.signOut();location.reload()});
+async function load(){const [v,e,l]=await Promise.all([sb.from("re_viewings").select("*").order("view_date"),sb.from("re_enquiries").select("*").order("created_at",{ascending:false}),sb.from("re_listings").select("*").order("sort")]);
+  data={v:v.data||[],e:e.data||[],l:l.data||[]};
+  $("#k1").textContent=data.v.filter(x=>x.status==="requested").length;$("#k2").textContent=data.e.filter(x=>x.status==="new").length;
+  const pub=data.l.filter(x=>x.published);$("#k3").textContent=pub.length;$("#k4").textContent=A.short(pub.reduce((s,x)=>s+(+x.data.p||0),0));draw()}
+const nm=id=>{const r=data.l.find(x=>x.id===id);return r?r.data.n:id};
+function draw(){const P=$("#pane");
+  if(tab==="v")P.innerHTML=`<div class="tw"><table class="tbl"><thead><tr><th>Date</th><th>Estate</th><th>Client</th><th>Type</th><th>Note</th><th>Status</th></tr></thead><tbody>${data.v.map(r=>`<tr><td><b>${r.view_date}</b><br><span class="small">${U.esc(r.view_time)}</span></td><td>${U.esc(nm(r.listing_id))}</td><td>${U.esc(r.name)}<br><a class="small" href="mailto:${U.esc(r.email)}">${U.esc(r.email)}</a><br><span class="small">${U.esc(r.phone||"")}</span></td><td>${U.esc(r.mode)}</td><td class="small">${U.esc(r.note||"")}</td><td><select data-v="${r.id}">${["requested","confirmed","done","cancelled"].map(s=>`<option ${s===r.status?"selected":""}>${s}</option>`).join("")}</select></td></tr>`).join("")||'<tr><td colspan="6" class="small">No viewings yet. Book one from any estate page to see it here.</td></tr>'}</tbody></table></div>`;
+  if(tab==="e")P.innerHTML=`<div class="tw"><table class="tbl"><thead><tr><th>Received</th><th>From</th><th>Estate</th><th>Message</th><th>Status</th></tr></thead><tbody>${data.e.map(r=>`<tr><td class="small">${new Date(r.created_at).toLocaleString("en-GB")}</td><td>${U.esc(r.name)}<br><a class="small" href="mailto:${U.esc(r.email)}">${U.esc(r.email)}</a><br><span class="small">${U.esc(r.phone||"")}</span></td><td>${U.esc(r.listing_id?nm(r.listing_id):r.source)}</td><td class="small" style="max-width:380px">${U.esc(r.message||"")}</td><td><select data-e="${r.id}">${["new","replied","closed"].map(s=>`<option ${s===r.status?"selected":""}>${s}</option>`).join("")}</select></td></tr>`).join("")||'<tr><td colspan="5" class="small">No enquiries yet.</td></tr>'}</tbody></table></div>`;
+  if(tab==="l")P.innerHTML=`<div style="display:flex;justify-content:space-between;margin-bottom:10px;gap:10px;flex-wrap:wrap"><p class="small">Changes appear on the website on the next page load.</p><button class="pill cp" id="add">Add estate</button></div><div class="tw"><table class="tbl"><thead><tr><th></th><th>Estate</th><th>Price</th><th>Beds</th><th>Status</th><th>Published</th><th></th></tr></thead><tbody>${data.l.map(r=>`<tr><td><img class="im" src="img/t/${U.esc((r.data.img||[])[0])}.webp" alt=""></td><td><b>${U.esc(r.data.n)}</b><br><span class="small">${U.esc(r.data.d)}</span></td><td>${A.short(+r.data.p||0)}</td><td>${r.data.b}</td><td>${U.esc(r.data.s)}</td><td><select data-p="${r.id}"><option value="1" ${r.published?"selected":""}>Yes</option><option value="0" ${r.published?"":"selected"}>No</option></select></td><td><button data-ed="${r.id}">Edit</button></td></tr>`).join("")}</tbody></table></div>`;
+  $$("select[data-v]").forEach(s=>s.onchange=async()=>{await sb.from("re_viewings").update({status:s.value}).eq("id",s.dataset.v);SITE.toast("Viewing updated");load()});
+  $$("select[data-e]").forEach(s=>s.onchange=async()=>{await sb.from("re_enquiries").update({status:s.value}).eq("id",s.dataset.e);SITE.toast("Enquiry updated");load()});
+  $$("select[data-p]").forEach(s=>s.onchange=async()=>{await sb.from("re_listings").update({published:s.value==="1",updated_at:new Date().toISOString()}).eq("id",s.dataset.p);SITE.toast("Listing updated");load()});
+  $$("button[data-ed]").forEach(b=>b.onclick=()=>edit(data.l.find(x=>x.id===b.dataset.ed)));const ad=$("#add");ad&&(ad.onclick=()=>edit(null))}
+$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.t;$$(".tabs button").forEach(x=>x.classList.toggle("on",x===b));draw()}));
+const FIELDS=[["n","Name","w2"],["d","District","w2"],["t","Type"],["s","Status"],["tag","Tag"],["p","Price (AED)"],["b","Bedrooms"],["ba","Bathrooms"],["a","Built-up sq ft"],["plot","Plot sq ft"],["y","Year"],["park","Parking"],["v","View","w2"],["x","Map x (0-100)"],["yy","Map y (0-100)"],["img","Photos (file names, comma separated)","w4"],["desc","Description","w4"],["f","Features (one per line)","w4"]];
+function edit(r){const d=r?r.data:{n:"",d:A.districts[0],t:"Villa",s:"Ready",tag:"New",p:10000000,b:4,ba:5,a:5000,plot:0,y:2026,park:2,v:"",x:50,yy:50,img:["lakenight","grand","suite","poolchairs"],desc:"",f:[],feat:0};
+  const m=document.createElement("div");m.className="mp wide open";m.innerHTML=`<div class="mp-scrim"></div><div class="mp-box"><p class="eyebrow">${r?"Edit estate":"New estate"}</p><h2 class="mp-h">${U.esc(d.n||"Untitled estate")}</h2><form id="edf" class="ed">${FIELDS.map(([k,l,w])=>{const v=k==="img"?(d.img||[]).join(", "):k==="f"?(d.f||[]).join("\n"):d[k]??"";return `<label class="f ${w||""}"><span>${l}</span>${k==="desc"||k==="f"?`<textarea name="${k}" rows="${k==="f"?5:3}">${U.esc(v)}</textarea>`:`<input name="${k}" value="${U.esc(v)}">`}</label>`}).join("")}
+   <label class="f"><span>Featured</span><select name="feat"><option value="0">No</option><option value="1" ${d.feat?"selected":""}>Yes</option></select></label><label class="f"><span>Sort order</span><input name="sort" value="${r?r.sort:100}"></label>
+   <div class="w4" style="display:flex;gap:8px;flex-wrap:wrap"><button class="pill cp" type="submit">Save estate</button>${r?'<button class="pill" type="button" id="del">Delete</button>':""}<button class="pill" type="button" id="cx">Cancel</button></div></form><p class="note">Photo names refer to files in the site's img folder (for example lakenight). To use new photos, add them to img/ and img/t/ first.</p><button class="mp-x" aria-label="Close">×</button></div>`;
+  document.body.appendChild(m);const close=()=>m.remove();$(".mp-x",m).onclick=close;$(".mp-scrim",m).onclick=close;$("#cx",m).onclick=close;
+  $("#edf",m).onsubmit=async e=>{e.preventDefault();const fd=new FormData(e.target);const o={...d};FIELDS.forEach(([k])=>{let v=fd.get(k);if(["p","b","ba","a","plot","y","park","x","yy"].includes(k))v=+v||0;if(k==="img")v=v.split(",").map(x=>x.trim()).filter(Boolean);if(k==="f")v=v.split("\n").map(x=>x.trim()).filter(Boolean);o[k]=v});o.feat=+fd.get("feat");
+    const id=r?r.id:(o.n||"estate").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+Date.now().toString(36).slice(-4);o.id=id;
+    const {error}=await sb.from("re_listings").upsert({id,data:o,sort:+fd.get("sort")||100,published:r?r.published:true,updated_at:new Date().toISOString()});if(error){alert(error.message);return}SITE.toast("Estate saved");close();load()};
+  const del=$("#del",m);del&&(del.onclick=async()=>{if(!confirm("Delete this estate from the website? This cannot be undone."))return;await sb.from("re_listings").delete().eq("id",r.id);close();load()})}
+if(sb){sb.auth.onAuthStateChange(()=>{});session()}
+}
