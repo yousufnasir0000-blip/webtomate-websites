@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahra Estates — Private Villas across the UAE</title>
+<meta name="description" content="Sahra Estates sells a small collection of private villas where the desert meets the sea: Saadiyat, Palm Jumeirah, Al Barari, Ras Al Khaimah and the dunes beyond.">
+<meta property="og:title" content="Sahra Estates — Private Villas across the UAE"><meta property="og:description" content="Sahra Estates sells a small collection of private villas where the desert meets the sea: Saadiyat, Palm Jumeirah, Al Barari, Ras Al Khaimah and the dunes beyond."><meta property="og:type" content="website"><meta name="theme-color" content="#efe6d8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>try{var m=localStorage.getItem("sahra-mode");if(m)document.documentElement.dataset.mode=JSON.parse(m)}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>#curtain{display:none}</style></noscript>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:end;padding:clamp(100px,13vh,130px) max(4vw,16px) clamp(28px,5vh,48px);overflow:hidden}
+.hero::before{content:"";position:absolute;width:min(70vw,900px);aspect-ratio:1;border-radius:50%;right:-12vw;top:-18vw;background:radial-gradient(closest-side,rgba(229,140,90,.28),rgba(229,140,90,0));pointer-events:none}
+[data-mode=dark] .hero::before{background:radial-gradient(closest-side,rgba(229,132,87,.16),rgba(0,0,0,0))}
+.hl{position:relative;z-index:2;padding-bottom:clamp(6px,2vh,24px)}
+.kick{display:flex;gap:12px;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.kick b{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.hl h1{font-size:clamp(62px,8.6vw,158px);line-height:.88}
+.hl h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}.hl h1 .ln>span{display:block}
+.hl p.lead{max-width:40ch;font-size:clamp(15px,1.15vw,18px);color:var(--mute);margin-top:clamp(18px,3vh,30px)}
+.hbtn{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hbtn .pill{min-height:50px;padding:0 24px}
+.arch{position:relative;height:min(78svh,820px);border-radius:999px 999px var(--r) var(--r);overflow:hidden;background:var(--bg3);z-index:1}
+.arch canvas,.arch .fb{position:absolute;inset:0;width:100%;height:100%;display:block}
+.arch .fb{object-fit:cover;opacity:0}.nogl .arch .fb{opacity:1}.nogl .arch canvas{display:none}
+.arch .shade{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(0deg,rgba(20,12,6,.66),rgba(20,12,6,0));pointer-events:none}
+.sinfo{position:absolute;left:clamp(18px,2.4vw,32px);right:clamp(18px,2.4vw,32px);bottom:clamp(18px,2.4vw,30px);display:flex;justify-content:space-between;align-items:end;gap:16px;color:#fbf3e7;z-index:2}
+.sinfo .nm{font-family:var(--serif);font-size:clamp(28px,2.6vw,42px);line-height:1}
+.sinfo .lc{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-top:6px}
+.sctl{display:flex;align-items:center;gap:10px}
+.sctl .ct{font-size:12px;letter-spacing:.12em;font-variant-numeric:tabular-nums;min-width:54px;text-align:center}
+.sctl button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(251,243,231,.5);display:grid;place-items:center;color:#fbf3e7;transition:background .3s}
+.sctl button:hover{background:rgba(251,243,231,.18)}.sctl svg{width:16px;height:16px}
+.sbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(251,243,231,.2);z-index:3}.sbar i{display:block;height:100%;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+.badge{position:absolute;z-index:3;left:-58px;top:18%;width:116px;height:116px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}.badge span{font-family:var(--serif);font-size:30px;font-style:italic}
+@keyframes spin{to{transform:rotate(360deg)}}
+.archwrap{position:relative}
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0}
+.mq .tr{display:flex;gap:44px;width:max-content;font-family:var(--serif);font-size:clamp(28px,3.6vw,56px);font-style:italic;white-space:nowrap;animation:mq 36s linear infinite}
+.mq .tr span{display:flex;align-items:center;gap:44px}.mq .tr span::after{content:"✦";font-style:normal;font-size:.5em;color:var(--acc)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* manifesto with inline images */
+.mani{padding:clamp(90px,13vw,190px) max(4vw,16px);text-align:center}
+.mani .stmt{font-family:var(--serif);font-size:clamp(36px,5.2vw,92px);line-height:1.06;letter-spacing:-.02em;max-width:17ch;margin:0 auto}
+.pillimg{display:inline-block;width:1.7em;height:.82em;border-radius:99px;overflow:hidden;vertical-align:-.05em;margin:0 .08em}
+.pillimg img{width:100%;height:100%;object-fit:cover}
+.mani .sig{margin-top:34px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+/* horizontal collection */
+.coll{position:relative;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.chead{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:0 max(4vw,16px);margin-bottom:clamp(20px,3vh,36px)}
+.chead h2{font-size:clamp(46px,5.6vw,100px);line-height:.9}
+.cprog{width:min(240px,30vw);height:2px;background:var(--line2);position:relative}.cprog i{position:absolute;inset:0;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+.track{display:flex;gap:clamp(16px,2vw,32px);padding:0 max(4vw,16px);width:max-content;will-change:transform}
+.vc{width:clamp(270px,28vw,430px);flex:none;display:block}
+.vc figure{height:min(56svh,560px);border-radius:999px 999px var(--r) var(--r);overflow:hidden;position:relative}
+.vc figure img{width:120%;max-width:none;margin-left:-10%;transition:transform 1.2s var(--ease)}
+.vc:hover figure img{transform:scale(1.06)}
+.vc .meta{display:flex;justify-content:space-between;gap:12px;margin-top:16px;align-items:baseline}
+.vc h3{font-family:var(--serif);font-size:clamp(26px,2.2vw,36px);font-weight:400;line-height:1}
+.vc .pr{color:var(--acc);font-weight:500;white-space:nowrap}
+.vc .sub{font-size:13px;color:var(--mute);margin-top:4px}
+.vc.end{display:grid;place-items:center;text-align:center;border:1px solid var(--line2);border-radius:999px 999px var(--r) var(--r);height:min(56svh,560px)}
+.vc.end h3{font-size:clamp(30px,2.6vw,44px);max-width:9ch}
+/* finder */
+.finder{padding:clamp(80px,11vw,160px) max(4vw,16px);background:var(--bg2);border-radius:var(--r) var(--r) 0 0}
+.fhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.fhead h2{font-size:clamp(46px,5.6vw,100px);line-height:.9}
+.fgrid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.6fr);gap:clamp(20px,3vw,48px);align-items:start}
+.fpanel{position:sticky;top:96px;background:var(--bg);border-radius:var(--r);padding:clamp(20px,2vw,28px);display:grid;gap:22px}
+.fpanel h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500;margin-bottom:10px}
+.ch{display:flex;flex-wrap:wrap;gap:6px}
+.ch button{min-height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--line2);font-size:13px;transition:background .3s,color .3s,border-color .3s}
+.ch button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.range{display:grid;gap:8px}.range output{font-family:var(--serif);font-size:30px;line-height:1}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.fres{display:grid;gap:18px}
+.fbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.fbar .n{font-family:var(--serif);font-size:40px;line-height:1}.fbar .n small{font-family:var(--disp);font-size:13px;color:var(--mute);margin-left:8px}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.empty{padding:40px;border:1px dashed var(--line2);border-radius:var(--r);text-align:center;color:var(--mute)}
+/* stacking day cards */
+.day{padding:clamp(80px,10vw,150px) max(4vw,16px) 0}
+.day .dh{text-align:center;margin-bottom:clamp(30px,5vw,60px)}
+.day .dh h2{font-size:clamp(46px,5.6vw,100px);line-height:.9}
+.stack{display:grid;gap:clamp(18px,3vh,30px);padding-bottom:12vh}
+.sc{position:sticky;top:calc(84px + var(--i)*22px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:var(--r);overflow:hidden;min-height:min(68svh,600px);transform-origin:50% 0}
+.sc:nth-child(1){background:#e6d4b6;color:#2a1f16}.sc:nth-child(2){background:#55613f;color:#f4ecdd}.sc:nth-child(3){background:#b5552f;color:#fff3e6}.sc:nth-child(4){background:#1c1510;color:#f1e6d4}
+.sc figure{overflow:hidden}.sc figure img{height:100%}
+.sc .tx{padding:clamp(26px,4vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.sc .tm{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.sc h3{font-family:var(--serif);font-size:clamp(40px,4.6vw,80px);font-weight:400;line-height:.92}
+.sc p{max-width:38ch;opacity:.85}
+/* process */
+.proc{padding:clamp(80px,10vw,150px) max(4vw,16px)}
+.proc .ph2{font-size:clamp(46px,5.6vw,100px);line-height:.9;margin-bottom:clamp(30px,5vw,60px);max-width:12ch}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line2)}
+.steps div{padding:26px 22px 0 0}
+.steps b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(56px,6vw,104px);line-height:1;color:var(--acc)}
+.steps h3{font-size:18px;font-weight:500;margin:10px 0 6px}.steps p{font-size:14px;color:var(--mute);max-width:30ch}
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;padding-top:96px}.arch{height:62svh;order:2}.badge{left:auto;right:12px;top:-40px;width:96px;height:96px}
+  .fgrid{grid-template-columns:1fr}.fpanel{position:relative;top:0}.rgrid{grid-template-columns:1fr 1fr}
+  .sc{grid-template-columns:1fr;min-height:0}.sc figure{height:34svh}
+  .steps{grid-template-columns:1fr 1fr;gap:10px}
+}
+@media(max-width:600px){.rgrid{grid-template-columns:1fr}.sinfo .lc{display:none}}
+
+/* ===== heavy motion layer ===== */
+#sand{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero{z-index:2}
+.archwrap{z-index:3;transform-origin:50% 50%}
+.mq .tr{animation:none}
+.vc{perspective:900px}.vc figure{transform-style:preserve-3d;transition:transform .6s var(--ease),box-shadow .6s}
+.vc figure{will-change:transform}
+.day{position:relative;transition:none}
+.sky{position:sticky;top:0;height:100svh;margin-bottom:-100svh;pointer-events:none;overflow:hidden;z-index:0}
+.sun{position:absolute;width:clamp(120px,14vw,220px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#ffe2b0,#f0a066 55%,#d8693c);box-shadow:0 0 120px 40px rgba(240,150,90,.35);left:0;top:0}
+.moon2{position:absolute;width:clamp(70px,7vw,110px);aspect-ratio:1;border-radius:50%;background:#f3ead8;box-shadow:0 0 60px 10px rgba(243,234,216,.25);right:12vw;top:14vh;opacity:0}
+.stars{position:absolute;inset:0;opacity:0;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff,transparent),radial-gradient(1px 1px at 85% 55%,#fff,transparent),radial-gradient(1px 1px at 10% 80%,#fff,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff,transparent),radial-gradient(1px 1px at 30% 50%,#fff,transparent),radial-gradient(1px 1px at 92% 85%,#fff,transparent)}
+.day .dh,.stack{position:relative;z-index:1}
+.day .dh h2,.day .dh p{transition:color .6s}
+.giant span{transition:translate .6s var(--ease),rotate .6s var(--ease),color .4s;cursor:default}
+.giant span:hover{translate:0 -10%;rotate:-3deg;color:var(--ink)}
+.steps b{display:inline-block}
+
+/* ---------- panorama: desert to sea (pinned) ---------- */
+.pano{position:relative;height:420vh}
+.pstage{position:sticky;top:0;height:100svh;overflow:hidden;background:#1b130c;color:#fff4e6}
+.player{position:absolute;inset:0;overflow:hidden}
+.player img{position:absolute;top:0;left:0;height:100%;width:135%;max-width:none;object-fit:cover;will-change:transform}
+.p-sea{clip-path:circle(0% at 50% 62%)}
+.p-sea img{width:115%}
+.psun{position:absolute;left:50%;top:62%;width:22vmin;height:22vmin;margin:-11vmin 0 0 -11vmin;border-radius:50%;background:radial-gradient(circle,#fff6dc 0%,#ffd08a 35%,rgba(255,170,90,.0) 70%);mix-blend-mode:screen;opacity:.0;filter:blur(2px)}
+.pgrain{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.55),rgba(20,12,6,.1) 40%,rgba(20,12,6,.65));pointer-events:none}
+.ptxt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:0 max(5vw,18px) clamp(90px,14vh,150px)}
+.ptxt .num{color:rgba(255,244,230,.8);margin-bottom:18px}
+.pbig{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,120px);line-height:.95;letter-spacing:-.02em;max-width:13ch;margin:0}
+.pbig .pw{display:inline-block}
+.pcap{position:absolute;right:max(5vw,18px);bottom:clamp(90px,14vh,150px);margin:0;text-align:right;font-size:15px;opacity:0;transform:translateY(30px)}
+.pcap b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(48px,6vw,96px);line-height:1}
+.pmeter{position:absolute;left:max(5vw,18px);right:max(5vw,18px);bottom:34px;display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,244,230,.75)}
+.pmeter i{flex:1;height:1px;background:rgba(255,244,230,.25);position:relative}
+.pmeter b{position:absolute;inset:0;background:#ffb27a;transform-origin:left;transform:scaleX(0)}
+@media(max-width:760px){.pano{height:330vh}.pcap{left:max(5vw,18px);right:auto;text-align:left;bottom:auto;top:110px}.pbig{font-size:42px}}
+@media(prefers-reduced-motion:reduce){.pano{height:auto}.pstage{position:relative}.p-sea{display:none}.pcap{opacity:1;transform:none;position:static;margin-top:10px;text-align:left}}
+/* ---------- calculator ---------- */
+.calc{padding:clamp(80px,12vw,170px) max(5vw,18px)}
+.khead{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;margin-bottom:clamp(36px,5vw,64px)}
+.khead .num{grid-column:1/-1}
+.khead h2{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6.5vw,104px);line-height:.95;margin:0}
+.kcur{display:flex;gap:6px;flex-wrap:wrap}
+.kcur button{border:1px solid var(--line2);background:none;color:var(--ink);border-radius:999px;padding:10px 16px;font:500 13px var(--disp);cursor:pointer}
+.kcur button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.kgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.kform{display:flex;flex-direction:column;gap:28px}
+.kform label{display:flex;flex-direction:column;gap:12px}
+.kform span{display:flex;justify-content:space-between;font-size:15px;color:var(--mute)}
+.kform output{color:var(--ink);font-weight:500}
+.kform input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:linear-gradient(90deg,var(--acc) var(--p,50%),var(--line2) var(--p,50%));border-radius:2px;outline:none}
+.kform input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.kform input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);cursor:grab}
+.kform input:focus-visible{outline:2px solid var(--acc);outline-offset:8px}
+.kout{border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,40px);background:var(--bg2);display:grid;grid-template-columns:1fr auto;gap:24px;align-content:start}
+.kbig small,.kring small{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.kbig b{font-family:var(--serif);font-weight:400;font-size:clamp(46px,5.5vw,84px);line-height:1;font-variant-numeric:tabular-nums}
+.kring{position:relative;width:132px;height:132px}
+.kring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.kring circle{fill:none;stroke:var(--line2);stroke-width:6}
+.kring .kfill{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:314.16;stroke-dashoffset:314.16;transition:stroke-dashoffset .8s var(--ease)}
+.kring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.kring small{font-size:11px;margin:0}.kring b{font-size:24px;font-weight:500}
+.kdl{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin:0;padding-top:20px;border-top:1px solid var(--line)}
+.kdl dt{font-size:13px;color:var(--mute)}.kdl dd{margin:4px 0 0;font-size:20px;font-variant-numeric:tabular-nums}
+.kgv{grid-column:1/-1;margin:0;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,transparent);font-size:15px}
+.kfine{grid-column:1/-1;margin:0;color:var(--mute)}
+@media(max-width:860px){.kgrid{grid-template-columns:1fr}.khead{grid-template-columns:1fr}}
+/* ---------- areas ---------- */
+.areas{padding:0 max(5vw,18px) clamp(80px,12vw,170px)}
+.ahead{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(30px,4vw,56px);flex-wrap:wrap}
+.ahead h2{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6.5vw,104px);line-height:.95;margin:0}
+.agrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.acard{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;color:#fff6ea;text-decoration:none;isolation:isolate;transform-style:preserve-3d}
+.acard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
+.acard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,9,4,.05),rgba(15,9,4,.78))}
+.acard:hover img{transform:scale(1.08)}
+.acard .in{position:absolute;left:22px;right:22px;bottom:22px}
+.acard h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,2.6vw,42px);line-height:1;margin:0 0 10px}
+.acard .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;opacity:.9}
+.acard .pr{position:absolute;top:18px;left:18px;padding:7px 12px;border-radius:999px;background:rgba(15,9,4,.45);backdrop-filter:blur(6px);font-size:12px}
+@media(max-width:900px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.agrid{grid-template-columns:1fr}.acard{aspect-ratio:4/3}}
+</style>
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta property="og:image" content="https://sahra-residences-webtomate.pages.dev/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sahra-residences-webtomate.pages.dev/og-image.jpg"><style id="starter-v1">#calc{display:none!important}</style>
+<style id="arch-fit-v1">@media(min-width:901px){.archwrap{margin-right:clamp(58px,5vw,86px)}.arch{height:min(72svh,760px)!important}}@media(max-width:900px){.hero{min-height:auto!important;padding-bottom:calc(84px + env(safe-area-inset-bottom))!important}.arch{height:clamp(270px,calc(100svh - 480px),58svh)!important}.archwrap{margin-right:56px}}</style>
+<link rel="canonical" href="https://sahra.webtomate.site/">
+<meta property="og:url" content="https://sahra.webtomate.site/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "RealEstateAgent", "name": "Sahra Estates", "url": "https://sahra.webtomate.site/", "image": "https://sahra.webtomate.site/og-image.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Dubai"}}]}</script>
+</head>
+<body class="nojs " data-page="home">
+<div id="loader" aria-hidden="true">
+  <svg viewBox="0 0 200 200"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#b26b4f"/><stop offset=".5" stop-color="#f0c3a0"/><stop offset="1" stop-color="#b26b4f"/></linearGradient></defs>
+  <path d="M100 0 C100 60 60 90 0 100"/><path d="M100 0 C100 60 140 90 200 100"/><path d="M100 30 C100 80 70 110 20 140"/><path d="M100 30 C100 80 130 110 180 140"/><path d="M100 60 C100 110 85 140 60 200"/><path d="M100 60 C100 110 115 140 140 200"/><path d="M100 0 L100 200"/></svg>
+  <div class="pct"><span id="pct">0</span></div>
+</div>
+<div id="curtain" aria-hidden="true"><i></i><i></i><b>Sahra</b></div>
+<div id="prog"></div>
+<header class="site">
+  <div class="l"><button class="pill glass" id="mbtn" aria-expanded="false" aria-controls="menu"><i class="bars"></i>Menu</button>
+    <nav class="main" aria-label="Main"><a href="residences.html" data-p="residences" data-label="Villas">Villas</a><a href="index.html#finder" data-p="finder">Find a villa</a><a href="about.html" data-p="about" data-label="About Sahra">About</a><a href="contact.html" data-p="contact" data-label="Contact">Contact</a></nav></div>
+  <a href="index.html" class="logo" data-label="Sahra">SAHRA</a>
+  <div class="r">
+    <button class="ico glass" id="mode" aria-label="Switch light or dark mode"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <a class="ico glass hide-m" href="residences.html#saved" aria-label="Saved residences" data-label="Your shortlist"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="badge" id="favCount">0</span></a>
+    <a class="pill cp" href="contact.html" data-label="Contact"><span><span class="hide-m">Book a </span>viewing</span></a>
+  </div>
+</header>
+<div id="menu" role="dialog" aria-label="Site menu">
+  <button class="pill close">Close</button>
+  <nav>
+    <a href="index.html" data-img="dunes" data-label="Sahra"><span class="ser">Home</span></a>
+    <a href="residences.html" data-img="white" data-label="Villas"><span class="ser">Villas</span></a>
+    <a href="residence.html#dar-al-qamar" data-img="cliff" data-label="Dar Al Qamar"><span class="ser">Signature home</span></a>
+    <a href="about.html" data-img="skylight" data-label="About Sahra"><span class="ser">About</span></a>
+    <a href="contact.html" data-img="palms" data-label="Contact"><span class="ser">Contact</span></a>
+    <div class="mfoot small"><span>+971 4 555 0186</span><span>advisory@sahra-estates.ae</span><span>Abu Dhabi</span></div>
+  </nav>
+  <div class="mimg"><img width="1200" height="646" id="mimg" src="img/t/white.webp" alt="" loading="lazy"></div>
+</div>
+<main>
+<section class="hero" id="hero" aria-labelledby="htitle">
+  <canvas id="sand" aria-hidden="true"></canvas>
+  <div class="hl">
+    <p class="kick"><b></b>Sahra Estates · Private villas, UAE</p>
+    <h1 id="htitle" data-split="now"><span class="ln"><span>Live where</span></span><span class="ln"><span>the <span class="cop">desert</span></span></span><span class="ln"><span>meets the sea</span></span></h1>
+    <p class="lead">A small collection of villas between the dunes and the Gulf, from Saadiyat Island to the mountains of Ras Al Khaimah. Each one visited, photographed and priced by our own advisers.</p>
+    <div class="hbtn"><a class="pill cp" href="residences.html" data-label="Villas">Explore the villas</a><a class="pill" href="#finder">Find your villa</a></div>
+  </div>
+  <div class="archwrap">
+    <div class="badge" aria-hidden="true"><svg viewBox="0 0 116 116"><defs><path id="cp" d="M58,58 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text font-size="10.5" letter-spacing="3" fill="currentColor" font-family="Geist, sans-serif"><textPath href="#cp">SAHRA ESTATES · PRIVATE VILLAS · </textPath></text></svg><span>S</span></div>
+    <div class="arch" id="arch">
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <img width="2400" height="1293" class="fb" id="fb" src="img/h/white.webp" alt="" decoding="async" fetchpriority="high">
+      <div class="shade"></div>
+      <div class="sinfo"><div><p class="nm" id="snm"></p><p class="lc" id="slc"></p></div>
+        <div class="sctl"><button id="sprev" aria-label="Previous villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span class="ct" id="sct">01 / 04</span><button id="snext" aria-label="Next villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+      <div class="sbar"><i id="sbar"></i></div>
+    </div>
+  </div>
+</section>
+<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+<section class="pano" id="pano" aria-labelledby="pntitle">
+  <div class="pstage">
+    <div class="player p-desert"><img width="2200" height="1467" src="img/d-gold.webp" alt="Golden dunes of the Al Faya desert at first light"></div>
+    <div class="player p-sea"><img width="2200" height="1650" src="img/r-sea.webp" alt="An infinity pool on the Gulf at sunset"></div>
+    <div class="psun" aria-hidden="true"></div>
+    <div class="pgrain" aria-hidden="true"></div>
+    <div class="ptxt">
+      <p class="num">Between the dunes and the sea</p>
+      <h2 id="pntitle" class="pbig"><span class="pw">We sell homes</span> <span class="pw">shaped by light,</span> <span class="pw">water and stone.</span></h2>
+      <p class="pcap" data-c="0"><b>06:10</b>First light over Al Faya</p>
+      <p class="pcap" data-c="1"><b>58 km</b>One hour to the coast</p>
+      <p class="pcap" data-c="2"><b>18:40</b>Sunset on Saadiyat</p>
+    </div>
+    <div class="pmeter" aria-hidden="true"><span>Desert</span><i><b></b></i><span>Sea</span></div>
+  </div>
+</section>
+<section class="coll" id="coll" aria-labelledby="ctitle">
+  <div class="chead"><h2 id="ctitle" data-split><span class="ln"><span>The <span class="cop">collection</span></span></span></h2><div><p class="small" id="ccount" style="margin-bottom:10px"></p><div class="cprog"><i id="cprog"></i></div></div></div>
+  <div class="track" id="track"></div>
+</section>
+<section class="finder" id="finder" aria-labelledby="ftitle">
+  <div class="fhead"><h2 id="ftitle" data-split><span class="ln"><span>Find your</span></span><span class="ln"><span><span class="cop">villa</span></span></span></h2><p class="small" style="max-width:34ch">Choose a place, a size and a budget. Results update as you go, like a shop window that knows what you need.</p></div>
+  <div class="fgrid">
+    <div class="fpanel">
+      <div><h4>Where</h4><div class="ch" id="fd"></div></div>
+      <div><h4>Bedrooms</h4><div class="ch" id="fb2"><button class="on" data-v="0">Any</button><button data-v="3">3+</button><button data-v="4">4+</button><button data-v="5">5+</button><button data-v="6">6+</button></div></div>
+      <div><h4>Status</h4><div class="ch" id="fs2"><button class="on" data-v="">All</button><button data-v="Ready">Ready</button><button data-v="Off-plan">Off-plan</button></div></div>
+      <div class="range"><h4>Budget up to</h4><output id="fpo">Any</output><input type="range" id="fpr" min="10" max="120" step="5" value="120" aria-label="Maximum budget in millions of dirhams"></div>
+    </div>
+    <div class="fres">
+      <div class="fbar"><p class="n" id="fn">0<small>villas match</small></p><a class="pill cp" id="fall" href="residences.html" data-label="Villas">See all results</a></div>
+      <div class="rgrid" id="rgrid"></div>
+    </div>
+  </div>
+</section>
+<section class="calc" id="calc" aria-labelledby="ktitle">
+  <div class="khead"><p class="num">Plan the numbers</p><h2 id="ktitle" data-split><span class="ln"><span>What it costs,</span></span><span class="ln"><span><span class="cop">what it earns</span></span></span></h2>
+    <div class="kcur" role="group" aria-label="Currency"><button class="on" data-cur="AED">AED</button><button data-cur="USD">USD</button><button data-cur="GBP">GBP</button><button data-cur="EUR">EUR</button></div></div>
+  <div class="kgrid">
+    <form class="kform" id="kform" onsubmit="return false">
+      <label><span>Villa price <output id="kpo"></output></span><input type="range" id="kp" min="5" max="120" step="0.5" value="32"></label>
+      <label><span>Down payment <output id="kdo"></output></span><input type="range" id="kd" min="20" max="80" step="5" value="30"></label>
+      <label><span>Interest rate <output id="kro"></output></span><input type="range" id="kr" min="2.5" max="7" step="0.05" value="4.25"></label>
+      <label><span>Term <output id="kto"></output></span><input type="range" id="kt" min="5" max="25" step="1" value="20"></label>
+      <label><span>Expected rental yield <output id="kyo"></output></span><input type="range" id="ky" min="3" max="9" step="0.25" value="4.75"></label>
+    </form>
+    <div class="kout" aria-live="polite">
+      <div class="kbig"><small>Monthly payment</small><b id="kmo">0</b></div>
+      <div class="kring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle class="kfill" id="kfill" cx="60" cy="60" r="50"/></svg><div><small>Covered by rent</small><b id="kcov">0%</b></div></div>
+      <dl class="kdl"><div><dt>Loan amount</dt><dd id="kla"></dd></div><div><dt>Down payment</dt><dd id="kda"></dd></div><div><dt>Purchase fees (approx. 6%)</dt><dd id="kfe"></dd></div><div><dt>Rent per year</dt><dd id="kre"></dd></div></dl>
+      <p class="kgv" id="kgv"></p>
+      <p class="small kfine">An estimate for planning only, not a loan offer. Rates, fees and rents vary; an adviser confirms the real figures.</p>
+    </div>
+  </div>
+</section>
+<section class="areas" id="areas" aria-labelledby="atitle">
+  <div class="ahead"><h2 id="atitle" data-split><span class="ln"><span>Where we</span></span><span class="ln"><span><span class="cop">find them</span></span></span></h2><p class="small" style="max-width:36ch">Six places we know street by street. Drive times are from Dubai International Airport.</p></div>
+  <div class="agrid" id="agrid"></div>
+</section>
+<section class="day" id="day" aria-labelledby="dtitle">
+  <div class="sky" aria-hidden="true"><div class="stars" id="stars"></div><div class="sun" id="sun"></div><div class="moon2" id="moon2"></div></div>
+  <div class="dh"><p class="num" style="justify-content:center">A day at Sahra</p><h2 id="dtitle" data-split><span class="ln"><span>From first light</span></span><span class="ln"><span>to <span class="cop">starlight</span></span></span></h2></div>
+  <div class="stack" id="stack">
+    <article class="sc" style="--i:0"><figure><img width="1500" height="2000" src="img/skylight.webp" alt="Skylit salon with curved walls" loading="lazy"></figure><div class="tx"><p class="tm">06:30 · Morning</p><div><h3>Light comes in from above</h3><p>Skylights, deep walls and courtyards keep the rooms bright and cool long before the city wakes up.</p></div></div></article>
+    <article class="sc" style="--i:1"><figure><img width="2000" height="1125" src="img/kitchen-out.webp" alt="Outdoor kitchen beside a pool" loading="lazy"></figure><div class="tx"><p class="tm">13:00 · Noon</p><div><h3>Lunch in the shade</h3><p>Outdoor kitchens under timber pergolas, pools within a few steps, and gardens planted for the heat.</p></div></div></article>
+    <article class="sc" style="--i:2"><figure><img width="2200" height="1467" src="img/palms.webp" alt="Palm trees at sunset over still water" loading="lazy"></figure><div class="tx"><p class="tm">18:10 · Sunset</p><div><h3>Every terrace faces west</h3><p>We choose homes for their evenings: where the sun sets, how the light falls, how quiet it gets.</p></div></div></article>
+    <article class="sc" style="--i:3"><figure><img width="2000" height="1334" src="img/dunes.webp" alt="Low houses among sand dunes" loading="lazy"></figure><div class="tx"><p class="tm">22:00 · Night</p><div><h3>The desert is an hour away</h3><p>From Saadiyat or Al Barari, the dunes of Al Faya and the peaks of Hatta are a short drive for a night under the stars.</p></div></div></article>
+  </div>
+</section>
+<section class="proc" aria-labelledby="ptitle">
+  <h2 class="ph2" id="ptitle" data-split><span class="ln"><span>Buying with</span></span><span class="ln"><span><span class="cop">Sahra</span></span></span></h2>
+  <div class="steps" data-reveal="kids">
+    <div><b>01</b><h3>A first call</h3><p>Tell an adviser how you live, where you want to be and your budget.</p></div>
+    <div><b>02</b><h3>A short list</h3><p>Within a week you receive four to six villas, filmed and priced, some never listed.</p></div>
+    <div><b>03</b><h3>Private viewings</h3><p>We arrange viewings in one day, or walk you through on a live video call.</p></div>
+    <div><b>04</b><h3>Keys and after</h3><p>We handle offers, transfer and handover, and stay on for interiors and management.</p></div>
+  </div>
+</section>
+</main>
+<section class="cta wrap" aria-labelledby="ctah">
+  <div class="ctop"><p class="num">Private viewings<i></i>By appointment</p>
+    <h2 id="ctah" data-split><span class="ln"><span>See it before</span></span><span class="ln"><span><span class="cop">anyone else</span></span></span></h2></div>
+  <div class="clinks">
+    <a href="contact.html" data-label="Contact"><span class="k">01</span><span class="t">Book a private viewing</span><span class="d">A senior adviser replies within one working day</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="tel:+97145550186"><span class="k">02</span><span class="t">Call the gallery</span><span class="d">+971 4 555 0186 · Sunday to Friday</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="mailto:advisory@sahra-estates.ae"><span class="k">03</span><span class="t">Write to an adviser</span><span class="d">advisory@sahra-estates.ae</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+<footer class="site">
+  <div class="ftop wrap">
+    <div><p class="fbig">Private villas between the desert and the sea, since 2012.</p><form class="news" id="nl" novalidate><input type="email" placeholder="Your email for the Sahra letter" aria-label="Email address"><button class="pill" type="submit" style="border:0;padding:0 6px">Join</button></form></div>
+    <div class="fg">
+      <div><h4>Explore</h4><a href="residences.html">Villas</a><a href="index.html#finder">Find a villa</a><a href="index.html#coll">The collection</a><a href="residences.html#saved">Your shortlist</a></div>
+      <div><h4>Company</h4><a href="about.html">About</a><a href="about.html#team">Advisers</a><a href="contact.html">Contact</a></div>
+      <div><h4>Gallery</h4><p>Villa 4, Saadiyat Cultural District<br>Abu Dhabi</p><p class="clock">Dubai <b id="clock">--:--</b></p></div>
+    </div>
+  </div>
+  <div class="giant" aria-hidden="true"><span>S</span><span>A</span><span>H</span><span>R</span><span>A</span></div>
+  <div class="legal wrap"><span>© 2026 Sahra Estates. Demonstration website: brand, listings, prices and people are samples. Photography: Unsplash.</span><span>Design and build by Webtomate</span><button id="totop" type="button">Back to top ↑</button></div>
+</footer>
+<div class="cfab"><div class="cf-menu" id="cfmenu"><a class="cf-it wa" href="https://wa.me/97145550186?text=Hello%20Sahra%2C%20I%27d%20like%20to%20arrange%20a%20viewing." target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg></span><span><b>WhatsApp</b><small>Usually replies in minutes</small></span></a><a class="cf-it sms" href="sms:+97145550186?&amp;body=Hello%20Sahra%2C%20I%27d%20like%20to%20arrange%20a%20viewing."><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><span><b>Text message</b><small>SMS +971 4 555 0186</small></span></a></div><span class="cf-tip">Chat or text an adviser</span><button class="cf-main mag" type="button" aria-expanded="false" aria-controls="cfmenu" aria-label="Contact an adviser by WhatsApp or text message"><span class="f1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg></span><span class="f2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><span class="cx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><i class="cf-dot">2</i></button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CustomEase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/site.js?v=d10"></script>
+<script>
+{
+const {$,$$,card,bindCards}=SITE,A=SAHRA,H=A.homes;
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+/* marquee */
+const mqh=A.districts.map(d=>`<span>${d}</span>`).join("");$("#mq").innerHTML=mqh+mqh;
+/* hero slides */
+const SL=["dar-al-qamar","bay-mansion","dune-house","palm-sunset-villa"].map(id=>H.find(h=>h.id===id));
+const simg=["h/white","h/v-render","h/v-reflect","h/palms"];
+let cur=0;
+function info(i){$("#snm").textContent=SL[i].n;$("#slc").textContent=`${SL[i].d} · ${A.short(SL[i].p)}`;$("#sct").textContent=`0${i+1} / 0${SL.length}`;$("#fb").src=`img/${simg[i]}.webp`;
+  if(window.gsap&&!SITE.static)gsap.fromTo(".sinfo>div:first-child>*",{y:24,opacity:0},{y:0,opacity:1,stagger:.07,duration:.9,ease:"power3.out"})}
+info(0);
+/* WebGL dissolve: sand-burn transition between villas */
+const GL=(()=>{const cv=$("#gl");let gl;try{gl=cv.getContext("webgl",{antialias:false,premultipliedAlpha:false})}catch(e){}if(!gl)return null;
+  const vs="attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}";
+  const fs=`precision mediump float;varying vec2 v;uniform sampler2D t0,t1;uniform vec2 r0,r1,res,m;uniform float pr,tm;
+  float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+  float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=.5;}return s;}
+  vec2 cov(vec2 uv,vec2 ir){float ra=res.x/res.y,ia=ir.x/ir.y;vec2 s=ra>ia?vec2(1.,ia/ra):vec2(ra/ia,1.);return (uv-.5)*s+.5;}
+  void main(){vec2 uv=vec2(v.x,1.-v.y);vec2 par=(m-.5)*.025;float z=1.-.06*sin(tm*.12);
+    vec2 u=.5+(uv-.5)*z+par;
+    float N=fb(uv*vec2(3.,2.2)+vec2(tm*.05,0.))*.8+(1.-uv.y)*.35;
+    float e=pr*1.25-.12;float msk=smoothstep(e-.06,e+.06,N);
+    vec3 a=texture2D(t0,cov(u+vec2(0.,pr*.04),r0)).rgb,b=texture2D(t1,cov(u-vec2(0.,(1.-pr)*.04),r1)).rgb;
+    vec3 col=mix(b,a,msk);float edge=smoothstep(.07,0.,abs(N-e))*step(.001,pr)*step(pr,.999);
+    col+=vec3(.95,.55,.3)*edge*.9;gl_FragColor=vec4(col,1.);}`;
+  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};const pg=gl.createProgram();gl.attachShader(pg,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pg,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pg);if(!gl.getProgramParameter(pg,gl.LINK_STATUS))return null;gl.useProgram(pg);
+  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const loc=gl.getAttribLocation(pg,"p");gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+  const U=k=>gl.getUniformLocation(pg,k);const tex=[],sz=[];
+  function mk(img){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img);gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE);[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(p=>gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR));[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(p=>gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE));return t}
+  const st={a:0,b:1,pr:0,mx:.5,my:.5,tx:.5,ty:.5};let ready=0;
+  const load=simg.map((s,i)=>new Promise(r=>{const im=new Image();im.onload=()=>{try{tex[i]=mk(im);sz[i]=[im.width,im.height]}catch(e){document.body.classList.add("nogl")}r()};im.onerror=r;im.src=`img/${s}.webp`}));
+  let hi=false;function size(){const w=cv.offsetWidth,h=cv.offsetHeight,d=Math.min(devicePixelRatio,1.5),S=hi&&innerWidth>980?Math.min(1.6,Math.max(innerWidth/w,innerHeight/h)):1;cv.width=Math.min(2560,Math.round(w*d*S));cv.height=Math.min(2560,Math.round(h*d*S));gl.viewport(0,0,cv.width,cv.height)}
+  size();addEventListener("resize",size);addEventListener("scroll",()=>{const nh=scrollY>30;if(nh!==hi){hi=nh;size()}},{passive:true});
+  $("#arch").addEventListener("pointermove",e=>{const r=e.currentTarget.getBoundingClientRect();st.tx=(e.clientX-r.left)/r.width;st.ty=(e.clientY-r.top)/r.height});
+  const t0=performance.now();let vis=true;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(cv);
+  function draw(){if(!ready||!vis)return;st.mx+=(st.tx-st.mx)*.05;st.my+=(st.ty-st.my)*.05;
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex[st.a]);gl.uniform1i(U("t0"),0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tex[st.b]);gl.uniform1i(U("t1"),1);
+    gl.uniform2fv(U("r0"),sz[st.a]);gl.uniform2fv(U("r1"),sz[st.b]);gl.uniform2f(U("res"),cv.width,cv.height);gl.uniform2f(U("m"),st.mx,st.my);gl.uniform1f(U("pr"),st.pr);gl.uniform1f(U("tm"),(performance.now()-t0)/1000);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+  Promise.all(load).then(()=>{if(tex.filter(Boolean).length<simg.length){document.body.classList.add("nogl");return}ready=1;(window.gsap?gsap.ticker.add(draw):(function l(){draw();requestAnimationFrame(l)})())});
+  return {st,go(i){st.b=i;st.pr=0;return st}};
+})();
+if(!GL)document.body.classList.add("nogl");
+let busy=false,timer=null,bar=null;
+function go(i){if(busy)return;i=(i+SL.length)%SL.length;if(i===cur)return;busy=true;
+  if(GL&&window.gsap&&!SITE.static){const st=GL.go(i);gsap.to(st,{pr:1,duration:1.8,ease:"power2.inOut",onComplete:()=>{st.a=i;st.pr=0;busy=false}})}else busy=false;
+  cur=i;info(i);auto()}
+function auto(){if(!window.gsap||SITE.static)return;bar&&bar.kill();bar=gsap.fromTo("#sbar",{scaleX:0},{scaleX:1,duration:6.5,ease:"none",onComplete:()=>go(cur+1)})}
+$("#snext").addEventListener("click",()=>go(cur+1));$("#sprev").addEventListener("click",()=>go(cur-1));
+$("#arch").addEventListener("mouseenter",()=>bar&&bar.pause());$("#arch").addEventListener("mouseleave",()=>bar&&bar.resume());
+/* collection track */
+const feat=H.filter(h=>h.feat).concat(H.filter(h=>!h.feat)).slice(0,8);
+$("#track").innerHTML=feat.map(h=>`<a class="vc" href="residence.html#${h.id}" data-label="${h.n}"><figure><img src="img/${h.img[0]}.webp" alt="${h.n}, ${h.d}" loading="lazy"></figure><div class="meta"><h3>${h.n}</h3><span class="pr">${A.short(h.p)}</span></div><p class="sub">${h.d} · ${h.b} bedrooms · ${h.a.toLocaleString("en-US")} sq ft</p></a>`).join("")+`<a class="vc end" href="residences.html" data-label="Villas"><div><h3>See all ${H.length} villas</h3><p class="small" style="margin-top:12px">${arrow}</p></div></a>`;
+$("#ccount").textContent=`${H.length} villas · ${A.districts.length} places`;
+/* finder */
+const F={d:"",b:0,s:"",p:120};
+$("#fd").innerHTML=`<button class="on" data-v="">Anywhere</button>`+A.districts.map(d=>`<button data-v="${d}">${d}</button>`).join("");
+function chips(id,key,num){$$(`#${id} button`).forEach(b=>b.addEventListener("click",()=>{F[key]=num?+b.dataset.v:b.dataset.v;$$(`#${id} button`).forEach(x=>x.classList.toggle("on",x===b));find()}))}
+chips("fd","d");chips("fb2","b",1);chips("fs2","s");
+$("#fpr").addEventListener("input",e=>{F.p=+e.target.value;find()});
+function find(){const L=H.filter(h=>(!F.d||h.d===F.d)&&h.b>=F.b&&(!F.s||h.s===F.s)&&(F.p>=120||h.p<=F.p*1e6)).sort((a,b)=>b.feat-a.feat||b.p-a.p);
+  $("#fpo").textContent=F.p>=120?"Any budget":`AED ${F.p}M`;
+  $("#fn").innerHTML=`${L.length}<small>${L.length===1?"villa matches":"villas match"}</small>`;
+  const g=$("#rgrid");const html=L.length?L.slice(0,3).map(card).join(""):`<div class="empty" style="grid-column:1/-1">No villas match yet. Widen the budget or choose another place.</div>`;
+  if(window.gsap&&!SITE.static&&g.children.length){gsap.to(g.children,{opacity:0,y:14,duration:.22,stagger:.03,onComplete:()=>{g.innerHTML=html;bindCards(g);gsap.from(g.children,{opacity:0,y:24,duration:.6,stagger:.06,ease:"power3.out"})}})}else{g.innerHTML=html;bindCards(g)}
+  $("#fall").textContent=L.length?`See all ${L.length} results`:"See all villas"}
+find();
+$("#fall").addEventListener("click",()=>{const fp=F.p>=120?"":(F.p<=10?"0-10000000":F.p<=30?"10000000-30000000":F.p<=60?"30000000-60000000":"");SITE.ss.set("sahra-filter",JSON.stringify({d:F.d,s:F.s,beds:F.b,b:fp}))});
+SITE.ready.push(S=>{
+  const first=document.body.classList.contains("first");
+  function heroIn(d){if(S.static){return}
+    const tl=gsap.timeline({delay:d});
+    tl.add(()=>S.heroSplit&&S.heroSplit.play(),0)
+      .from(".kick,.lead,.hbtn",{y:24,opacity:0,stagger:.08,duration:1,ease:"power3.out"},.4)
+      .fromTo("#arch",{clipPath:"inset(100% 0 0 0 round 999px 999px 22px 22px)"},{clipPath:"inset(0% 0 0 0 round 999px 999px 22px 22px)",duration:1.6,ease:"expo.inOut"},.1)
+      .from(".badge",{scale:0,rotate:-90,duration:1.2,ease:"back.out(1.6)"},1)
+      .add(auto,1.4)}
+  if(first){const o={v:0};gsap.timeline().to(o,{v:100,duration:1.6,ease:"power2.inOut",onUpdate:()=>$("#pct").textContent=Math.round(o.v)}).to("#loader",{clipPath:"inset(0 0 100% 0)",duration:1.1,ease:"expo.inOut"}).add(()=>$("#loader").remove());heroIn(1.9)}
+  else heroIn(.35);
+  if(S.static)return;
+
+  /* sand particles in the hero */
+  (()=>{const c=$("#sand"),x=c.getContext("2d");let W,Hh,P=[],B=[],mx=-9999,my=-9999;const dpr=Math.min(devicePixelRatio,1.25);
+    const spr=col=>{const s=document.createElement("canvas");s.width=s.height=64;const g=s.getContext("2d"),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,`rgba(${col},1)`);r.addColorStop(.3,`rgba(${col},.6)`);r.addColorStop(1,`rgba(${col},0)`);g.fillStyle=r;g.fillRect(0,0,64,64);return s};
+    const SL=spr("176,82,44"),SD=spr("246,198,148"),GW=spr("236,152,96");
+    function sz(){W=c.offsetWidth;Hh=c.offsetHeight;c.width=W*dpr;c.height=Hh*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+      const n=Math.min(420,Math.round(W*Hh/4200));P=[...Array(n)].map(()=>{const z=Math.random();return{x:Math.random()*W,y:Math.random()*Hh,z,r:.45+z*z*2.4,v:.12+z*1.05,a:.14+z*.6,ph:Math.random()*6.3,vx:0,vy:0}});
+      B=[...Array(3)].map(()=>({x:Math.random()*W,y:Math.random()*Hh,r:140+Math.random()*240,v:.06+Math.random()*.16,ph:Math.random()*6.3}))}
+    sz();addEventListener("resize",sz);$("#hero").addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});$("#hero").addEventListener("pointerleave",()=>{mx=my=-9999});
+    let vis=true;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(c);
+    gsap.ticker.add(t=>{if(!vis)return;x.clearRect(0,0,W,Hh);const dark=document.documentElement.dataset.mode==="dark",S=dark?SD:SL;
+      x.globalCompositeOperation=dark?"lighter":"source-over";
+      for(const b of B){b.x+=b.v;if(b.x-b.r>W)b.x=-b.r;x.globalAlpha=dark?.05:.08;x.drawImage(GW,b.x-b.r,b.y+Math.sin(t*.3+b.ph)*36-b.r,b.r*2,b.r*2)}
+      for(const p of P){const w=Math.sin(p.y*.011+t*.55)*.35+Math.sin(p.x*.0035-t*.22)*.3;
+        p.x+=p.v*(1+w)+p.vx;p.y+=Math.sin(t*1.05+p.ph)*.16*p.z+w*.35*p.z+p.vy;
+        const dx=p.x-mx,dy=p.y-my,d=dx*dx+dy*dy;if(d<18000){const f=(1-d/18000)*.5,id=1/Math.sqrt(d+1);p.vx+=dx*id*f-dy*id*f*.7;p.vy+=dy*id*f+dx*id*f*.7}
+        p.vx*=.93;p.vy*=.93;
+        if(p.x>W+10){p.x=-10;p.y=Math.random()*Hh}else if(p.x<-12)p.x=W+10;if(p.y<-10)p.y=Hh+10;else if(p.y>Hh+10)p.y=-10;
+        const s=p.r*3.4;x.globalAlpha=p.a*(.72+.28*Math.sin(t*1.8+p.ph));x.drawImage(S,p.x-s/2,p.y-s/2,s,s)}
+      x.globalAlpha=1;x.globalCompositeOperation="source-over"})})();
+  /* hero: arch grows to fill the screen */
+  const mmH=gsap.matchMedia();
+  mmH.add("(min-width:981px)",()=>{const aw=$(".archwrap");
+    const tl=gsap.timeline({scrollTrigger:{trigger:"#hero",start:"top top",end:"+=110%",pin:true,scrub:1,invalidateOnRefresh:true}});
+    tl.to(aw,{x:()=>{const r=aw.getBoundingClientRect();return innerWidth/2-(r.left+r.width/2)},y:()=>{const r=aw.getBoundingClientRect(),h=$("#hero").getBoundingClientRect();return innerHeight/2-(r.top-h.top+r.height/2)},scale:()=>{const r=aw.getBoundingClientRect();return Math.max(innerWidth/r.width,innerHeight/r.height)*1.02},ease:"power2.inOut"},0)
+      .to("#arch",{borderRadius:0,ease:"power2.inOut"},0)
+      .to(".hl",{xPercent:-30,opacity:0,ease:"power1.in"},0).to(".badge",{rotate:240,scale:0,ease:"power1.in"},0).to("#sand",{opacity:0},0)
+      .to(".sinfo",{opacity:0,duration:.3},0)});
+  /* marquee driven by scroll velocity */
+  (()=>{const tr=$("#mq");let xx=0,dir=-1;const w=()=>tr.scrollWidth/2;
+    ScrollTrigger.create({onUpdate:sv=>{dir=sv.direction===1?-1:1}});
+    gsap.ticker.add(()=>{const v=Math.abs(SITE.lenis?SITE.lenis.velocity:0);xx+=dir*(1+Math.min(v,40)*.35);const W=w();if(xx<-W)xx+=W;if(xx>0)xx-=W;tr.style.transform=`translateX(${xx}px)`})})();
+  /* arch-shaped image reveals */
+  $$(".sc figure,.vc figure").forEach(f=>gsap.fromTo(f,{clipPath:"inset(100% 0% 0% 0% round 50% 50% 0 0)"},{clipPath:"inset(0% 0% 0% 0% round 0% 0% 0 0)",duration:1.6,ease:"expo.out",scrollTrigger:{trigger:f,start:"top 92%"},clearProps:"clipPath"}));
+  /* 3D tilt on collection cards */
+  if(matchMedia("(hover:hover)").matches)$$(".vc").forEach(v=>{const f=$("figure",v);v.addEventListener("pointermove",e=>{const r=v.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;f.style.transform=`rotateY(${px*14}deg) rotateX(${-py*10}deg) translateZ(20px)`;f.style.boxShadow=`${-px*30}px ${20-py*20}px 50px rgba(60,30,10,.25)`});v.addEventListener("pointerleave",()=>{f.style.transform="";f.style.boxShadow=""})});
+  /* day: sun travels the sky, colours shift from morning to night */
+  const dk=document.documentElement.dataset.mode==="dark",skyC=dk?["#16110d","#2b1e14","#5c2c18","#0a0705"]:["#efe6d8","#ead8b6","#e9a47b","#17110d"];
+  const dtl=gsap.timeline({scrollTrigger:{trigger:"#day",start:"top 60%",end:"bottom bottom",scrub:1}});
+  dtl.fromTo("#day",{backgroundColor:skyC[0]},{backgroundColor:skyC[1],ease:"none",duration:1},0).to("#day",{backgroundColor:skyC[2],ease:"none",duration:1},1).to("#day",{backgroundColor:skyC[3],ease:"none",duration:1},2)
+     .fromTo("#sun",{x:()=>innerWidth*.05,y:()=>innerHeight*.7},{x:()=>innerWidth*.42,y:()=>innerHeight*.06,ease:"sine.out",duration:1.3},0).to("#sun",{x:()=>innerWidth*.82,y:()=>innerHeight*.78,ease:"sine.in",duration:1.3},1.3).to("#sun",{opacity:0,duration:.3},2.5)
+     .to("#stars,#moon2",{opacity:1,duration:.4},2.6).to(".day .dh h2,.day .dh p",{color:"#f1e6d4",duration:.3},2.6);
+  /* collection: skew with scroll speed */
+  ScrollTrigger.addEventListener("scrollEnd",()=>gsap.to(".vc",{skewX:0,duration:.8,ease:"elastic.out(1,.5)"}));
+  $$(".pillimg").forEach((p,i)=>gsap.from(p,{width:0,duration:1.2,ease:"expo.out",scrollTrigger:{trigger:".mani",start:"top 70%"},delay:i*.12}));
+  const mm=gsap.matchMedia();
+  mm.add("(min-width:760px)",()=>{const tr=$("#track");const dist=()=>tr.scrollWidth-innerWidth;
+    const tw=gsap.to(tr,{x:()=>-dist(),ease:"none",scrollTrigger:{trigger:"#coll",start:"top top",end:()=>"+="+dist(),pin:true,scrub:1,invalidateOnRefresh:true,onUpdate:s=>{gsap.set("#cprog",{scaleX:s.progress});gsap.to(".vc",{skewX:gsap.utils.clamp(-8,8,s.getVelocity()/-220),duration:.4,overwrite:"auto"})}}});
+    $$(".vc figure img").forEach(im=>gsap.fromTo(im,{xPercent:-6},{xPercent:6,ease:"none",scrollTrigger:{trigger:im.closest(".vc"),containerAnimation:tw,start:"left right",end:"right left",scrub:true}}))});
+  mm.add("(max-width:759px)",()=>{const tr=$("#track");tr.style.overflowX="auto";tr.style.width="auto";tr.style.scrollSnapType="x mandatory";$("#coll").style.height="auto";$("#coll").style.padding="80px 0"});
+  const cards=$$(".sc");cards.forEach((c,i)=>{if(i===cards.length-1)return;gsap.to(c,{scale:.95,ease:"none",scrollTrigger:{trigger:cards[i+1],start:"top bottom",end:"top 20%",scrub:true}})});
+  gsap.from(".fpanel,.fres",{y:40,opacity:0,stagger:.1,duration:1,ease:"power3.out",scrollTrigger:{trigger:".fgrid",start:"top 80%"}});
+  ScrollTrigger.sort();ScrollTrigger.refresh();
+});
+}
+
+/* ===== panorama, calculator, areas ===== */
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(window.gsap&&window.ScrollTrigger&&!calm){
+  const W=$$(".pbig .pw"),C=$$(".pcap");
+  const tl=gsap.timeline({scrollTrigger:{trigger:"#pano",start:"top top",end:"bottom bottom",scrub:1}});
+  tl.fromTo(".p-desert img",{xPercent:0,scale:1.12},{xPercent:-24,scale:1,duration:2.2,ease:"none"},0)
+    .from(W,{yPercent:120,opacity:0,stagger:.12,duration:.5},0)
+    .to(".psun",{opacity:.9,y:-60,duration:1},.2)
+    .to(C[0],{opacity:1,y:0,duration:.25},.35).to(C[0],{opacity:0,y:-30,duration:.2},.9)
+    .to(W,{yPercent:-60,opacity:0,stagger:.06,duration:.4},.85)
+    .to(C[1],{opacity:1,y:0,duration:.25},1.05).to(C[1],{opacity:0,y:-30,duration:.2},1.6)
+    .to(".p-sea",{clipPath:"circle(150% at 50% 62%)",duration:1,ease:"power2.inOut"},1.35)
+    .fromTo(".p-sea img",{xPercent:0,scale:1.25},{xPercent:-12,scale:1,duration:1.4,ease:"none"},1.35)
+    .to(".psun",{y:80,opacity:.5,duration:1},1.4)
+    .to(C[2],{opacity:1,y:0,duration:.25},2.1)
+    .to(".pmeter b",{scaleX:1,duration:2.6,ease:"none"},0);
+}
+/* calculator */
+const R={AED:[1,"AED "],USD:[.2723,"$"],GBP:[.2146,"£"],EUR:[.2506,"€"]};let cur="AED";
+const f=v=>{const[r,s]=R[cur];const x=v*r;return s+(x>=1e6?(x/1e6).toFixed(x>=1e7?1:2)+"M":Math.round(x).toLocaleString("en-US"))};
+const g=id=>document.getElementById(id);
+function calc(){const P=+g("kp").value*1e6,D=+g("kd").value/100,r=+g("kr").value/1200,n=+g("kt").value*12,y=+g("ky").value/100;
+  const L=P*(1-D),M=r?L*r/(1-Math.pow(1+r,-n)):L/n,rent=P*y,cov=Math.min(100,Math.round(rent/12/M*100));
+  g("kpo").textContent=f(P);g("kdo").textContent=g("kd").value+"%";g("kro").textContent=(+g("kr").value).toFixed(2)+"%";g("kto").textContent=g("kt").value+" years";g("kyo").textContent=(+g("ky").value).toFixed(2)+"%";
+  g("kmo").textContent=f(M);g("kla").textContent=f(L);g("kda").textContent=f(P*D);g("kfe").textContent=f(P*.06);g("kre").textContent=f(rent);g("kcov").textContent=cov+"%";
+  g("kfill").style.strokeDashoffset=314.16*(1-cov/100);
+  g("kgv").textContent=P>=2e6?"This price qualifies for the UAE 10-year Golden Visa (property of AED 2M or more).":"Below AED 2M — not eligible for the property Golden Visa.";
+  $$(".kform input").forEach(i=>i.style.setProperty("--p",((i.value-i.min)/(i.max-i.min)*100)+"%"))}
+$$(".kform input").forEach(i=>i.addEventListener("input",calc));
+$$(".kcur button").forEach(b=>b.addEventListener("click",()=>{cur=b.dataset.cur;$$(".kcur button").forEach(x=>x.classList.toggle("on",x===b));calc()}));
+calc();
+/* areas */
+const AR=[["Saadiyat Island","v-reflect","45 min","Beach · Louvre · Golf","From AED 18M"],["Palm Jumeirah","palms","25 min","Private beaches","From AED 22M"],["Al Barari","cabana","20 min","Botanical gardens","From AED 14M"],["Jumeirah Bay","v-render","22 min","Island living","From AED 60M"],["Ras Al Khaimah","cliff","55 min","Mountains · Coast","From AED 9M"],["Al Faya Desert","d-ridge","50 min","Dunes · Stars","From AED 11M"]];
+g("agrid").innerHTML=AR.map(a=>`<a class="acard" href="residences.html"><img src="img/t/${a[1]}.webp" alt="${a[0]}" loading="lazy"><span class="pr">${a[4]}</span><div class="in"><h3>${a[0]}</h3><div class="meta"><span>✈ ${a[2]}</span><span>${a[3]}</span></div></div></a>`).join("");
+if(window.gsap&&window.ScrollTrigger&&!calm){
+  gsap.from(".acard",{y:120,rotateX:-18,opacity:0,stagger:.1,duration:1.3,ease:"expo.out",scrollTrigger:{trigger:"#agrid",start:"top 85%"}});
+  gsap.from(".kout",{y:80,opacity:0,duration:1.2,ease:"expo.out",scrollTrigger:{trigger:".kgrid",start:"top 80%"}});
+  $$(".acard").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();gsap.to(c,{rotateY:(e.clientX-r.left-r.width/2)/r.width*10,rotateX:-(e.clientY-r.top-r.height/2)/r.height*10,transformPerspective:900,duration:.5})});c.addEventListener("pointerleave",()=>gsap.to(c,{rotateX:0,rotateY:0,duration:.8}))});
+}
+}
+</script>
+<script src="assets/polish.js"></script>
+<script>/* Dec 2026: make sure the footer wordmark always rises into view */
+(function(){var g=document.querySelector('.giant');if(!g)return;addEventListener('load',function(){setTimeout(function(){window.ScrollTrigger&&ScrollTrigger.refresh()},400)});
+if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){setTimeout(function(){if(window.gsap)gsap.to(g.children,{yPercent:0,duration:1.2,stagger:.06,ease:'expo.out',overwrite:true});else[].forEach.call(g.children,function(s){s.style.transform='none'})},250);o.disconnect()}})},{threshold:.15}).observe(g)})();</script>
+<script src="wt-forms.js" data-site="sahra" defer></script>
+<script src="wt-fab.js?v=ud1208" data-site="sahra" defer></script>
+<script src="wt-mobilefix.js?v=2" defer></script>
+</body>
+</html>
