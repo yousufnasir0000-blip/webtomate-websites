@@ -1,0 +1,59 @@
+/* novara-fix v6 */
+.cn-meter,.pv-cue,.cn-follow{display:none!important}
+.site-header .wt-lx{color:inherit!important}
+.site-header .wt-lx>.wt-lb{color:inherit!important;background:transparent!important;border-color:color-mix(in srgb,currentColor 32%,transparent)!important}
+.site-header .wt-lx>.wt-lb svg{stroke:currentColor}
+@media (max-width:1100px){
+  .floaters{display:flex!important;right:14px;bottom:calc(76px + env(safe-area-inset-bottom))}
+  .floaters .dm-btn{display:none!important}
+  .chat-panel{z-index:420!important;left:12px!important;right:12px!important;width:auto!important;max-width:none!important;bottom:calc(140px + env(safe-area-inset-bottom))!important;max-height:calc(100svh - 220px)!important}
+  .floaters .chat-btn{width:52px;height:52px;border-radius:50%;box-shadow:0 8px 24px rgba(20,20,22,.28)}
+}
+@media (max-width:899.98px){
+  .doc__media{max-width:none!important;width:100%!important;grid-column:1/-1!important}
+  .doc__media img{width:100%!important;height:auto;aspect-ratio:4/5;object-fit:cover}
+}
+/* v7: hero text always visible from first paint */
+.js .hero h1,.hero__w,.hero__head>*,.hero__body>*{animation:none!important}
+@media (max-width:700px){
+  .hero{min-height:100svh}
+  .hero__sub,.hero__rating,.hero__facts,.hero__actions,.hero .pv-avail{display:none!important}
+  .hero__inner{justify-content:flex-end!important;padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
+  .hero h1{font-size:clamp(2.1rem,9.6vw,2.6rem)!important;line-height:1.08!important}
+  .hero .eyebrow{font-size:.6875rem}
+  .hero__scrim{background:linear-gradient(to bottom,rgba(16,16,18,.15) 0%,rgba(16,16,18,.05) 35%,rgba(16,16,18,.72) 78%,rgba(16,16,18,.85) 100%)!important}
+  .hero__media img{object-position:38% 20%!important}
+}
+
+.pv-calc__big sup{display:none}
+
+/* sticky side-text v1 (2026-12-10): short column follows the scroll wherever the other column is longer */
+@media (min-width:1001px){
+  .ab-std__grid,.ab-team__grid,.tm-staff__grid,.gl-how__grid,.bk-prep__grid,.svc-group,.svc-split{align-items:start}
+  .ab-std__head,.ab-team__head,.tm-staff__head,.gl-how__head,.bk-prep__head,.svc-group__head,.svc-split__head{position:sticky;top:calc(var(--header-h,80px) + 32px);align-self:start}
+}
+@media (min-width:901px){
+  .nv-prof__grid>*{position:sticky;top:110px;align-self:start}
+}
+/* Dec 12 2026: one hero design on every page; on mobile the photo comes first and is fully visible on the first screen */
+@media (max-width:1023.98px){
+ .page-hero__grid{display:grid;grid-template-columns:minmax(0,1fr)!important}
+ .page-hero__media{order:-1;grid-column:1/-1!important;margin:0 0 22px!important;aspect-ratio:16/10!important;max-height:34svh;width:100%!important}
+ .page-hero__media img{object-position:50% 25%!important}
+ .page-hero{padding-top:28px!important}
+}
+/* Dec 12 2026: chat — question chips as spaced, centred pills; chat scrolls with the mouse wheel / finger */
+.chat__chips{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center;gap:8px!important;padding:14px 16px 16px!important;border-top:1px solid var(--hairline)!important}
+.chat__chips button{flex:0 0 auto;border:1px solid var(--hairline-strong)!important;border-radius:999px!important;padding:8px 15px!important;min-height:38px!important;text-align:center!important;font-size:.84rem!important;line-height:1.2;background:var(--surface,#fff)!important;color:var(--ink-navy)!important}
+.chat__chips button:hover,.chat__chips button:focus-visible{padding-left:15px!important;background:var(--ink-navy)!important;color:var(--ivory)!important;border-color:var(--ink-navy)!important}
+html[data-theme="dark"] .chat__chips button{background:#17171A!important;color:#ECE5D9!important;border-color:rgba(236,229,217,.22)!important}
+html[data-theme="dark"] .chat__chips button:hover{background:#ECE5D9!important;color:#0B0B0C!important}
+.chat__body{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;min-height:0}
+.chat-panel{overscroll-behavior:contain}
+@media (max-width:600px){.chat__chips{padding:12px 12px 14px!important;gap:7px!important}.chat__chips button{font-size:.8rem!important;padding:7px 12px!important}}
+/* Dec 12 2026: hero FX v2 — 3D gold-particle tooth + depth dust (premium/hero-fx.js) */
+.nfx-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero.nfx .hero__inner{position:relative;z-index:3}
+.hero.nfx .pv-avail{z-index:4}
+.hero.nfx .hero__media,.hero.nfx .cn-depth{transition:filter 1.8s cubic-bezier(.2,.7,.2,1)}
+.hero.nfx-intro .hero__media,.hero.nfx-intro .cn-depth{filter:brightness(.34) saturate(.7)}

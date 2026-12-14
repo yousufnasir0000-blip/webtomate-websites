@@ -1,0 +1,74 @@
+/* Webtomate dental "cinema" motion layer v2 (Dec 2026) */
+:root{--cn-accent:#B08D57;--cn-ink:#121212;--cn-paper:#F7F3EC;--cn-serif:"Cormorant Garamond","Cormorant Fallback",Georgia,serif}
+
+/* loader (premium only, first page of a visit) */
+.cn-loader{position:fixed;inset:0;z-index:10001;background:var(--cn-ink);color:var(--cn-paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+.cn-loader__word{font-family:var(--cn-serif);font-size:clamp(56px,9vw,150px);line-height:1;letter-spacing:.01em;overflow:hidden;display:flex}
+.cn-loader__word span{display:inline-block}
+.cn-loader__line{width:min(320px,60vw);height:1px;background:rgba(247,243,236,.2);position:relative;overflow:hidden}
+.cn-loader__line i{position:absolute;inset:0;background:var(--cn-accent);transform:scaleX(0);transform-origin:0 50%}
+.cn-loader__n{font-size:.75rem;letter-spacing:.3em;font-variant-numeric:tabular-nums;opacity:.7}
+
+/* hero film (premium) */
+.cn-film{position:absolute;inset:0;z-index:2;pointer-events:none}
+.cn-scene{position:absolute;inset:0;overflow:hidden;clip-path:circle(0% at 50% 55%)}
+.cn-scene img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.cn-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,11,.72) 0%,rgba(10,10,11,.15) 55%,rgba(10,10,11,.25) 100%)}
+.cn-scene--2{clip-path:inset(0 0 0 100%)}
+.cn-cap{position:absolute;left:clip(24px,6vw,96px);left:clamp(24px,6vw,96px);right:clamp(24px,6vw,96px);bottom:clamp(70px,14vh,150px);z-index:2;color:#F7F3EC}
+.cn-cap small{display:block;text-shadow:0 1px 12px rgba(0,0,0,.5);font-weight:600;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#E3CA9A;margin-bottom:14px;opacity:0}
+.cn-cap h2{font-family:var(--cn-serif);font-weight:400;font-size:clamp(44px,7.4vw,124px);line-height:.98;margin:0;color:#F7F3EC;max-width:13ch}
+.cn-cap h2 em{font-style:italic;color:#E3CA9A}
+.cn-w{display:inline-block!important;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.cn-w>span{display:inline-block!important}
+.cn-meter{position:absolute;right:clamp(24px,4vw,64px);top:50%;z-index:4;display:flex;flex-direction:column;gap:10px;transform:translateY(-50%)}
+.cn-meter i{display:block;width:2px;height:34px;background:rgba(247,243,236,.3);position:relative;overflow:hidden}
+.cn-meter i b{position:absolute;inset:0;background:#E3CA9A;transform:scaleY(0);transform-origin:50% 0}
+@media(max-width:900px){.cn-meter{display:none}}
+
+/* split headings */
+.cn-split .cn-w>span{transition:none}
+html.cn-ready .cn-split:not(.cn-in) .cn-w>span{visibility:hidden}
+
+/* image reveals */
+.cn-reveal{overflow:hidden}
+html.cn-ready .cn-reveal:not(.cn-in){clip-path:inset(0 0 100% 0)}
+.cn-reveal img{transform-origin:50% 50%}
+
+/* kinetic band */
+.cn-kin{overflow:hidden;padding:clamp(48px,7vw,110px) 0;background:var(--cn-band-bg,var(--cn-paper));border-top:1px solid rgba(18,18,18,.1);border-bottom:1px solid rgba(18,18,18,.1);user-select:none}
+.cn-kin__row{white-space:nowrap;font-family:var(--cn-serif);font-weight:400;font-size:clamp(64px,11vw,190px);line-height:1.02;letter-spacing:-.02em;color:var(--cn-ink);will-change:transform}
+.cn-kin__row span{display:inline-block;padding-right:.35em}
+.cn-kin__row em{color:var(--cn-accent)}
+.cn-kin__row--o{color:transparent;-webkit-text-stroke:1.2px color-mix(in srgb,var(--cn-ink) 55%,transparent)}
+
+/* hover-follow image on treatment rows (premium, desktop) */
+.cn-follow{position:fixed;left:0;top:0;z-index:60;width:300px;height:380px;pointer-events:none;border-radius:6px;overflow:hidden;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .35s,transform .45s cubic-bezier(.2,.75,.15,1);box-shadow:0 40px 80px -30px rgba(18,18,18,.5)}
+.cn-follow.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.cn-follow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.15);transition:opacity .4s,transform .8s cubic-bezier(.2,.75,.15,1)}
+.cn-follow img.on{opacity:1;transform:scale(1)}
+.treat__row{transition:padding .45s cubic-bezier(.2,.75,.15,1),color .3s}
+@media(min-width:901px){.treat__row:hover{padding-left:28px!important}}
+
+/* custom cursor (premium, desktop) */
+.cn-cur{opacity:0;position:fixed;left:0;top:0;z-index:10000;pointer-events:none;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--cn-accent);mix-blend-mode:normal;transition:width .3s,height .3s,margin .3s,background .3s}
+.cn-cur.big{width:78px;height:78px;margin:-39px 0 0 -39px;background:rgba(176,141,87,.92);display:grid;place-items:center}
+.cn-cur.big::after{content:attr(data-l);color:#fff;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase}
+.cn-cur.link{width:44px;height:44px;margin:-22px 0 0 -22px;background:rgba(176,141,87,.25)}
+@media(pointer:coarse),(max-width:900px){.cn-cur,.cn-follow{display:none!important}}
+
+/* footer wordmark */
+.cn-mark{text-align:center;margin:clamp(40px,6vw,90px) auto 0;padding:0 16px;user-select:none;overflow:hidden}
+.cn-mark__w{display:block;font-family:var(--cn-serif);font-weight:400;font-size:clamp(84px,17vw,300px);line-height:.86;letter-spacing:-.025em;white-space:nowrap;overflow:hidden;padding-bottom:.06em}
+.cn-mark__w span{display:inline-block;background:linear-gradient(180deg,var(--cn-mark-a,#F7F3EC) 10%,var(--cn-mark-b,#CDB083) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cn-mark__s{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:18px;padding-bottom:28px;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--cn-mark-b,#CDB083)}
+.cn-mark__s::before,.cn-mark__s::after{content:"";width:clamp(30px,8vw,110px);height:1px;background:currentColor;opacity:.5}
+.cn-depth{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s;pointer-events:none}
+.cn-depth.on{opacity:1}
+
+/* quote word fill */
+.cn-fill .cn-fw{opacity:.16;transition:opacity .2s}
+
+@media(prefers-reduced-motion:reduce){html.cn-ready .cn-split:not(.cn-in) .cn-w>span,html.cn-ready .cn-reveal:not(.cn-in){transform:none;clip-path:none}.cn-loader{display:none}}
+
+.cn-cur.on{opacity:1}
