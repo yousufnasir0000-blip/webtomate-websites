@@ -1,0 +1,7 @@
+# Halden Dental Studio
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /demos/halden/404.html
+
+Sitemap: https://halden.webtomate.site/sitemap.xml
