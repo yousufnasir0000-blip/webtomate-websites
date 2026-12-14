@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your Portal — Webtomate</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=pr1208c">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../assets/favicon.svg" width="30" height="30" alt=""><span>Webtomate</span></a>
+  <nav class="nav" style="display:flex" aria-label="Portal"><button class="btn ghost sm noprint" type="button" onclick="WT.toggleMode()">Light / dark</button><button class="btn ghost sm noprint" type="button" onclick="WT.logout()">Sign out</button></nav>
+</div></header>
+<main class="band"><div class="wrap" id="main"><p class="muted">Loading…</p></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="portal.js"></script>
+<script>
+{
+  const { sb, esc, money, date, month, label, badge } = WT;
+  const main = document.getElementById("main");
+  (async () => {
+    const me = await WT.guard("client");
+    if (!me) return;
+    const [{ data: c }, { data: projects }, { data: tasks }, { data: pays }, { data: reports }] = await Promise.all([
+      sb.from("clients").select("*").eq("id", me.client_id).maybeSingle(),
+      sb.from("projects").select("*").order("created_at"),
+      sb.from("tasks").select("*").order("created_at"),
+      sb.from("payments").select("*").order("due_date", { ascending: false }),
+      sb.from("monthly_reports").select("*").order("month", { ascending: false }),
+    ]);
+    const ts = tasks || [];
+    const proj = (projects || []).map((p) => {
+      const t = ts.filter((x) => x.project_id === p.id), done = t.filter((x) => x.done).length, pct = t.length ? Math.round((done / t.length) * 100) : (p.status === "live" ? 100 : 0);
+      return `<div class="panel"><div class="bar2" style="margin-bottom:8px"><div><h2 style="margin:0">${esc(p.name)}</h2><span class="small muted">${label(p.type)}${p.due_date ? " · target " + date(p.due_date) : ""}</span></div>${badge(p.status)}</div>
+        <div class="prog2"><i style="width:${pct}%"></i></div><p class="small muted" style="margin:6px 0 0">${pct}% complete${p.live_url ? ` · <a href="${esc(p.live_url)}" target="_blank" rel="noopener">View it live</a>` : ""}</p>
+        ${t.length ? `<ul class="tasks">${t.map((x) => `<li>${x.done ? "✓" : "○"} <span${x.done ? ' class="muted"' : ""}>${esc(x.title)}</span></li>`).join("")}</ul>` : ""}</div>`;
+    }).join("") || '<div class="empty">Your project will appear here once it starts.</div>';
+    const rep = (reports || []).map((r) => `<article class="report"><div class="bar2" style="margin:0"><h2 style="margin:0;font-family:var(--serif);font-size:24px">${month(r.month)}</h2><button class="btn ghost sm noprint" onclick="window.print()">Print / save PDF</button></div>
+      <div class="kpis">
+        <div class="kpi"><small>Calls answered</small><b>${r.calls_answered ?? 0}</b></div>
+        <div class="kpi"><small>Chats handled</small><b>${r.chats_handled ?? 0}</b></div>
+        <div class="kpi"><small>New leads</small><b>${r.new_leads ?? 0}</b></div>
+        <div class="kpi"><small>Appointments booked</small><b>${r.bookings ?? 0}</b></div>
+        <div class="kpi"><small>New reviews</small><b>${r.reviews ?? 0}</b></div>
+        <div class="kpi"><small>Estimated revenue</small><b>${money(r.revenue_estimate)}</b></div>
+      </div>
+      ${r.summary ? `<h3>Summary</h3><p>${esc(r.summary).replace(/\n/g, "<br>")}</p>` : ""}
+      ${r.next_steps ? `<h3>Next month</h3><p>${esc(r.next_steps).replace(/\n/g, "<br>")}</p>` : ""}</article>`).join("") || '<div class="empty">Your first monthly report will appear here at the end of your first month.</div>';
+    const pay = (pays || []).length ? `<div class="wrapt"><table class="tbl"><thead><tr><th>Type</th><th>Amount</th><th>Due</th><th>Status</th></tr></thead><tbody>${pays.map((p) => `<tr><td>${label(p.kind)}</td><td class="num">${money(p.amount)}</td><td>${date(p.due_date)}</td><td>${badge(p.status)}</td></tr>`).join("")}</tbody></table></div>` : '<div class="empty">No invoices yet.</div>';
+    main.innerHTML = `<p class="kicker">Client portal</p><h1>${esc(c?.business_name || "Welcome")}</h1>
+      <p class="lede">Your projects, monthly results and invoices in one place. Questions? Email <b>webtomate.agency@gmail.com</b>.</p>
+      <div class="kpis"><div class="kpi"><small>Plan</small><b style="font-size:22px">${esc(c?.package || "—")}</b></div><div class="kpi"><small>Client since</small><b style="font-size:22px">${date(c?.start_date)}</b></div><div class="kpi"><small>Status</small><b style="font-size:22px">${label(c?.status || "")}</b></div></div>
+      <h2 style="margin-top:28px">Your projects</h2>${proj}
+      <h2 style="margin-top:28px">Monthly reports</h2>${rep}
+      <h2 style="margin-top:28px">Invoices</h2><div class="panel">${pay}</div>`;
+  })();
+}
+</script>
+</body>
+</html>

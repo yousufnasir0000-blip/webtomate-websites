@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Webtomate</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=pr1208c">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<div class="mobilebar"><a class="brand" href="#overview"><img src="../assets/favicon.svg" width="28" height="28" alt=""><span>Admin</span></a><button class="menu" style="display:block" id="mb">Menu</button></div>
+<div class="pt">
+<nav class="side" id="side" aria-label="Admin">
+  <a class="brand" href="../index.html"><img src="../assets/favicon.svg" width="28" height="28" alt=""><span>Webtomate</span></a>
+  <a href="#overview">Overview</a>
+  <a href="#leads">Leads</a>
+  <a href="#clients">Clients</a>
+  <a href="#projects">Projects</a>
+  <a href="#payments">Payments</a>
+  <a href="#reports">Monthly reports</a>
+  <div class="grow"></div>
+  <button class="link" type="button" onclick="WT.toggleMode()">Light / dark mode</button>
+  <button class="link" type="button" onclick="WT.logout()">Sign out</button>
+  <small id="who"></small>
+</nav>
+<main class="main" id="main"><p class="muted">Loading…</p></main>
+</div>
+<dialog id="dlg"><form id="dform" method="dialog" novalidate></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="portal.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
