@@ -1,0 +1,164 @@
+<!-- title: Residence · Marea -->
+<!-- desc: Residence details, gallery, floor plan and private viewing requests from Marea Residences Dubai. -->
+<!-- page: residence -->
+<<CSS>>
+.dhero{padding-top:clamp(110px,12vw,150px)}
+.gal{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:10px;height:min(74svh,720px)}
+.gal button{position:relative;overflow:hidden;border-radius:6px;background:var(--bg3)}
+.gal button:first-child{grid-row:1/3}
+.gal img{position:absolute;inset:0;transition:transform 1.4s var(--ease)}
+.gal button:hover img{transform:scale(1.04)}
+.gal .all{position:absolute;right:14px;bottom:14px;z-index:2}
+@media(max-width:700px){.gal{grid-template-columns:1fr;grid-template-rows:auto;height:auto}.gal button{aspect-ratio:4/3}.gal button:first-child{grid-row:auto}.gal button:nth-child(n+3){display:none}}
+.dhead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:end;padding-block:clamp(36px,5vw,64px) 30px;border-bottom:1px solid var(--line)}
+.dhead h1{font-size:clamp(54px,8vw,128px)}
+.dhead .pr{font-size:clamp(28px,3vw,44px);font-weight:300}
+.dhead .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr);gap:clamp(32px,5vw,80px);padding-block:clamp(40px,5vw,70px)}
+.layout>aside{position:relative}
+.side{position:sticky;top:100px;border:1px solid var(--line2);border-radius:8px;padding:26px;background:var(--bg2);display:grid;gap:18px}
+.side .adv{display:flex;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.av{width:54px;height:54px;border-radius:50%;background:var(--cop);color:var(--on);display:grid;place-items:center;font-family:var(--serif);font-size:22px;flex:none}
+.spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line)}
+.spec div{padding:22px 16px 22px 0;border-right:1px solid var(--line)}.spec div:not(:first-child){padding-left:16px}.spec div:last-child{border-right:0}
+.spec b{display:block;font-weight:200;font-size:clamp(34px,3.4vw,52px);line-height:1;letter-spacing:-.03em}
+@media(max-width:700px){.spec{grid-template-columns:1fr 1fr}.spec div:nth-child(2){border-right:0}.spec div:nth-child(3){padding-left:0}.spec div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.blk{padding-top:clamp(44px,5vw,70px)}
+.blk h2{font-family:var(--serif);font-weight:300;font-size:clamp(36px,4vw,60px);margin-bottom:20px;line-height:1}
+.feats{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px}
+.feats li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.feats li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cop);flex:none}
+@media(max-width:700px){.feats{grid-template-columns:1fr}}
+.keyt{width:100%;border-collapse:collapse}.keyt td{padding:12px 0;border-bottom:1px solid var(--line)}.keyt td:last-child{text-align:right}
+.plan{border:1px solid var(--line);border-radius:8px;padding:20px;background:var(--bg2)}
+.plan .pt{display:flex;gap:8px;margin-bottom:14px}
+.plan svg{width:100%;height:auto;display:block}
+.plan svg rect.r{fill:none;stroke:var(--ink);stroke-width:1.2}
+.plan svg rect.hl{fill:color-mix(in srgb,var(--copc) 22%,transparent)}
+.plan svg text{fill:var(--ink);font-size:11px;font-family:var(--disp);letter-spacing:.06em}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--bg2)}
+.rng{display:grid;gap:8px;margin-bottom:18px}
+.rng .hd{display:flex;justify-content:space-between;font-size:14px}
+.rng input{width:100%;accent-color:#e3a57f;min-height:28px}
+.calc .out b{display:block;font-weight:200;font-size:clamp(40px,4.4vw,64px);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.calc .bar{height:10px;border-radius:99px;background:var(--bg3);overflow:hidden;display:flex;margin:16px 0 8px}
+.calc .bar i{display:block;height:100%}
+@media(max-width:700px){.calc{grid-template-columns:1fr}}
+.mapw{position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);aspect-ratio:16/9}
+.mapw svg{position:absolute;inset:0;width:100%;height:100%}
+.near{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px;margin-top:16px}
+.near li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.sim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.side{position:static}.dhead{grid-template-columns:1fr}}
+@media(max-width:900px){.sim{grid-template-columns:1fr}}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:95;background:rgba(4,10,20,.95);display:grid;grid-template-rows:auto 1fr auto;visibility:hidden;opacity:0;color:#f3ece1}
+#lb .top{display:flex;justify-content:space-between;align-items:center;padding:16px max(4vw,16px)}
+#lb .stage{position:relative;overflow:hidden}
+#lb .stage img{position:absolute;inset:0;object-fit:contain;padding:0 max(4vw,16px)}
+#lb .bot{display:flex;justify-content:center;gap:8px;padding:16px}
+#lb .bot button{width:84px;aspect-ratio:4/3;border-radius:4px;overflow:hidden;opacity:.5;border:2px solid transparent}
+#lb .bot button.on{opacity:1;border-color:#e3a57f}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);z-index:2}
+<<BODY>>
+<section class="dhero wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-label="Marea">Home</a><span>/</span><a href="residences.html" data-label="Estates">Estates</a><span>/</span><span id="cr">Residence</span></nav>
+  <div class="gal" id="gal"></div>
+  <div class="dhead">
+    <div><div class="tags" id="tags"></div><h1 class="ser" id="title"><span class="ln"><span id="tname">Residence</span></span></h1><p class="loc small" id="tloc" style="margin-top:14px;font-size:15px"></p></div>
+    <div style="display:grid;gap:12px;justify-items:start"><p class="pr cop" id="tprice"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pill save-d" id="saveD">Save to shortlist</button><button class="pill cmp" id="cmpD" data-id="">Compare</button><button class="pill" id="share">Copy link</button></div></div>
+  </div>
+</section>
+<section class="wrap">
+  <div class="layout">
+    <div>
+      <div class="spec" id="spec"></div>
+      <div class="blk"><h2>The residence</h2><p id="desc" style="font-size:clamp(18px,1.6vw,22px);max-width:62ch;line-height:1.65" data-lines></p></div>
+      <div class="blk"><h2>Features</h2><ul class="feats" id="feats"></ul></div>
+      <div class="blk"><h2>Key facts</h2><table class="keyt" id="keyt"></table></div>
+      <div class="blk"><h2>Floor plan</h2><div class="plan"><div class="pt"><button class="pill on" data-f="0">Ground floor</button><button class="pill" data-f="1">First floor</button></div><svg id="plan" viewBox="0 0 600 360" role="img" aria-label="Indicative floor plan"></svg><p class="small" style="margin-top:10px">Indicative layout for illustration. Hover a room to highlight it.</p></div></div>
+      <div class="blk"><h2>Payment estimate</h2><div class="calc">
+        <div><div class="rng"><div class="hd"><span>Down payment</span><b id="dpv">25%</b></div><input type="range" id="dp" min="20" max="80" step="5" value="25" aria-label="Down payment percent"></div>
+          <div class="rng"><div class="hd"><span>Term</span><b id="yrv">20 years</b></div><input type="range" id="yr" min="5" max="25" step="1" value="20" aria-label="Loan term in years"></div>
+          <div class="rng"><div class="hd"><span>Interest rate</span><b id="rtv">4.5%</b></div><input type="range" id="rt" min="2.5" max="7" step="0.25" value="4.5" aria-label="Interest rate"></div></div>
+        <div class="out"><span class="small">Estimated monthly payment</span><b id="mo">AED 0</b><div class="bar"><i id="b1" style="background:var(--copc)"></i><i id="b2" style="background:var(--mute)"></i></div><p class="small"><span style="color:var(--copc)">■</span> Down payment <span id="dpa"></span> &nbsp; <span>■</span> Loan <span id="la"></span></p><p class="small" style="margin-top:12px">Indicative only, not an offer of finance. Excludes the 4% DLD fee and agency fees.</p></div></div></div>
+      <div class="blk"><h2>Location</h2><div class="mapw"><div id="map"></div></div><ul class="near" id="near"></ul></div>
+    </div>
+    <aside><div class="side" id="side">
+      <div class="adv"><div class="av" id="avi">LH</div><div><p style="font-size:17px" id="avn">Layla Haddad</p><p class="small">Senior adviser · replies within a day</p></div></div>
+      <div class="bkcta"><p class="eyebrow">Private viewing</p><p class="small" style="margin:6px 0 14px">Pick a day and a time in the live calendar. In person or on a video call.</p><button class="pill cp" type="button" id="bkbtn" style="min-height:52px;width:100%">Open booking calendar</button></div>
+      <form data-enquiry="estate-page" id="eq" novalidate style="display:grid;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)">
+        <p class="eyebrow">Or ask a question</p>
+        <div class="f"><label for="qn">Full name</label><input id="qn" name="name" autocomplete="name"></div>
+        <div class="f"><label for="qe">Email</label><input id="qe" name="email" type="email" autocomplete="email"></div>
+        <div class="f"><label for="qp">Phone or WhatsApp</label><input id="qp" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="f"><label for="qm">Message</label><textarea id="qm" name="message" rows="3">I would like the floor plans and service charges for this estate.</textarea></div>
+        <button class="pill" type="submit" style="min-height:48px">Send enquiry</button><p class="ok small" role="status"></p>
+      </form>
+      <p class="small">Reference <span id="ref"></span> · Sample listing</p>
+    </div></aside>
+  </div>
+  <div class="blk" style="padding-bottom:clamp(60px,8vw,110px)"><div class="sechead"><h2 class="ser" style="font-size:clamp(44px,6vw,96px)">Similar estates</h2><a class="arrow" href="residences.html" data-label="Estates">All estates</a></div><div class="sim" id="sim"></div></div>
+</section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo gallery"><div class="top"><span id="lbc" class="small" style="color:#c9ced8">1 / 4</span><button class="pill" id="lbx" style="color:#f3ece1;border-color:rgba(243,236,225,.3)">Close</button></div><div class="stage" id="lbs"><button class="ico nv" id="lbp" style="left:max(4vw,16px);color:#f3ece1" aria-label="Previous photo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button><button class="ico nv" id="lbn" style="right:max(4vw,16px);color:#f3ece1" aria-label="Next photo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div><div class="bot" id="lbb"></div></div>
+<<JS>>
+{
+const {$,$$,card,bindCards,isFav,toggleFav,toast,ICON}=SITE,A=window.MAREA,H=A.homes;
+const id=(location.hash||"").slice(1);const h=H.find(x=>x.id===id)||H[0];
+document.title=h.n+" · Marea";
+const advisers=[["Layla Haddad","LH"],["James Whitmore","JW"],["Arjun Mehta","AM"],["Sofia Laurent","SL"]];const adv=advisers[H.indexOf(h)%4];
+$("#avi").textContent=adv[1];$("#avn").textContent=adv[0];
+$("#cr").textContent=h.n;$("#tname").textContent=h.n;$("#tloc").innerHTML=`<span style="display:inline-flex;gap:6px;align-items:center">${ICON.pin.replace("<svg",'<svg width="15" height="15"')}${h.d} · ${h.v}</span>`;
+$("#tprice").textContent=(h.s==="Off-plan"?"From ":"")+A.aed(h.p);$("#ref").textContent="AUR-"+(1000+H.indexOf(h)*37);
+$("#tags").innerHTML=`<span class="tagb ${h.s==="Off-plan"?"cpb":""}">${h.tag}</span><span class="tagb">${h.t}</span><span class="tagb">${h.s}</span>`;
+$("#gal").innerHTML=h.img.slice(0,3).map((s,i)=>`<button data-i="${i}" aria-label="Open photo ${i+1}"><img src="img/${s}.webp" alt="${h.n} photo ${i+1}" ${i?'loading="lazy"':'fetchpriority="high"'}></button>`).join("")+``;
+$("#gal button").insertAdjacentHTML("beforeend",`<span class="pill glass all" style="color:#f3ece1;border-color:rgba(243,236,225,.3)">View all ${h.img.length} photos</span>`);
+$("#spec").innerHTML=[[h.b,"Bedrooms"],[h.ba,"Bathrooms"],[h.a.toLocaleString("en-US"),"Built area, sq ft"],[h.plot?h.plot.toLocaleString("en-US"):"—",h.plot?"Plot, sq ft":"Plot"]].map(([v,l])=>`<div><b>${v}</b><span class="small">${l}</span></div>`).join("");
+$("#desc").textContent=h.desc+" Viewings are arranged privately, and full title, service-charge and floor-plan documents are shared after a first call.";
+$("#feats").innerHTML=h.f.map(x=>`<li>${x}</li>`).join("");
+$("#keyt").innerHTML=[["Type",h.t],["Status",h.s],["District",h.d],["View",h.v],["Completion",h.y],["Parking",h.park+" spaces"],["Price per sq ft",A.aed(Math.round(h.p/h.a))]].map(r=>`<tr><td class="small">${r[0]}</td><td>${r[1]}</td></tr>`).join("");
+/* similar */
+const sim=H.filter(x=>x.id!==h.id).sort((a,b)=>(b.t===h.t)-(a.t===h.t)||Math.abs(a.p-h.p)-Math.abs(b.p-h.p)).slice(0,3);
+$("#sim").innerHTML=sim.map(x=>card(x)).join("");bindCards($("#sim"));
+/* save + share */
+const sb=$("#saveD");const syncS=()=>{sb.textContent=isFav(h.id)?"Saved to shortlist":"Save to shortlist";sb.classList.toggle("on",isFav(h.id))};syncS();sb.addEventListener("click",()=>{toggleFav(h.id);syncS()});document.addEventListener("favs",syncS);
+$("#share").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(location.href);toast("Link copied")}catch(e){toast("Copy the link from the address bar")}});
+/* booking + enquiry wired to the Marea backend */
+$("#cmpD").dataset.id=h.id;
+$("#bkbtn").addEventListener("click",()=>MAREA_UI.openBooking(h.id));$("#eq").dataset.listing=h.id;
+document.addEventListener("marea:data",()=>location.reload());
+/* calculator */
+const fmt=n=>A.aed(n);
+function calc(){const dp=+$("#dp").value,y=+$("#yr").value,r=+$("#rt").value/100/12,L=h.p*(1-dp/100),n=y*12,m=r?L*r/(1-Math.pow(1+r,-n)):L/n;
+  $("#dpv").textContent=dp+"%";$("#yrv").textContent=y+" years";$("#rtv").textContent=(+$("#rt").value).toFixed(2).replace(/0$/,"")+"%";$("#mo").textContent=fmt(m);$("#dpa").textContent=fmt(h.p*dp/100);$("#la").textContent=fmt(L);$("#b1").style.width=dp+"%";$("#b2").style.width=(100-dp)+"%"}
+["dp","yr","rt"].forEach(k=>$("#"+k).addEventListener("input",calc));calc();
+/* floor plan (indicative) */
+const plans=[[["Living",20,20,250,170],["Dining",270,20,150,110],["Kitchen",430,20,150,110],["Terrace",270,140,310,70],["Guest suite",20,200,170,140],["Entrance",200,220,110,120],["Majlis",320,220,260,120]],[["Master suite",20,20,260,180],["Dressing",290,20,120,90],["Bath",290,120,120,80],["Bedroom 2",420,20,160,140],["Bedroom 3",420,170,160,170],["Family room",20,210,250,130],["Study",280,210,130,130]]];
+function plan(f){const svg=$("#plan");svg.innerHTML=`<rect x="10" y="10" width="580" height="340" fill="none" stroke="currentColor" stroke-width="2.5" style="stroke:var(--ink)"/>`+plans[f].map(([n,x,y,w,hh])=>`<g class="room"><rect class="hl" x="${x}" y="${y}" width="${w}" height="${hh}" opacity="0"/><rect class="r" x="${x}" y="${y}" width="${w}" height="${hh}"/><text x="${x+12}" y="${y+22}">${n.toUpperCase()}</text></g>`).join("");
+  $$(".room",svg).forEach(g=>{g.addEventListener("pointerenter",()=>$(".hl",g).setAttribute("opacity",1));g.addEventListener("pointerleave",()=>$(".hl",g).setAttribute("opacity",0))});
+  if(window.gsap&&!SITE.static)gsap.from($$(".room",svg),{opacity:0,y:10,stagger:.05,duration:.6,ease:"power2.out"})}
+$$(".pt button").forEach(b=>b.addEventListener("click",()=>{$$(".pt button").forEach(x=>x.classList.toggle("on",x===b));plan(+b.dataset.f)}));plan(0);
+MAREA_UI.mapSVG($("#map"),H,{active:h.id,onPin:id=>{if(id!==h.id)location.href="residence.html#"+id}});
+const dists={};
+const nl=dists[h.d]||[["Nearest beach","10 min"],["International airport","35 min"],["Private school","15 min"],["Golf club","12 min"]];
+$("#near").innerHTML=nl.map(([a,b])=>`<li><span>${a}</span><span class="small">${b} by car</span></li>`).join("");
+/* lightbox */
+const lb=$("#lb"),st=$("#lbs");st.insertAdjacentHTML("beforeend",h.img.map((s,i)=>`<img src="img/${s}.webp" alt="${h.n} photo ${i+1}" style="opacity:0" loading="lazy">`).join(""));
+$("#lbb").innerHTML=h.img.map((s,i)=>`<button data-i="${i}" aria-label="Photo ${i+1}"><img src="img/t/${s}.webp" alt=""></button>`).join("");
+let li=0;const limgs=$$("img",st);
+function show(i){li=(i+limgs.length)%limgs.length;limgs.forEach((im,k)=>{if(window.gsap&&!SITE.static)gsap.to(im,{opacity:k===li?1:0,scale:k===li?1:1.04,duration:.6});else im.style.opacity=k===li?1:0});$$("#lbb button").forEach((b,k)=>b.classList.toggle("on",k===li));$("#lbc").textContent=`${li+1} / ${limgs.length}`}
+function openLB(i){lb.style.visibility="visible";SITE.lenis&&SITE.lenis.stop();show(i);window.gsap?gsap.to(lb,{opacity:1,duration:.4}):lb.style.opacity=1;$("#lbx").focus()}
+function closeLB(){SITE.lenis&&SITE.lenis.start();window.gsap?gsap.to(lb,{opacity:0,duration:.3,onComplete:()=>lb.style.visibility="hidden"}):(lb.style.visibility="hidden")}
+$$("#gal button").forEach(b=>b.addEventListener("click",()=>openLB(+b.dataset.i)));$("#lbx").addEventListener("click",closeLB);$("#lbp").addEventListener("click",()=>show(li-1));$("#lbn").addEventListener("click",()=>show(li+1));$$("#lbb button").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.i)));
+addEventListener("keydown",e=>{if(lb.style.visibility!=="visible")return;if(e.key==="Escape")closeLB();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1)});
+let sx=null;st.addEventListener("pointerdown",e=>sx=e.clientX);st.addEventListener("pointerup",e=>{if(sx!==null&&Math.abs(e.clientX-sx)>40)show(li+(e.clientX<sx?1:-1));sx=null});
+addEventListener("hashchange",()=>location.reload());
+SITE.ready.push(S=>{if(S.static)return;
+  gsap.from("#gal button",{clipPath:"inset(100% 0 0 0)",duration:1.5,stagger:.12,ease:"expo.inOut",delay:.4});gsap.from("#gal img",{scale:1.3,duration:2.2,stagger:.12,ease:"expo.out",delay:.4});
+  gsap.from("#tname",{yPercent:110,duration:1.3,ease:"lux",delay:.9});gsap.from(".dhead .tags,.dhead .loc,.dhead>div:last-child",{y:30,opacity:0,stagger:.1,duration:1,ease:"power3.out",delay:1});
+  gsap.from("#spec div",{y:30,opacity:0,stagger:.08,duration:1,ease:"power3.out",scrollTrigger:{trigger:"#spec",start:"top 88%"}});
+  gsap.from("#feats li",{x:-20,opacity:0,stagger:.05,duration:.8,ease:"power3.out",scrollTrigger:{trigger:"#feats",start:"top 85%"}});
+  gsap.from("#side",{y:40,opacity:0,duration:1.1,ease:"power3.out",delay:1.2});
+  gsap.from("#sim .card",{y:60,opacity:0,stagger:.1,duration:1.1,ease:"lux",scrollTrigger:{trigger:"#sim",start:"top 85%"}});
+});
+}

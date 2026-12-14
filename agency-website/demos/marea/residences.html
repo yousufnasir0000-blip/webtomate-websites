@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Residences for Sale · Marea</title>
+<meta name="description" content="Browse Marea's current residences for sale in Dubai: villas, penthouses, apartments and off-plan homes.">
+<meta property="og:title" content="Residences for Sale · Marea"><meta property="og:description" content="Browse Marea's current residences for sale in Dubai: villas, penthouses, apartments and off-plan homes."><meta property="og:type" content="website"><meta name="theme-color" content="#07090d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230b201c'/%3E%3Cpath d='M7 19c3-3 6-3 9 0s6 3 9 0' stroke='%23d6bf94' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>try{var m=localStorage.getItem("marea-mode");if(m)document.documentElement.dataset.mode=JSON.parse(m);var l=JSON.parse(localStorage.getItem("marea-lang")||'"en"');if(l==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl"}}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/marea.css">
+<link rel="stylesheet" href="assets/polish.css">
+<noscript><style>#curtain{display:none}</style></noscript>
+
+<style>
+.lhero{position:relative;padding-top:clamp(130px,15vw,190px);padding-bottom:clamp(30px,4vw,56px);overflow:hidden}
+.lhero .row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:end}
+.lhero h1{font-size:clamp(68px,12vw,200px)}
+.lhero .strip{display:flex;gap:10px;margin-top:clamp(28px,4vw,48px);overflow:hidden;height:clamp(90px,11vw,150px)}
+.lhero .strip figure{flex:1;border-radius:6px;overflow:hidden;min-width:0}
+/* toolbar */
+.tool{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-block:1px solid var(--line);transition:top .7s var(--ease)}
+body.hdr-on .tool{top:66px}
+.tool .in{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.srch{display:flex;align-items:center;gap:8px;flex:1 1 220px;min-height:44px;border:1px solid var(--line2);border-radius:99px;padding:0 16px}
+.srch input{flex:1;font-size:15px;min-height:42px}.srch input:focus{outline:none}
+.srch svg{width:16px;height:16px;opacity:.6;flex:none}
+.sel{position:relative}
+.sel select{appearance:none;min-height:44px;border:1px solid var(--line2);border-radius:99px;padding:0 36px 0 16px;font-size:13px;letter-spacing:.04em;cursor:pointer;background:transparent}
+.sel select option{background:var(--bg2);color:var(--ink)}
+.sel::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:99px;font-size:13px;letter-spacing:.04em;transition:.3s}
+.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.viewt{display:flex;border:1px solid var(--line2);border-radius:99px;overflow:hidden}
+.viewt button{width:46px;height:42px;display:grid;place-items:center;opacity:.55}.viewt button.on{opacity:1;background:var(--bg3)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding-block:22px}
+.meta .act{display:flex;gap:8px;flex-wrap:wrap}
+.active{display:flex;gap:6px;flex-wrap:wrap}
+.active button{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--bg3);font-size:13px}
+.active button::after{content:"×";font-size:16px;line-height:1;opacity:.6}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.lhero .row{grid-template-columns:1fr}.lhero .strip figure:nth-child(n+4){display:none}}
+.empty{display:none;text-align:center;padding:80px 20px;border:1px dashed var(--line2);border-radius:8px}
+.empty.show{display:block}
+.empty h3{font-family:var(--serif);font-weight:300;font-size:44px;margin-bottom:10px}
+.more{display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:44px}
+.more .pbar{width:220px;height:2px;background:var(--line);border-radius:2px;overflow:hidden}.more .pbar i{display:block;height:100%;background:var(--cop);transition:width .6s}
+#ftoggle{display:none}
+@media(max-width:900px){#ftoggle{display:inline-flex}.tool .opt{display:none;width:100%}.tool.open .opt{display:flex}}
+.tool .opt{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.mapv{display:none;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:18px;align-items:start;margin-bottom:30px}
+.mapv.show{display:grid}.mv-map{position:sticky;top:150px;border:1px solid var(--line2);border-radius:var(--r);padding:8px;background:var(--bg2)}
+.mv-list{display:grid;gap:10px}
+.mv-it{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:border-color .3s,background .3s;text-align:left;width:100%}
+.mv-it img{border-radius:10px;aspect-ratio:4/3}.mv-it b{font-family:var(--serif);font-weight:400;font-size:22px;display:block}.mv-it small{color:var(--mute)}.mv-it .pr{color:var(--acc);font-weight:600;font-size:14px}
+.mv-it.on,.mv-it:hover{border-color:var(--acc);background:var(--bg2)}
+@media(max-width:900px){.mapv{grid-template-columns:1fr}.mv-map{position:relative;top:0}}
+</style>
+</head>
+<body class="nojs " data-page="residences">
+<a class="skip" href="#main">Skip to content</a>
+<div id="loader" aria-hidden="true"><div class="lw"><span>M</span><span>A</span><span>R</span><span>E</span><span>A</span></div><div class="pct"><span id="pct">0</span></div><div class="lline"><i></i></div></div>
+<div id="curtain" aria-hidden="true"><i></i><i></i><b>Marea</b></div>
+<div id="prog"></div>
+<header class="site">
+  <div class="l"><button class="pill glass" id="mbtn" aria-expanded="false" aria-controls="menu"><i class="bars"></i><span data-i18n="menu">Menu</span></button>
+    <nav class="main" aria-label="Main"><a href="residences.html" data-p="residences" data-label="Estates" data-i18n="estates">Estates</a><a href="residences.html#map" data-p="map" data-label="Map" data-i18n="map">Map search</a><a href="portal.html" data-p="portal" data-label="Portal" data-i18n="portal">Portal</a><button type="button" class="navbtn" data-open-concierge data-i18n="concierge">Concierge</button><a href="about.html" data-p="about" data-label="About" data-i18n="about">About</a><a href="contact.html" data-p="contact" data-label="Contact" data-i18n="contact">Contact</a></nav></div>
+  <a href="index.html" class="logo" data-label="Marea" aria-label="Marea home">MAREA</a>
+  <div class="r">
+    <button class="ico glass" id="lang" aria-label="Switch language"><b>ع</b></button>
+    <label class="cur glass"><span class="visually-hidden">Currency</span><select id="cur" aria-label="Currency"><option>AED</option><option>USD</option><option>GBP</option><option>EUR</option></select></label>
+    <button class="ico glass" id="mode" aria-label="Switch light or dark mode"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <a class="ico glass hide-m" href="residences.html#saved" aria-label="Saved estates" data-label="Your shortlist"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="badge" id="favCount">0</span></a>
+    <button class="pill cp hbook" type="button" data-book=""><span data-i18n="book">Book a viewing</span></button>
+  </div>
+</header>
+<div id="menu" role="dialog" aria-label="Site menu">
+  <button class="pill close" data-i18n="close">Close</button>
+  <nav>
+    <a href="index.html" data-img="lakenight" data-label="Marea"><span class="ser" data-i18n="home">Home</span></a>
+    <a href="residences.html" data-img="waterhouse" data-label="Estates"><span class="ser" data-i18n="estates">Estates</span></a>
+    <a href="residences.html#map" data-img="palmnight" data-label="Map"><span class="ser" data-i18n="map">Map search</span></a>
+    <a href="about.html" data-img="grand" data-label="About"><span class="ser" data-i18n="about">About</span></a>
+    <a href="contact.html" data-img="poolchairs" data-label="Contact"><span class="ser" data-i18n="contact">Contact</span></a>
+    <a href="portal.html" data-img="nightpool" data-label="Portal"><span class="ser" data-i18n="portal">Client portal</span></a>
+    <a href="communities.html" data-img="palmnight" data-label="Communities"><span class="ser">Communities</span></a><a href="valuation.html" data-img="villa-pool" data-label="Home valuation"><span class="ser">Home valuation</span></a><a href="journal.html" data-img="dubai-night" data-label="Journal"><span class="ser">Journal</span></a><div class="mfoot small"><span>+971 4 555 0177</span><span>private@marea-estates.ae</span><span>Bluewaters Island, Dubai</span></div>
+  </nav>
+  <div class="mimg"><img id="mimg" src="img/t/lakenight.webp" alt="" loading="lazy"></div>
+</div>
+<main id="main">
+<section class="lhero wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-label="Marea">Home</a><span>/</span><span>Estates</span></nav>
+  <div class="row">
+    <h1 class="ser" data-split="now"><span class="ln"><span>Estates</span></span></h1>
+    <div data-reveal="kids"><p style="color:var(--mute);max-width:40ch">Twelve waterfront estates, each one visited, filmed and priced by a Marea partner. Search the list or the map, compare up to three, and book a viewing in a minute.</p><p class="small" style="margin-top:10px">Sample listings for this demonstration website.</p></div>
+  </div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<div class="tool" id="tool">
+  <div class="in wrap">
+    <label class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search name, district or view" aria-label="Search estates"></label>
+    <button class="pill" id="ftoggle" aria-expanded="false">Filters</button>
+    <div class="opt">
+      <div class="chips" id="types" role="group" aria-label="Residence type"><button class="on" data-v="">All</button><button data-v="Villa">Villas</button><button data-v="Mansion">Mansions</button><button data-v="Penthouse">Penthouses</button><button data-v="Townhouse">Townhouses</button></div>
+      <div class="sel"><select id="fd" aria-label="District"><option value="">All districts</option></select></div>
+      <div class="sel"><select id="fbeds" aria-label="Bedrooms"><option value="0">Any beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option><option value="6">6+ beds</option></select></div>
+      <div class="sel"><select id="fp" aria-label="Budget"><option value="">Any budget</option><option value="0-30000000">Up to AED 30M</option><option value="30000000-60000000">AED 30M to 60M</option><option value="60000000-120000000">AED 60M to 120M</option><option value="120000000-9999999999">Above AED 120M</option></select></div>
+      <div class="sel"><select id="fs" aria-label="Status"><option value="">Ready and off-plan</option><option>Ready</option><option>Off-plan</option></select></div>
+      <div class="sel"><select id="sort" aria-label="Sort"><option value="feat">Featured</option><option value="pd">Price, high to low</option><option value="pa">Price, low to high</option><option value="ad">Largest first</option><option value="new">Newest</option></select></div>
+      <div class="viewt" role="group" aria-label="Layout"><button class="on" data-v="grid" aria-label="Grid view"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></button><button data-v="list" aria-label="List view"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><button data-v="map" aria-label="Map view"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></button></div>
+    </div>
+  </div>
+</div>
+
+<section class="wrap" style="padding-bottom:clamp(80px,10vw,140px)">
+  <div class="meta"><div><b id="count" style="font-weight:400;font-size:20px">12</b> <span class="small">estates</span></div><div class="active" id="active"></div><div class="act"><button class="pill" id="savedOnly" aria-pressed="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Shortlist <span id="sc">0</span></button><button class="pill" id="clear">Clear filters</button></div></div>
+  <div class="mapv" id="mapv"><div class="mv-map" id="mvmap"></div><div class="mv-list" id="mvlist"></div></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty"><h3>No estates match yet</h3><p style="color:var(--mute);margin-bottom:20px">Try widening the budget or district, or ask us about homes not listed publicly.</p><button class="pill cp" id="clear2">Clear filters</button></div>
+  <div class="more" id="more"><p class="small" id="showing">Showing 9 of 12</p><div class="pbar"><i id="pbar"></i></div><button class="pill" id="loadmore">Load more</button></div>
+</section>
+</main>
+<section class="cta wrap" aria-labelledby="ctah">
+  <div class="ctop"><p class="num"><span data-i18n="pv">Private viewings</span><i></i><span data-i18n="byapp">By appointment</span></p>
+    <h2 id="ctah" data-split><span class="ln"><span data-i18n="cta1">Step aboard</span></span><span class="ln"><span><span class="cop" data-i18n="cta2">before the tide turns</span></span></span></h2></div>
+  <div class="clinks">
+    <a href="#" data-book=""><span class="k">01</span><span class="t" data-i18n="c1">Book a private viewing</span><span class="d" data-i18n="c1d">Choose a day and time, in person or on video</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="#" data-open-concierge=""><span class="k">02</span><span class="t" data-i18n="c2">Ask the concierge</span><span class="d" data-i18n="c2d">Instant answers on homes, prices and buying in Dubai</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="contact.html"><span class="k">03</span><span class="t" data-i18n="c3">Write to a partner</span><span class="d">private@marea-estates.ae</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+<footer class="site">
+  <div class="ftop wrap">
+    <div><p class="fbig" data-i18n="fbig">Waterfront estates in Dubai, advised by partners, not agents.</p><form class="news" id="nl" novalidate><input type="email" placeholder="Your email for the Marea letter" aria-label="Email address"><button class="pill" type="submit" style="border:0;padding:0 6px" data-i18n="join">Join</button></form></div>
+    <div class="fg">
+      <div><h4 data-i18n="explore">Explore</h4><a href="residences.html" data-i18n="estates">Estates</a><a href="residences.html#map" data-i18n="map">Map search</a><a href="residences.html#saved" data-i18n="shortlist">Your shortlist</a><a href="#" data-open-compare data-i18n="compare">Compare</a><a href="communities.html">Communities</a><a href="valuation.html">Home valuation</a></div>
+      <div><h4 data-i18n="company">Company</h4><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact">Contact</a><a href="portal.html" data-i18n="portal">Client portal</a><a href="admin.html" data-i18n="partners">Partner login</a><a href="journal.html">Journal</a></div>
+      <div><h4 data-i18n="office">Office</h4><p>Bluewaters Island<br>Dubai, UAE</p><p class="clock">Dubai <b id="clock">--:--</b></p></div>
+    </div>
+  </div>
+  <div class="giant" aria-hidden="true"><span>M</span><span>A</span><span>R</span><span>E</span><span>A</span></div>
+  <div class="legal wrap"><span>© 2026 Marea Estates. Demonstration website: brand, listings, prices and people are samples. Photography: Unsplash.</span><span>Design and build by Webtomate</span><button id="totop" type="button">Back to top ↑</button></div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CustomEase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/marea.js"></script>
+<script>
+{
+const {$,$$,card,bindCards,ss,isFav,favs}=SITE,A=window.MAREA,H=A.homes;
+const fd=$("#fd");A.districts.forEach(d=>fd.insertAdjacentHTML("beforeend",`<option>${d}</option>`));
+$("#strip").innerHTML=["lakenight","waterhouse","nightpool","grand","yacht","suite"].map((s,i)=>`<figure data-clip><img src="img/t/${s}.webp" alt="" loading="${i<3?"eager":"lazy"}"></figure>`).join("");
+const F={q:"",t:"",d:"",b:0,p:"",s:"",sort:"feat",saved:false,view:"grid"};let shown=9;
+/* incoming filters from home search or districts */
+try{const inc=JSON.parse(ss.get("marea-filter")||"null");if(inc){if(inc.d)F.d=inc.d;if(inc.t)F.t=inc.t;if(inc.b)F.p=inc.b;if(inc.s)F.s=inc.s;if(inc.beds)F.b=+inc.beds;ss.set("marea-filter","")}}catch(e){}
+if(location.hash==="#saved")F.saved=true;
+const ctl={q:$("#q"),d:fd,b:$("#fbeds"),p:$("#fp"),s:$("#fs"),sort:$("#sort")};
+function syncCtl(){ctl.q.value=F.q;ctl.d.value=F.d;ctl.b.value=F.b;ctl.p.value=F.p;ctl.s.value=F.s;ctl.sort.value=F.sort;$$("#types button").forEach(b=>b.classList.toggle("on",b.dataset.v===F.t));$("#savedOnly").classList.toggle("on",F.saved);$("#savedOnly").setAttribute("aria-pressed",F.saved);$$(".viewt button").forEach(b=>b.classList.toggle("on",b.dataset.v===F.view))}
+function list(){let r=H.filter(h=>{const q=F.q.trim().toLowerCase();if(q&&!(h.n+" "+h.d+" "+h.v+" "+h.t).toLowerCase().includes(q))return false;if(F.t&&h.t!==F.t)return false;if(F.d&&h.d!==F.d)return false;if(h.b<F.b)return false;if(F.s&&h.s!==F.s)return false;if(F.p){const[a,b]=F.p.split("-").map(Number);if(h.p<a||h.p>b)return false}if(F.saved&&!isFav(h.id))return false;return true});
+  const s={pd:(a,b)=>b.p-a.p,pa:(a,b)=>a.p-b.p,ad:(a,b)=>b.a-a.a,new:(a,b)=>b.y-a.y,feat:(a,b)=>(b.feat-a.feat)||(b.p-a.p)}[F.sort];return r.sort(s)}
+const grid=$("#grid");grid.innerHTML=H.map(h=>card(h)).join("");bindCards(grid);
+const cards=Object.fromEntries($$(".card",grid).map(c=>[c.dataset.id,c]));
+function chips(){const a=[];if(F.q)a.push(["q",`“${F.q}”`]);if(F.t)a.push(["t",F.t]);if(F.d)a.push(["d",F.d]);if(+F.b)a.push(["b",F.b+"+ beds"]);if(F.p)a.push(["p",ctl.p.selectedOptions[0].text]);if(F.s)a.push(["s",F.s]);if(F.saved)a.push(["saved","Shortlist"]);
+  $("#active").innerHTML=a.map(([k,l])=>`<button data-k="${k}" aria-label="Remove ${l}">${l}</button>`).join("");$$("#active button").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.k;F[k]=k==="b"?0:k==="saved"?false:"";apply()}))}
+function apply(anim=true){syncCtl();chips();$("#sc").textContent=favs().length;
+  const r=list(),vis=r.slice(0,shown),useFlip=anim&&window.Flip&&!SITE.static;
+  const state=useFlip?Flip.getState($$(".card",grid)):null;
+  Object.values(cards).forEach(c=>c.style.display="none");vis.forEach(h=>{const c=cards[h.id];c.style.display="";grid.appendChild(c)});
+  grid.classList.toggle("list",F.view==="list");
+  const isMap=F.view==="map";$("#mapv").classList.toggle("show",isMap);grid.style.display=isMap?"none":"";if(isMap)drawMap(r);
+  if(useFlip)Flip.from(state,{duration:.8,ease:"expo.inOut",absolute:true,scale:false,nested:true,onEnter:el=>gsap.fromTo(el,{opacity:0,y:40},{opacity:1,y:0,duration:.7,stagger:.05,ease:"power3.out"}),onLeave:el=>gsap.to(el,{opacity:0,scale:.95,duration:.35})});
+  $("#count").textContent=r.length;$("#empty").classList.toggle("show",!r.length);
+  $("#more").style.display=r.length>vis.length?"":"none";$("#showing").textContent=`Showing ${vis.length} of ${r.length}`;$("#pbar").style.width=(vis.length/Math.max(r.length,1)*100)+"%";
+  SITE.lenis&&ScrollTrigger.refresh()}
+ctl.q.addEventListener("input",()=>{F.q=ctl.q.value;shown=9;clearTimeout(window._qt);window._qt=setTimeout(apply,220)});
+[["d","d"],["b","b"],["p","p"],["s","s"],["sort","sort"]].forEach(([k,c])=>ctl[c].addEventListener("change",()=>{F[k]=k==="b"?+ctl[c].value:ctl[c].value;shown=9;apply()}));
+$$("#types button").forEach(b=>b.addEventListener("click",()=>{F.t=b.dataset.v;shown=9;apply()}));
+$$(".viewt button").forEach(b=>b.addEventListener("click",()=>{F.view=b.dataset.v;apply()}));
+$("#savedOnly").addEventListener("click",()=>{F.saved=!F.saved;apply()});
+const clr=()=>{Object.assign(F,{q:"",t:"",d:"",b:0,p:"",s:"",saved:false});shown=9;apply()};$("#clear").addEventListener("click",clr);$("#clear2").addEventListener("click",clr);
+$("#loadmore").addEventListener("click",()=>{shown+=6;apply()});
+$("#ftoggle").addEventListener("click",e=>{const t=$("#tool");t.classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",t.classList.contains("open"))});
+document.addEventListener("favs",()=>{$("#sc").textContent=favs().length;if(F.saved)apply()});
+addEventListener("hashchange",()=>{if(location.hash==="#saved"){F.saved=true;apply()}});
+function drawMap(r){const U=MAREA_UI;let act=r[0]&&r[0].id;
+  const hl=id=>{act=id;$$(".mv-it").forEach(x=>x.classList.toggle("on",x.dataset.id===id));$$("#mvmap .pin").forEach(p=>p.classList.toggle("on",p.dataset.id===id))};
+  U.mapSVG($("#mvmap"),r,{active:act,onPin:id=>{hl(id);const it=$(`.mv-it[data-id="${id}"]`);it&&it.scrollIntoView({block:"nearest",behavior:"smooth"});SITE.quickView(id)},onHover:hl});
+  $("#mvlist").innerHTML=r.map(h=>`<button class="mv-it" data-id="${h.id}"><img src="img/t/${h.img[0]}.webp" alt=""><span><b>${U.esc(h.n)}</b><small>${U.esc(h.d)} · ${h.b} bd · ${h.a.toLocaleString("en-US")} sq ft</small><span class="pr" style="display:block">${A.short(h.p)}</span></span></button>`).join("");
+  $$(".mv-it").forEach(b=>{b.addEventListener("mouseenter",()=>hl(b.dataset.id));b.addEventListener("click",()=>SITE.quickView(b.dataset.id))});hl(act)}
+if(location.hash==="#map")F.view="map";
+addEventListener("hashchange",()=>{if(location.hash==="#map"){F.view="map";apply()}});
+document.addEventListener("marea:data",()=>location.reload());
+apply(false);
+SITE.ready.push(S=>{if(S.static)return;S.heroSplit&&setTimeout(()=>S.heroSplit.play(),350);
+  const hdr=$("header.site");ScrollTrigger.create({start:0,end:"max",onUpdate:()=>document.body.classList.toggle("hdr-on",!hdr.classList.contains("hide")&&hdr.classList.contains("solid"))});
+  gsap.from(".grid .card",{y:70,opacity:0,stagger:.07,duration:1.1,ease:"lux",delay:.3});
+  document.fonts.ready.then(()=>setTimeout(()=>S.heroSplit&&S.heroSplit.play(),300))});
+}
+</script>
+<div class="cfab"><div class="cf-menu" id="cfmenu"><button type="button" class="cf-it cg" data-open-concierge=""><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></span><span><b>Ask the concierge</b><small>Instant answers, day and night</small></span></button><a class="cf-it wa" href="https://wa.me/97145550177?text=Hello%20Marea%2C%20I%27d%20like%20to%20arrange%20a%20private%20viewing." target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg></span><span><b>WhatsApp a partner</b><small>Usually replies in minutes</small></span></a><a class="cf-it sms" href="sms:+97145550177?&amp;body=Hello%20Marea%2C%20I%27d%20like%20to%20arrange%20a%20private%20viewing."><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><span><b>Text message</b><small>SMS +971 4 555 0177</small></span></a></div><span class="cf-tip">Talk to Marea</span><button class="cf-main mag" type="button" aria-expanded="false" aria-controls="cfmenu" aria-label="Contact Marea: concierge, WhatsApp or text message"><span class="f1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg></span><span class="f2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><span class="cx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><i class="cf-dot">3</i></button></div>
+<script src="assets/polish.js"></script>
+<script>/* Dec 2026: make sure the footer wordmark always rises into view */
+(function(){var g=document.querySelector('.giant');if(!g)return;addEventListener('load',function(){setTimeout(function(){window.ScrollTrigger&&ScrollTrigger.refresh()},400)});
+if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){setTimeout(function(){if(window.gsap)gsap.to(g.children,{yPercent:0,duration:1.2,stagger:.06,ease:'expo.out',overwrite:true});else[].forEach.call(g.children,function(s){s.style.transform='none'})},250);o.disconnect()}})},{threshold:.15}).observe(g)})();</script>
+<script src="wt-fab.js?v=ud1208" data-site="marea" defer></script>
+<script src="wt-tools.js?v=t5" data-langs="en,fr,es,zh-CN,de" data-mobile="float" defer></script>
+<!--x-nav-v1--></body>
+</html>
