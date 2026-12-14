@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /demos/
+Disallow: /portal/
+Sitemap: https://webtomate.site/sitemap.xml
