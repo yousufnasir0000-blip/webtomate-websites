@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marea Estates — Waterfront Estates, Dubai</title>
+<meta name="description" content="Marea Estates represents twelve waterfront estates in Dubai: Jumeirah Bay, Palm Jumeirah, Dubai Harbour and beyond. Book a private viewing, compare estates or ask the concierge.">
+<meta property="og:title" content="Marea Estates — Waterfront Estates, Dubai"><meta property="og:description" content="Marea Estates represents twelve waterfront estates in Dubai: Jumeirah Bay, Palm Jumeirah, Dubai Harbour and beyond. Book a private viewing, compare estates or ask the concierge."><meta property="og:type" content="website"><meta name="theme-color" content="#07090d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>try{var m=localStorage.getItem("marea-mode");if(m)document.documentElement.dataset.mode=JSON.parse(m);var l=JSON.parse(localStorage.getItem("marea-lang")||'"en"');if(l==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl"}}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/marea.css">
+<link rel="stylesheet" href="assets/polish.css">
+<noscript><style>#curtain{display:none}</style></noscript>
+
+<style>
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block;background:var(--bg);opacity:1}
+.hin{position:absolute;inset:0;z-index:3;color:var(--ink);pointer-events:none;--hz:64%}
+.hin a,.hin button{pointer-events:auto}
+.hk{position:absolute;top:clamp(92px,13vh,130px);left:50%;transform:translateX(-50%);display:flex;gap:14px;align-items:center;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);white-space:nowrap}.hk i{width:28px;height:1px;background:var(--acc)}
+.hb2{position:absolute;left:max(4vw,16px);bottom:clamp(28px,6vh,56px);max-width:430px}
+.hs{font-family:var(--serif);font-size:clamp(20px,1.8vw,28px);line-height:1.28;margin-bottom:18px;color:var(--ink)}
+.hbt{display:flex;gap:10px;flex-wrap:wrap}.hbt .pill{min-height:48px;padding:0 22px}
+.hsc{position:absolute;right:max(4vw,16px);bottom:clamp(110px,15vh,140px);display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.hsc i{width:1px;height:56px;background:var(--line2);position:relative;overflow:hidden}.hsc i::after{content:"";position:absolute;left:0;top:-40%;width:100%;height:40%;background:var(--acc);animation:sc 1.8s var(--ease) infinite}
+.hco{position:absolute;top:calc(var(--hz) + 14px);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}.hco.l{left:max(4vw,16px)}.hco.r{right:max(4vw,16px)}
+.hcaps{position:absolute;left:max(4vw,16px);bottom:clamp(36px,7vh,72px);width:min(50vw,760px);height:clamp(320px,46vh,460px);color:#f6f0e6;z-index:2}
+.hcap{position:absolute;left:0;right:0;bottom:78px;visibility:hidden}.hcap.on{visibility:visible}
+.hcap .cn{display:flex;gap:14px;align-items:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e4c07a;margin-bottom:16px}.hcap .cn i{width:44px;height:1px;background:#e4c07a}.hcap .cn b{color:#f6f0e6;font-weight:500}
+.hcap h1,.hcap h2{font-size:clamp(52px,6.4vw,118px);line-height:.94;margin-bottom:16px;text-shadow:0 10px 60px rgba(0,0,0,.3)}
+.hcap .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}.hcap .ln>span{display:inline-block}
+.hcap p{font-size:clamp(15px,1.1vw,18px);color:rgba(246,240,230,.86);max-width:42ch}
+.hcaps .hb{position:absolute;left:0;bottom:0;display:flex;gap:10px;flex-wrap:wrap}.hcaps .hb .pill{min-height:50px;padding:0 24px}.hcaps .hb .pill:not(.cp){color:#f6f0e6;border-color:rgba(246,240,230,.42)}
+body.home .cf-tip{display:none}
+.hthumbs{position:absolute;right:calc(max(4vw,16px) + 78px);bottom:clamp(36px,7vh,72px);display:flex;gap:12px;z-index:3}
+.hthumbs button{position:relative;width:122px;text-align:left;color:#f6f0e6;opacity:.62;transition:opacity .4s}.hthumbs button.on,.hthumbs button:hover{opacity:1}
+.hthumbs img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:9px;transition:transform .9s var(--ease),box-shadow .9s}
+.hthumbs button.on img{transform:translateY(-8px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hthumbs span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.hthumbs span b{color:#e4c07a;font-weight:500;margin-right:6px}
+.hthumbs i{display:block;height:2px;background:rgba(246,240,230,.25);margin-top:9px;overflow:hidden}.hthumbs i em{display:block;height:100%;background:#e4c07a;transform:scaleX(0);transform-origin:left}
+.story .sound{bottom:auto;top:clamp(84px,12vh,110px);left:auto;right:max(4vw,16px);display:none}
+.hud{z-index:2}
+@media(max-width:900px){.hcaps{width:auto;right:16px;height:auto;min-height:340px;bottom:28px}.hcap{bottom:72px}.hcap h1,.hcap h2{font-size:clamp(44px,12vw,64px)}
+ .hthumbs{left:16px;right:16px;bottom:auto;top:clamp(84px,12vh,100px);gap:6px}.hthumbs button{flex:1;width:auto}.hthumbs img,.hthumbs span{display:none}.hud{display:none}}
+body.photo header.site:not(.solid){color:#f6f0e6}body.photo header.site:not(.solid) .pill:not(.cp),body.photo header.site:not(.solid) .ico{border-color:rgba(246,240,230,.32)}
+.cgb{background:#0b0e13!important}.cgb::before{background:radial-gradient(60% 80% at 85% 20%,rgba(228,192,122,.22),rgba(228,192,122,0) 60%),radial-gradient(50% 70% at 10% 100%,rgba(228,192,122,.12),rgba(228,192,122,0) 60%)!important;opacity:1!important;mix-blend-mode:normal!important}
+@media(max-width:800px){.hin{--hz:60%}.hco,.hsc{display:none}.hk{font-size:9.5px;gap:8px;letter-spacing:.2em}.hb2{right:16px}}
+
+#scene.on{background:#07090d}
+.nogl-h #scene,.nogl #scene{background:var(--bg) url(img/b/house.webp) 72% 58%/min(60vw,1150px) auto no-repeat}@media(max-width:900px){.nogl-h #scene,.nogl #scene{background:var(--bg) url(img/b/house-m.webp) 50% 78%/112vw auto no-repeat}}
+.story{position:relative;z-index:2;height:560vh}
+.stk{position:sticky;top:0;height:100svh;overflow:hidden;pointer-events:none}
+.stk>*{pointer-events:auto}
+.chap{position:absolute;left:max(4vw,16px);bottom:clamp(40px,10vh,110px);max-width:min(560px,86vw);color:#f6f0e6;opacity:0;visibility:hidden}
+html[dir=rtl] .chap{left:auto;right:max(4vw,16px)}
+.chap .cn{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e4c07a;display:flex;gap:14px;align-items:center;margin-bottom:18px}.chap .cn i{width:44px;height:1px;background:#e4c07a}
+.chap h2,.chap h1{font-size:clamp(46px,6.4vw,116px);line-height:.92;margin-bottom:18px;text-shadow:0 10px 60px rgba(0,0,0,.4)}
+.chap p{font-size:clamp(15px,1.15vw,18px);color:rgba(246,240,230,.82);max-width:44ch;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.chap .hb{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.chap .hb .pill{min-height:50px;padding:0 24px}.chap .hb .pill:not(.cp){color:#f6f0e6;border-color:rgba(246,240,230,.4)}
+.chap .facts{display:flex;gap:28px;margin-top:22px}.chap .facts b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,2.6vw,44px);color:#f6f0e6}.chap .facts span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,240,230,.6)}
+.chnav{position:absolute;right:max(3vw,14px);top:50%;transform:translateY(-50%);display:grid;gap:14px;color:#f6f0e6}
+html[dir=rtl] .chnav{right:auto;left:max(3vw,14px)}
+.chnav button{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.45;transition:opacity .4s;justify-content:flex-end;color:inherit}
+.chnav button i{width:18px;height:1px;background:currentColor;transition:width .5s var(--ease)}
+.chnav button.on{opacity:1}.chnav button.on i{width:46px;background:#e4c07a}
+.hud{position:absolute;left:max(4vw,16px);right:max(4vw,16px);top:clamp(84px,12vh,110px);display:flex;justify-content:space-between;color:rgba(246,240,230,.7);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.hud b{color:#e4c07a;font-weight:500}
+.sound{position:absolute;left:max(4vw,16px);bottom:18px;display:flex;align-items:center;gap:10px;color:#f6f0e6;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.8}
+html[dir=rtl] .sound{left:auto;right:max(4vw,16px)}
+.sound .bars{display:flex;gap:2px;align-items:flex-end;height:14px}.sound .bars i{width:2px;background:#e4c07a;height:30%;transition:height .3s}
+.sound.on .bars i{animation:eq 1s ease-in-out infinite}.sound.on .bars i:nth-child(2){animation-delay:.2s}.sound.on .bars i:nth-child(3){animation-delay:.4s}.sound.on .bars i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:25%}50%{height:100%}}
+.scrollcue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:56px;background:rgba(246,240,230,.25);overflow:hidden}.scrollcue i{display:block;width:100%;height:40%;background:#e4c07a;animation:sc 1.8s var(--ease) infinite}@keyframes sc{from{transform:translateY(-100%)}to{transform:translateY(260%)}}
+.vign{position:absolute;inset:0;background:radial-gradient(120% 85% at 22% 100%,rgba(4,5,8,.82),rgba(4,5,8,0) 62%),linear-gradient(90deg,rgba(4,5,8,.55),rgba(4,5,8,0) 55%),linear-gradient(180deg,rgba(4,5,8,.45),rgba(4,5,8,0) 22%);pointer-events:none}
+@media(max-width:900px){.vign{background:linear-gradient(0deg,rgba(4,5,8,.92),rgba(4,5,8,.35) 55%,rgba(4,5,8,.4))}}
+.tide{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(246,240,230,.12)}.tide i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#e4c07a,#f6deae);transform-origin:left;transform:scaleX(0)}
+.chap .ix{position:absolute;right:max(4vw,16px);bottom:clamp(40px,10vh,110px)}
+.after{position:relative;z-index:3;background:var(--bg)}
+/* featured accordion */
+.feat{padding:clamp(80px,11vw,160px) max(4vw,16px)}
+.fh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,50px)}
+.fh h2{font-size:clamp(46px,6vw,108px);line-height:.92}
+.acc{display:flex;gap:10px;height:min(74svh,720px)}
+.ap{position:relative;flex:1;min-width:0;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:flex 1s var(--ease);color:#f6f0e6;outline:none}
+.ap.on{flex:5.2}
+.ap img{position:absolute;inset:0;transition:transform 1.6s var(--ease)}.ap.on img{transform:scale(1.04)}
+.ap::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,5,8,.85),rgba(4,5,8,.05) 55%)}
+.ap .vt{position:absolute;left:50%;bottom:24px;z-index:2;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font-family:var(--serif);font-size:24px;white-space:nowrap;transition:opacity .4s}
+.ap.on .vt{opacity:0}
+.ap .in{position:absolute;left:clamp(18px,2.4vw,34px);right:clamp(18px,2.4vw,34px);bottom:clamp(18px,2.4vw,32px);z-index:2;opacity:0;transform:translateY(20px);transition:opacity .5s .25s,transform .8s .2s var(--ease)}
+.ap.on .in{opacity:1;transform:none}
+.ap .in .k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#e4c07a}
+.ap .in h3{font-size:clamp(34px,3.6vw,64px);line-height:.95;margin:8px 0}
+.ap .in .row{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.ap .in .sp{display:flex;gap:18px;font-size:13px;color:rgba(246,240,230,.8)}
+.ap .in .bt{display:flex;gap:8px;flex-wrap:wrap}.ap .in .pill:not(.cp){color:#f6f0e6;border-color:rgba(246,240,230,.45)}
+.ap .no{position:absolute;top:16px;left:16px;z-index:2;font-size:11px;letter-spacing:.14em;color:#e4c07a}
+/* map teaser */
+.mapt{padding:0 max(4vw,16px) clamp(80px,10vw,150px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:center}
+.mapt h2{font-size:clamp(42px,5vw,88px);line-height:.92;margin-bottom:18px}
+.mapt .mw{border:1px solid var(--line2);border-radius:var(--r);padding:8px;background:var(--bg2)}
+.mapt .mhov{margin-top:20px;min-height:84px;display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center}.mapt .mhov img{border-radius:10px;aspect-ratio:4/3}
+/* concierge band */
+.cgb{position:relative;overflow:hidden;background:#11161d;color:#f6f0e6;padding:clamp(80px,10vw,150px) max(4vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.cgb::before{content:"";position:absolute;inset:0;background:url(img/goldgreen.webp) center/cover;opacity:.22;mix-blend-mode:screen}
+.cgb>*{position:relative}
+.cgb h2{font-size:clamp(42px,5vw,90px);line-height:.92;margin-bottom:18px}.cgb p{color:rgba(246,240,230,.78);max-width:44ch}
+.cgb .ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.cgb .ex button{border:1px solid rgba(228,192,122,.5);border-radius:99px;padding:10px 16px;font-size:13px;color:#f6f0e6;transition:background .3s}.cgb .ex button:hover{background:rgba(228,192,122,.15)}
+.chatdemo{background:rgba(7,9,13,.72);border:1px solid rgba(246,240,230,.14);border-radius:22px;padding:18px;display:grid;gap:10px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);min-height:380px;align-content:start}
+.chatdemo .b{max-width:86%;padding:11px 14px;border-radius:16px;font-size:14px;background:rgba(246,240,230,.08)}.chatdemo .b.me{justify-self:end;background:#e4c07a;color:#07090d}
+.chatdemo .res{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center;background:rgba(246,240,230,.06);border-radius:12px;padding:6px}.chatdemo .res img{width:56px;height:56px;border-radius:10px}.chatdemo .res small{display:block;color:rgba(246,240,230,.6)}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 max(4vw,16px)}
+.nums div{padding:clamp(26px,4vw,54px) 18px;border-right:1px solid var(--line)}.nums div:last-child{border-right:0}
+.nums b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,88px);line-height:1;color:var(--acc)}.nums span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+@media(max-width:900px){.acc{flex-direction:column;height:auto}.ap{min-height:90px;flex:none;height:90px;transition:height .9s var(--ease)}.ap.on{flex:none;height:62svh}.ap .vt{writing-mode:horizontal-tb;transform:translateX(-50%);bottom:30px}
+ .mapt,.cgb{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:0}.chnav{display:none}.hud span:last-child{display:none}.chap{bottom:70px}}
+/* ===== v6 build hero ===== */
+.bh-top{position:absolute;left:max(4vw,16px);right:max(4vw,16px);top:clamp(86px,12vh,112px);display:flex;justify-content:space-between;align-items:flex-start;z-index:2;pointer-events:none}
+.bh-pct{display:flex;align-items:baseline;gap:8px;color:var(--ink)}.bh-pct b{font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.4vw,78px);line-height:1;font-variant-numeric:tabular-nums}.bh-pct small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.bh-cap{position:absolute;left:max(4vw,16px);top:clamp(150px,22vh,220px);width:min(30vw,520px);z-index:2;color:var(--ink)}
+.bc{position:absolute;left:0;right:0;top:0;visibility:hidden}.bc.on{visibility:visible}
+.bc h1,.bc h2{font-size:clamp(44px,4.6vw,86px);line-height:.94;margin-bottom:16px}
+.bc .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}.bc .ln>span{display:inline-block}
+.bc p{font-size:clamp(15px,1.1vw,18px);color:var(--mute);max-width:40ch;margin-bottom:20px}
+.bc .hb{display:flex;gap:10px;flex-wrap:wrap}.bc .hb .pill{min-height:50px;padding:0 24px;background:var(--glass);backdrop-filter:blur(8px)}.bc .hb .pill.cp{background:var(--acc)}
+.bh-lv{position:absolute;inset:0;pointer-events:none;z-index:1}
+.lv{position:absolute;right:max(4vw,16px);display:flex;align-items:center;gap:10px;transform:translateY(-50%);opacity:0;transition:opacity .6s}
+.lv::before{content:"";width:clamp(60px,12vw,200px);border-top:1px dashed var(--acc);order:-1}
+.lv span{font-size:12px;letter-spacing:.12em;color:var(--acc);font-variant-numeric:tabular-nums}.lv em{font-style:normal;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:var(--glass);backdrop-filter:blur(6px);padding:5px 10px;border-radius:99px}
+.lv.on{opacity:1}
+.bh-steps{position:absolute;left:max(4vw,16px);bottom:clamp(26px,5vh,48px);display:flex;gap:6px;list-style:none;z-index:2;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:99px;padding:6px}
+.bh-steps li{display:flex;align-items:center;gap:8px;padding:9px 16px;border-radius:99px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);transition:background .5s,color .5s}
+.bh-steps li b{font-weight:500;color:var(--acc)}.bh-steps li.done{color:var(--ink)}.bh-steps li.on{background:var(--ink);color:var(--bg)}.bh-steps li.on b{color:var(--acc)}
+@media(max-width:900px){.bh-cap{width:auto;right:16px;top:clamp(140px,20vh,170px)}.bc h1,.bc h2{font-size:clamp(38px,10.5vw,58px)}.bh-steps{left:12px;right:12px;justify-content:space-between}.bh-steps li{padding:8px 9px;font-size:9.5px;letter-spacing:.06em}.bh-steps li b{display:none}.lv::before{width:40px}.lv em{display:none}.bh-pct b{font-size:34px}}
+/* ===== v3: hero extras ===== */
+.hmq{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);white-space:nowrap;pointer-events:none;z-index:0;opacity:.16}
+.hmq div{display:inline-block;font-family:var(--serif);font-size:clamp(110px,17vw,300px);line-height:1;color:transparent;-webkit-text-stroke:1px #f6f0e6;letter-spacing:-.02em;will-change:transform}
+.chap{z-index:2}.chap .cn b{color:#f6f0e6;font-weight:500;letter-spacing:.18em}
+#scene{will-change:clip-path,transform}
+/* manifesto */
+.mani2{position:relative;height:240vh}
+.m2in{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden;padding:0 max(6vw,18px)}
+.m2t{position:relative;z-index:2;font-family:var(--serif);font-size:clamp(30px,4.1vw,72px);line-height:1.12;letter-spacing:-.015em;max-width:20ch;text-align:center}
+.m2t .w{opacity:.14;transition:none;display:inline-block}
+.m2in .num{position:absolute;top:clamp(90px,14vh,140px);left:50%;transform:translateX(-50%)}
+.m2f{position:absolute;z-index:1;width:clamp(150px,17vw,300px);aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.m2f{width:clamp(120px,12vw,220px)}.m2f.a{left:2.5vw;top:20vh}.m2f.b{right:2.5vw;top:12vh;aspect-ratio:4/5;width:clamp(110px,11vw,200px)}.m2f.c{right:5vw;bottom:7vh;aspect-ratio:16/11;width:clamp(150px,15vw,270px)}.m2f.d{left:6vw;bottom:6vh;aspect-ratio:1;width:clamp(100px,9vw,170px)}
+/* a day on the water (horizontal) */
+.dayw{position:relative;overflow:hidden;padding:clamp(70px,9vw,120px) 0 0}
+.dw-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding:0 max(4vw,16px);margin-bottom:clamp(26px,4vw,48px)}
+.dw-h h2{font-size:clamp(46px,6vw,110px);line-height:.92}
+.dw-bar{height:1px;background:var(--line2);margin:0 max(4vw,16px) 26px;position:relative}.dw-bar i{position:absolute;inset:0;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+.dw-track{display:flex;gap:clamp(14px,1.6vw,26px);padding:0 max(4vw,16px) clamp(60px,8vw,110px);width:max-content}
+.dwp{position:relative;width:clamp(300px,34vw,560px);flex:none;color:#f6f0e6}
+.dwp .ph{position:relative;height:min(68svh,640px);border-radius:20px;overflow:hidden}
+.dwp .ph img{position:absolute;inset:0;width:118%;height:100%;left:-9%;object-fit:cover}
+.dwp .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,5,8,.85),rgba(4,5,8,0) 55%)}
+.dwp .tx{position:absolute;left:24px;right:24px;bottom:24px;z-index:2}
+.dwp .tm{font-family:var(--serif);font-size:clamp(44px,4.4vw,80px);line-height:1;color:#e4c07a}
+.dwp h3{font-size:clamp(24px,2vw,34px);margin:8px 0 6px}.dwp p{font-size:14px;color:rgba(246,240,230,.78);max-width:36ch}
+.dwp.end{display:grid;place-items:center;text-align:center;color:var(--ink);border:1px solid var(--line2);border-radius:20px;height:min(68svh,640px);padding:30px}
+.dwp.end h3{font-size:clamp(34px,3vw,54px);line-height:1}
+/* zoom gallery */
+.zoomg{position:relative;height:300vh}
+.zg-stk{position:sticky;top:0;height:100svh;overflow:hidden}
+.zg-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:1.4vw;padding:1.4vw;transform-origin:50% 50%;will-change:transform}
+.zg-grid div{position:relative;overflow:hidden;border-radius:14px}.zg-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.zg-cap{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none;z-index:2;color:#f6f0e6}
+.zg-cap h2{font-size:clamp(46px,7vw,130px);line-height:.92;text-shadow:0 10px 60px rgba(0,0,0,.6)}
+.zg-cap p{margin-top:16px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e4c07a}
+.zg-shade{position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 50%,rgba(4,5,8,.55),rgba(4,5,8,0));z-index:1;pointer-events:none}
+/* districts */
+.dist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,90px);padding:clamp(90px,11vw,170px) max(4vw,16px)}
+.ds-l h2{font-size:clamp(46px,5.6vw,100px);line-height:.92;margin-bottom:clamp(24px,4vw,50px)}
+.ds-list{list-style:none;border-top:1px solid var(--line)}
+.ds-list li{border-bottom:1px solid var(--line)}
+.ds-list a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:clamp(18px,2.2vw,30px) 0;color:var(--mute);transition:color .5s}
+.ds-list a b{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.2vw,58px);line-height:1;letter-spacing:-.02em;transition:transform .8s var(--ease)}
+.ds-list a small{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.ds-list li.on a,.ds-list a:hover{color:var(--ink)}.ds-list li.on a b{transform:translateX(18px)}
+.ds-list li.on a span:first-child{color:var(--acc)}
+.ds-r{position:sticky;top:12vh;height:76vh;border-radius:22px;overflow:hidden}
+.ds-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease),transform 2.4s var(--ease);transform:scale(1.15)}
+.ds-r img.on{clip-path:inset(0 0 0 0);transform:scale(1)}
+.ds-r .lbl{position:absolute;left:22px;bottom:20px;z-index:2;color:#f6f0e6;font-size:12px;letter-spacing:.18em;text-transform:uppercase;background:rgba(4,5,8,.45);backdrop-filter:blur(8px);padding:9px 14px;border-radius:99px}
+/* process */
+.proc2{padding:0 max(4vw,16px) clamp(90px,11vw,160px)}
+.proc2 h2{font-size:clamp(46px,5.6vw,100px);line-height:.92;margin-bottom:clamp(30px,4vw,60px)}
+.p2g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,30px)}
+.p2g div{position:relative;padding-top:26px}
+.p2g div::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--line2)}
+.p2g div::after{content:"";position:absolute;left:0;top:0;height:1px;width:100%;background:var(--acc);transform:scaleX(var(--p,0));transform-origin:left}
+.p2g b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(50px,5vw,90px);line-height:1;color:var(--acc);margin-bottom:14px}
+.p2g h3{font-size:24px;margin-bottom:8px}.p2g p{color:var(--mute);font-size:14.5px}
+/* journal */
+.jour{padding:0 max(4vw,16px) clamp(90px,11vw,160px)}
+.jour .fh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,50px)}
+.jour h2{font-size:clamp(46px,5.6vw,100px);line-height:.92}
+.jg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(14px,1.6vw,24px)}
+.jc{display:block;text-align:left;color:var(--ink)}.jc .ph{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;margin-bottom:16px}.jg .jc:first-child .ph{aspect-ratio:5/5}
+.jc img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}.jc:hover img{transform:scale(1.07)}
+.jc .k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}.jc h3{font-size:clamp(24px,2vw,34px);line-height:1.1;margin:8px 0}.jc p{color:var(--mute);font-size:14px;max-width:40ch}
+@media(max-width:900px){.dist{grid-template-columns:1fr}.ds-r{position:relative;top:0;height:52svh;order:-1}.p2g{grid-template-columns:1fr 1fr}.jg{grid-template-columns:1fr}.jg .jc .ph{aspect-ratio:16/11}
+ .dw-track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory}.dwp{width:82vw;scroll-snap-align:start}.dwp .ph,.dwp.end{height:62svh}
+ .mani2{height:auto}.m2in{position:relative;height:auto;padding:90px 20px;display:block;text-align:center}.m2in .num{position:relative;top:auto;left:auto;transform:none;justify-content:center;margin-bottom:22px}.ds-list a{grid-template-columns:34px 1fr}.ds-list a small{grid-column:2}.m2f{display:none}.m2t .w{opacity:1}
+ .zoomg{height:auto}.zg-stk{position:relative;height:auto}.zg-grid{position:relative;height:110vw;gap:6px;padding:6px}.zg-cap{position:relative;padding:40px 16px 70px;color:var(--ink)}.zg-cap h2{text-shadow:none}.zg-shade{display:none}.hmq{display:none}}
+</style>
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta property="og:image" content="https://marea-residences-webtomate.pages.dev/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://marea-residences-webtomate.pages.dev/og-image.jpg"><style id="x-fix-v1">@media(max-width:600px){.bh-steps{right:74px!important}.bh-steps li b{display:none}.bh-steps li{padding:8px 7px!important;font-size:9px!important;letter-spacing:.04em!important}}</style>
+<style id="xhero-css">
+.xhero{position:relative;z-index:4;height:100svh;min-height:620px;overflow:hidden;background:#05070a;color:#f6f0e6;isolation:isolate}
+.xh-media{position:absolute;inset:-4%;z-index:0;will-change:transform}
+.xh-media img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;transform-origin:50% 60%;display:block}
+.xhero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(5,7,10,.58) 0%,rgba(5,7,10,.2) 45%,transparent 65%),radial-gradient(110% 85% at 72% 38%,transparent 0 32%,rgba(5,7,10,.5) 78%),linear-gradient(180deg,rgba(5,7,10,.62) 0%,rgba(5,7,10,.06) 28%,rgba(5,7,10,.2) 58%,rgba(5,7,10,.94) 100%)}
+.xh-sheen{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(228,192,122,.11) 50%,transparent 58%);background-size:260% 100%;animation:xhs 10s ease-in-out infinite;mix-blend-mode:screen}
+@keyframes xhs{0%{background-position:130% 0}55%,100%{background-position:-70% 0}}
+.xh-in{position:absolute;z-index:3;left:max(4vw,16px);right:max(4vw,16px);bottom:clamp(130px,20vh,200px);max-width:1040px}
+.xhero .xh-k{color:#e4c07a}
+.xhero .xh-k i{background:#e4c07a}
+.xh-h{font-size:clamp(54px,9.2vw,166px);line-height:.9;margin:20px 0 24px;letter-spacing:-.025em;perspective:800px}
+.xh-h .ln{display:block;overflow:hidden;padding:.14em .04em .1em 0;margin-top:-.14em}
+.xh-p{max-width:44ch;font-size:clamp(16px,1.25vw,19px);line-height:1.6;color:#d9d1c4}
+.xhero .hb{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.xhero .xh-ghost{background:rgba(246,240,230,.08);border:1px solid rgba(246,240,230,.36);color:#f6f0e6;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.xh-foot{position:absolute;z-index:3;left:max(4vw,16px);right:max(4vw,16px);bottom:clamp(24px,5vh,44px);display:flex;gap:clamp(22px,4vw,70px);align-items:end;border-top:1px solid rgba(246,240,230,.18);padding-top:18px}
+.xh-foot>div{display:grid;gap:5px}
+.xh-foot b{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,44px);color:#f6f0e6;line-height:1}
+.xh-foot span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#bdb3a3}
+.xh-cue{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#d9d1c4;text-decoration:none}
+.xh-cue i{display:block;width:1px;height:44px;background:linear-gradient(#e4c07a,transparent);animation:xhc 2.4s ease-in-out infinite}
+@keyframes xhc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+html.xh-on header.site:not(.solid){--ink:#f6f0e6;--mute:#d9cfbf;--line:rgba(246,240,230,.22);--line2:rgba(246,240,230,.38);--glass:rgba(7,9,13,.32);--bg:rgba(7,9,13,.35);color:#f6f0e6}
+html.xh-on header.site:not(.solid) .logo,html.xh-on header.site:not(.solid) nav a{color:#f6f0e6}
+html.xh-on header.site:not(.solid) .wt-lx,html.xh-on header.site:not(.solid) .wt-lx>.wt-lb{color:#f6f0e6!important;background:rgba(7,9,13,.3)!important;border-color:rgba(246,240,230,.35)!important}
+@media(max-width:700px){.xh-media img{object-position:58% 50%}.xh-in{bottom:128px}.xh-foot{right:78px;gap:20px}.xh-foot>div:nth-child(3),.xh-cue{display:none}.xh-h{margin:16px 0 18px}}
+@media(prefers-reduced-motion:reduce){.xh-sheen,.xh-cue i{animation:none}}
+</style>
+<link rel="canonical" href="https://marea.webtomate.site/">
+<meta property="og:url" content="https://marea.webtomate.site/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "RealEstateAgent", "name": "Marea Estates", "url": "https://marea.webtomate.site/", "image": "https://marea.webtomate.site/og-image.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Dubai"}}]}</script>
+</head>
+<body class="nojs home" data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<div id="loader" aria-hidden="true"><div class="lw"><span>M</span><span>A</span><span>R</span><span>E</span><span>A</span></div><div class="pct"><span id="pct">0</span></div><div class="lline"><i></i></div></div>
+<div id="curtain" aria-hidden="true"><i></i><i></i><b>Marea</b></div>
+<div id="prog"></div>
+<header class="site">
+  <div class="l"><button class="pill glass" id="mbtn" aria-expanded="false" aria-controls="menu"><i class="bars"></i><span data-i18n="menu">Menu</span></button>
+    <nav class="main" aria-label="Main"><a href="residences.html" data-p="residences" data-label="Estates" data-i18n="estates">Estates</a><a href="residences.html#map" data-p="map" data-label="Map" data-i18n="map">Map search</a><a href="portal.html" data-p="portal" data-label="Portal" data-i18n="portal">Portal</a><button type="button" class="navbtn" data-open-concierge data-i18n="concierge">Concierge</button><a href="about.html" data-p="about" data-label="About" data-i18n="about">About</a><a href="contact.html" data-p="contact" data-label="Contact" data-i18n="contact">Contact</a></nav></div>
+  <a href="index.html" class="logo" data-label="Marea" aria-label="Marea home">MAREA</a>
+  <div class="r">
+    <button class="ico glass" id="lang" aria-label="Switch language"><b>ع</b></button>
+    <label class="cur glass"><span class="visually-hidden">Currency</span><select id="cur" aria-label="Currency"><option>AED</option><option>USD</option><option>GBP</option><option>EUR</option></select></label>
+    <button class="ico glass" id="mode" aria-label="Switch light or dark mode"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <a class="ico glass hide-m" href="residences.html#saved" aria-label="Saved estates" data-label="Your shortlist"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="badge" id="favCount">0</span></a>
+    <button class="pill cp hbook" type="button" data-book=""><span data-i18n="book">Book a viewing</span></button>
+  </div>
+</header>
+<div id="menu" role="dialog" aria-label="Site menu">
+  <button class="pill close" data-i18n="close">Close</button>
+  <nav>
+    <a href="index.html" data-img="lakenight" data-label="Marea"><span class="ser" data-i18n="home">Home</span></a>
+    <a href="residences.html" data-img="waterhouse" data-label="Estates"><span class="ser" data-i18n="estates">Estates</span></a>
+    <a href="residences.html#map" data-img="palmnight" data-label="Map"><span class="ser" data-i18n="map">Map search</span></a>
+    <a href="about.html" data-img="grand" data-label="About"><span class="ser" data-i18n="about">About</span></a>
+    <a href="contact.html" data-img="poolchairs" data-label="Contact"><span class="ser" data-i18n="contact">Contact</span></a>
+    <a href="portal.html" data-img="nightpool" data-label="Portal"><span class="ser" data-i18n="portal">Client portal</span></a>
+    <a href="communities.html" data-img="palmnight" data-label="Communities"><span class="ser">Communities</span></a><a href="valuation.html" data-img="villa-pool" data-label="Home valuation"><span class="ser">Home valuation</span></a><a href="journal.html" data-img="dubai-night" data-label="Journal"><span class="ser">Journal</span></a><div class="mfoot small"><span>+971 4 555 0177</span><span>private@marea-estates.ae</span><span>Bluewaters Island, Dubai</span></div>
+  </nav>
+  <div class="mimg"><img width="760" height="507" id="mimg" src="img/t/lakenight.webp" alt="" loading="lazy"></div>
+</div>
+<main id="main">
+<section class="xhero" id="xhero" aria-labelledby="xh-t">
+<div class="xh-media"><img width="2400" height="1599" src="img/hero-villa.webp" alt="A modern villa with a long lit pool at twilight" fetchpriority="high" decoding="async"></div>
+<div class="xh-sheen" aria-hidden="true"></div>
+<div class="xh-in">
+<p class="num xh-k">Waterfront estates<i></i>Dubai</p>
+<h1 class="ser xh-h" id="xh-t"><span class="ln"><span>Homes that</span></span><span class="ln"><span class="cop">read the tide</span></span></h1>
+<p class="xh-p">Twelve private waterfront estates in Dubai, chosen by our partners and shown only by appointment.</p>
+<div class="hb"><a class="pill cp" href="residences.html" data-label="Estates">Explore the estates</a><button class="pill xh-ghost" type="button" data-book="">Book a private viewing</button></div>
+</div>
+<div class="xh-foot">
+<div><b data-xc="4.1" data-d="1">4.1</b><span>AED billion advised</span></div>
+<div><b data-xc="12">12</b><span>Estates at a time</span></div>
+<div><b data-xc="23">23</b><span>Hours to a viewing</span></div>
+<a class="xh-cue" href="#story">Scroll to watch a home being built<i></i></a>
+</div>
+</section>
+<canvas id="scene" aria-hidden="true"></canvas>
+<section class="story" id="story" aria-label="From a line to a home">
+  <div class="stk">
+    <div class="bh-top"><p class="num">From a line<i></i>to a home</p><p class="bh-pct"><b id="pct2">000</b><small>% complete</small></p></div>
+    <div class="bh-cap" id="bhc"><article class="bc" data-i="0"><h2><span class="ln"><span>Every home begins</span></span><span class="ln"><span>as a <span class="cop">single line</span></span></span></h2><p>Scroll, and watch an estate rise the way our partners first see it: on paper.</p></article><article class="bc" data-i="1"><h2><span class="ln"><span>Structure,</span></span><span class="ln"><span><span class="cop">poured and squared</span></span></span></h2><p>Concrete, steel and proportions that will outlast every trend.</p></article><article class="bc" data-i="2"><h2><span class="ln"><span>Stone, glass</span></span><span class="ln"><span><span class="cop">and water</span></span></span></h2><p>Every material chosen for the Gulf: its light, its heat and its salt.</p></article><article class="bc" data-i="3"><h2><span class="ln"><span>Finished,</span></span><span class="ln"><span><span class="cop">and ready for you</span></span></span></h2><p>Twelve waterfront estates in Dubai, chosen and shown privately by our partners.</p><div class="hb"><a class="pill cp" href="residences.html" data-label="Estates" data-i18n="explore2">Explore the estates</a><button class="pill" type="button" data-book="" data-i18n="book">Book a viewing</button></div></article></div>
+    <div class="bh-lv" id="bhlv" aria-hidden="true"><div class="lv" data-q="0.835"><span>+0.00 m</span><em>Foundation</em></div><div class="lv" data-q="0.46"><span>+3.40 m</span><em>Pergola</em></div><div class="lv" data-q="0.247"><span>+6.80 m</span><em>Upper roof</em></div><div class="lv" data-q="0.173"><span>+7.90 m</span><em>Parapet</em></div></div>
+    <ol class="bh-steps" id="bhs"><li><b>01</b>Drawing</li><li><b>02</b>Structure</li><li><b>03</b>Materials</li><li><b>04</b>Handover</li></ol>
+    <div class="scrollcue" aria-hidden="true"><i></i></div>
+    <span id="hudt" hidden></span><button id="sound" hidden></button>
+  </div>
+</section>
+<div class="after">
+<section class="mani2" id="mani2" aria-label="About Marea">
+  <div class="m2in"><p class="num">Marea<i></i>Since 2008</p>
+    <p class="m2t" id="m2t">We represent twelve homes on the water at a time. Each one is visited by a partner, filmed at first light and after dark, priced against the last sale on its street, and shown only to people we have spoken to.</p>
+    <img width="1200" height="800" class="m2f a" src="img/t/villa-pool.webp" alt="" loading="lazy"><img width="900" height="1200" class="m2f b" src="img/t/rooftop-pool.webp" alt="" loading="lazy"><img width="1200" height="800" class="m2f c" src="img/t/cliffpool.webp" alt="" loading="lazy"><img width="760" height="428" class="m2f d" src="img/t/suite.webp" alt="" loading="lazy"></div>
+</section>
+<section class="feat" aria-labelledby="ftit">
+  <div class="fh"><h2 id="ftit" data-split><span class="ln"><span>Featured</span></span><span class="ln"><span class="cop">estates</span></span></h2><p class="small" style="max-width:34ch">Open an estate to see it, book it or add it to a side-by-side comparison.</p></div>
+  <div class="acc" id="acc"></div>
+</section>
+<section class="dayw" id="dayw" aria-labelledby="dwtit">
+  <div class="dw-h"><h2 id="dwtit" data-split><span class="ln"><span>A day</span></span><span class="ln"><span class="cop">on the water</span></span></h2><p class="small" style="max-width:36ch">What living in a Marea home looks like, hour by hour. Scroll to follow the light.</p></div>
+  <div class="dw-bar"><i id="dwbar"></i></div>
+  <div class="dw-track" id="dwt">
+    <article class="dwp"><div class="ph"><img width="2000" height="1333" src="img/villa-sky.webp" alt="A white villa with a long reflecting pool" loading="lazy"></div><div class="tx"><p class="tm">07:00</p><h3>First swim</h3><p>Pools set along the house, so the morning light runs the length of the water.</p></div></article>
+    <article class="dwp"><div class="ph"><img width="2000" height="1333" src="img/yacht.webp" alt="A motor yacht at its berth" loading="lazy"></div><div class="tx"><p class="tm">11:00</p><h3>From the jetty</h3><p>Private berths up to thirty metres, ten minutes by boat to the open Gulf.</p></div></article>
+    <article class="dwp"><div class="ph"><img width="2000" height="1333" src="img/villa-court.webp" alt="A courtyard pool between two wings of a villa" loading="lazy"></div><div class="tx"><p class="tm">14:00</p><h3>Shade and stone</h3><p>Deep overhangs, courtyards and pale stone keep the house cool through the afternoon.</p></div></article>
+    <article class="dwp"><div class="ph"><img width="1500" height="2000" src="img/rooftop-pool.webp" alt="A rooftop pool at sunset between towers" loading="lazy"></div><div class="tx"><p class="tm">18:40</p><h3>Golden hour</h3><p>Every estate we take on faces west. Sunset is part of the price.</p></div></article>
+    <article class="dwp"><div class="ph"><img width="2000" height="1334" src="img/cliffpool.webp" alt="A lit infinity pool at twilight" loading="lazy"></div><div class="tx"><p class="tm">21:00</p><h3>Dinner by the water</h3><p>Terraces lit low, so the sea stays the brightest thing in view.</p></div></article>
+    <article class="dwp"><div class="ph"><img width="2000" height="1335" src="img/dubai-night.webp" alt="Dubai skyline at night" loading="lazy"></div><div class="tx"><p class="tm">23:00</p><h3>The city, still awake</h3><p>Downtown is twenty minutes away, and never feels close.</p></div></article>
+    <article class="dwp end"><div><p class="num" style="justify-content:center">Your day<i></i>Your home</p><h3>See one in person</h3><p class="small" style="margin:12px auto 22px;max-width:28ch">Viewings by the water, at the hour you choose.</p><button class="pill cp" type="button" data-book="">Book a viewing</button></div></article>
+  </div>
+</section>
+<section class="zoomg" id="zoomg" aria-label="The collection">
+  <div class="zg-stk"><div class="zg-grid" id="zgg"><div><img width="1200" height="801" src="img/t/villa-bodrum.webp" alt="" loading="lazy"></div><div><img width="1200" height="800" src="img/t/villa-blue.webp" alt="" loading="lazy"></div><div><img width="1200" height="800" src="img/t/villa-entry.webp" alt="" loading="lazy"></div><div><img width="1200" height="919" src="img/t/salon-chandelier.webp" alt="" loading="lazy"></div><div class="zc"><img width="2000" height="1333" src="img/villa-stars.webp" alt="A stone villa above its infinity pool under the stars" loading="lazy"></div><div><img width="1200" height="800" src="img/t/villa-pool.webp" alt="" loading="lazy"></div><div><img width="1200" height="900" src="img/t/salon-cream.webp" alt="" loading="lazy"></div><div><img width="1200" height="800" src="img/t/villa-court.webp" alt="" loading="lazy"></div><div><img width="1200" height="800" src="img/t/salon-wood.webp" alt="" loading="lazy"></div></div>
+    <div class="zg-shade"></div>
+    <div class="zg-cap"><div><h2>Twelve homes.<br><span class="cop">One standard.</span></h2><p>Visited · Filmed · Priced · Shown privately</p></div></div></div>
+</section>
+<section class="dist" id="dist" aria-labelledby="dstit">
+  <div class="ds-l"><p class="num">Where we work<i></i>Six waterfronts</p><h2 id="dstit" data-split><span class="ln"><span>Know the</span></span><span class="ln"><span class="cop">shoreline</span></span></h2><ul class="ds-list" id="dsl"></ul></div>
+  <div class="ds-r" id="dsr"><span class="lbl" id="dslb"></span></div>
+</section>
+<section class="mapt" aria-labelledby="mtit">
+  <div><p class="num">Map search<i></i>Live listings</p><h2 id="mtit" data-split><span class="ln"><span>Search by</span></span><span class="ln"><span class="cop">the water</span></span></h2><p class="small" style="max-width:40ch">Every estate on one map of the coast, from Bluewaters to the Creek. Hover a pin to preview it.</p><a class="pill cp" href="residences.html#map" data-label="Map" style="margin-top:22px">Open map search</a>
+    <div class="mhov" id="mhov"></div></div>
+  <div class="mw" id="minimap"></div>
+</section>
+<section class="cgb" aria-labelledby="ctit">
+  <div><p class="num" style="color:#e4c07a">Concierge<i style="background:#e4c07a"></i>Always on</p><h2 id="ctit" data-split><span class="ln"><span>Ask like you</span></span><span class="ln"><span><span class="cop">would ask us</span></span></span></h2><p>The Marea concierge reads our live listings. Ask for a place, a size or a budget, compare estates or book a viewing in the same conversation, in English or Arabic.</p>
+    <div class="ex"><button data-open-concierge="Villa on the Palm under 80 million">Villa on the Palm under 80M</button><button data-open-concierge="Penthouse with a marina view">Penthouse with a marina view</button><button data-open-concierge="How do I buy in Dubai?">How do I buy in Dubai?</button></div></div>
+  <div class="chatdemo" id="chatdemo" aria-hidden="true"></div>
+</section>
+<div class="nums" data-reveal="kids"><div><b data-count="4.2" data-d="1">4.2</b><span>AED billion advised</span></div><div><b data-count="12">12</b><span>Estates at a time</span></div><div><b data-count="24">24</b><span>Hours to a private viewing</span></div><div><b data-count="38">38</b><span>Nationalities among our clients</span></div></div>
+<section class="proc2" aria-labelledby="p2tit">
+  <p class="num">How we work<i></i>Four steps</p>
+  <h2 id="p2tit" data-split><span class="ln"><span>From first call</span></span><span class="ln"><span class="cop">to the keys</span></span></h2>
+  <div class="p2g" id="p2g">
+    <div><b>01</b><h3>A private brief</h3><p>One conversation with a partner: how you live, where, and the budget. No forms.</p></div>
+    <div><b>02</b><h3>Your shortlist</h3><p>Within a week, four to six estates, filmed by day and night, some never listed.</p></div>
+    <div><b>03</b><h3>Viewings by water</h3><p>We arrive by boat when we can, or walk you through on a live video call.</p></div>
+    <div><b>04</b><h3>Offer to keys</h3><p>Negotiation, Form F, developer NOC and transfer at the Land Department, all handled.</p></div>
+  </div>
+</section>
+<section class="jour" aria-labelledby="jtit">
+  <div class="fh"><h2 id="jtit" data-split><span class="ln"><span>Notes from</span></span><span class="ln"><span class="cop">the shore</span></span></h2><p class="small" style="max-width:34ch">Short answers to what buyers ask us most. Tap one to ask the concierge.</p></div>
+  <div class="jg">
+    <button class="jc" type="button" data-open-concierge="What are waterfront prices doing in Dubai?"><div class="ph"><img width="1200" height="801" src="img/t/dubai-night.webp" alt="Dubai at night" loading="lazy"></div><span class="k">Market · 4 min</span><h3>Waterfront prices this year</h3><p>Why homes on the water hold their value better than the rest of the city.</p></button>
+    <button class="jc" type="button" data-open-concierge="How does the Golden Visa work for property buyers?"><div class="ph"><img width="1200" height="800" src="img/t/villa-entry.webp" alt="Entrance of a modern villa" loading="lazy"></div><span class="k">Residency · 3 min</span><h3>The Golden Visa, simply</h3><p>What a property purchase gives you, and what it does not.</p></button>
+    <button class="jc" type="button" data-open-concierge="What should I check before buying off-plan?"><div class="ph"><img width="1200" height="800" src="img/t/tower-view.webp" alt="City lights seen from a high window" loading="lazy"></div><span class="k">Buying · 5 min</span><h3>Off-plan, carefully</h3><p>Escrow, payment plans and the clauses worth reading twice.</p></button>
+  </div>
+</section>
+</div>
+<script>
+/* MAREA hero v6 — "From a line to a home": a real villa is drawn, structured, clad and handed over as you scroll.
+   One photograph, its line drawing and sky mask; everything else happens in the shader. */
+(()=>{const cv=document.getElementById("scene");let gl=null;try{gl=cv.getContext("webgl",{antialias:false,alpha:false,powerPreference:"high-performance"})}catch(e){}
+if(!gl){document.documentElement.classList.add("nogl-h");window.SCENE=null;return}
+const mob=innerWidth<800;
+const vs="attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}";
+const fs=`precision highp float;varying vec2 v;uniform sampler2D tP,tL;uniform vec2 res,ir,m;uniform vec4 rc;uniform float s,tm,dk;uniform vec3 bg,ink,acc;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),u=fract(p);u=u*u*(3.-2.*u);return mix(mix(h(i),h(i+vec2(1,0)),u.x),mix(h(i+vec2(0,1)),h(i+1.),u.x),u.y);}
+float R(float a,float b,float x){return clamp((x-a)/(b-a),0.,1.);}
+void main(){vec2 uv=vec2(v.x,1.-v.y);
+  vec2 q=(uv-rc.xy)/rc.zw+(m-.5)*vec2(-.01,.007);float inside=step(0.,q.x)*step(q.x,1.)*step(0.,q.y)*step(q.y,1.);
+  vec3 P=texture2D(tP,clamp(q,.001,.999)).rgb;vec3 Lt=texture2D(tL,clamp(q,.001,.999)).rgb;float E=Lt.r*inside,SK=mix(1.,Lt.g,inside),B=1.-SK;
+  float hb=1.-q.y,nz=n(q*vec2(30.,10.))*.035;
+  float f1=R(.03,.34,s)*1.12-.04,f2=R(.30,.58,s)*1.12-.04,f3=R(.55,.82,s)*1.12-.04,fs=R(.79,.96,s);
+  /* paper with a fine grid */
+  vec2 gp=uv*res/ (min(res.x,res.y)/18.);vec2 gd=abs(fract(gp)-.5);float grid=smoothstep(.49,.5,max(gd.x,gd.y));
+  vec3 paper=bg+ (ink-bg)*grid*.045;vec3 col=paper;
+  float lv=step(hb,f1+nz)*B,cv2=step(hb,f2+nz*.6)*B,mv=step(hb,f3+nz*.5)*B;
+  float lum=dot(P,vec3(.299,.587,.114));vec3 clay=mix(vec3(.93,.92,.9),vec3(1.,.99,.97),lum)*(.72+.38*lum);if(dk>.5)clay*=.8;
+  col=mix(col,ink,E*lv*.9);/* ghost sketch */col=mix(col,ink,E*B*(1.-lv)*.34*(1.-step(.001,f3)));
+  col=mix(col,clay,cv2);col=mix(col,ink,E*cv2*(1.-mv)*.35);
+  /* scaffold hatch just under the structure front */
+  float band=step(f2-.06,hb)*step(hb,f2)*B*step(.001,f2)*step(f2,1.);col=mix(col,ink,band*step(.82,fract((q.x+q.y*.6)*90.))*.35);
+  vec3 photo=P;float pl=dot(photo,vec3(.299,.587,.114));photo=mix(photo,photo*vec3(1.05,1.,.92),smoothstep(.4,1.,pl)*.25*s);
+  col=mix(col,photo,mv);
+  /* glowing build fronts */
+  float g1=exp(-abs(hb-f1)*120.)*B*step(.001,f1)*step(f1,1.02)*(1.-mv),g2=exp(-abs(hb-f2)*110.)*B*step(.001,f2)*step(f2,1.02),g3=exp(-abs(hb-f3)*90.)*B*step(.001,f3)*step(f3,1.02);
+  col+=acc*(g1*.55+g2*.7+g3*.8);
+  /* sky arrives last, from the top down */
+  float sv=SK*inside*smoothstep(0.,.1,fs*1.25-q.y);col=mix(col,P,sv);
+  /* sparks along the material front */
+  float sp=step(.996,h(floor(q*vec2(500.,300.))+floor(tm*12.)))*exp(-abs(hb-f3)*60.)*B*step(.001,f3)*step(f3,1.);col+=acc*sp*1.4;
+  float vg=smoothstep(1.35,.4,length((uv-.5)*vec2(1.,.9))*1.3);col*=mix(1.,mix(.72,1.,vg),smoothstep(.75,1.,s));
+  col+=(h(uv*res+fract(tm))-.5)*.022;gl_FragColor=vec4(col,1.);}`;
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.warn(gl.getShaderInfoLog(o));return o},pg=gl.createProgram();
+gl.attachShader(pg,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pg,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pg);
+if(!gl.getProgramParameter(pg,gl.LINK_STATUS)){document.documentElement.classList.add("nogl-h");window.SCENE=null;return}
+gl.useProgram(pg);const Bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,Bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+const L=gl.getAttribLocation(pg,"p");gl.enableVertexAttribArray(L);gl.vertexAttribPointer(L,2,gl.FLOAT,false,0,0);
+const U={};["tP","tL","res","ir","m","rc","s","tm","dk","bg","ink","acc"].forEach(k=>U[k]=gl.getUniformLocation(pg,k));
+const tex=im=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);
+  [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(p=>gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR));[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(p=>gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE));return t};
+const st={s:0};const RC=[0,0,1,1];const sst=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)};
+function rect(){const ra=innerWidth/innerHeight,ia=IR[0]/IR[1],mobi=innerWidth<900;let aw=mobi?.94:.64,ah=aw*ra/ia,acx=mobi?.5:.63,acy=mobi?.62:.57;let bw,bh;if(mobi&&ra<1){bw=1;bh=bw*ra/ia}else if(ra>ia){bw=1;bh=ra/ia}else{bh=1;bw=ia/ra}bw*=1.02;bh*=1.02;
+  const k=sst(.79,.95,st.s),dr=(1-k)*.012*Math.sin(st.s*6.283);const w=aw+(bw-aw)*k,h=ah+(bh-ah)*k,cx=acx+(.5-acx)*k,cy=acy+((mobi&&ra<1?.6:.5)-acy)*k+dr;RC[0]=cx-w/2;RC[1]=cy-h/2;RC[2]=w;RC[3]=h}let ready=0,tP,tL,IR=[1,1],mx=.5,my=.5,tx=.5,ty=.5,vis=true,fr=0;let C={bg:[.97,.95,.92],ink:[.06,.08,.1],acc:[.78,.6,.3],dk:0};
+const hex=c=>{const m=(c||"").trim().match(/^#?([0-9a-f]{6})$/i);if(!m)return null;const n=parseInt(m[1],16);return[(n>>16&255)/255,(n>>8&255)/255,(n&255)/255]};
+const readC=()=>{const cs=getComputedStyle(document.documentElement);C.bg=hex(cs.getPropertyValue("--bg"))||C.bg;C.ink=hex(cs.getPropertyValue("--ink"))||C.ink;C.acc=hex(cs.getPropertyValue("--acc"))||C.acc;C.dk=document.documentElement.dataset.mode==="dark"?1:0};
+function size(){const d=Math.min(devicePixelRatio,mob?1.5:1.75);cv.width=Math.round(innerWidth*d);cv.height=Math.round(innerHeight*d);gl.viewport(0,0,cv.width,cv.height)}
+addEventListener("pointermove",e=>{tx=e.clientX/innerWidth;ty=e.clientY/innerHeight},{passive:true});
+const t0=performance.now();
+function draw(){if(!ready||!vis||document.hidden)return;if(fr++%30===0)readC();mx+=(tx-mx)*.04;my+=(ty-my)*.04;
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tP);gl.uniform1i(U.tP,0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tL);gl.uniform1i(U.tL,1);
+  gl.uniform2f(U.res,cv.width,cv.height);gl.uniform2fv(U.ir,IR);rect();gl.uniform4fv(U.rc,RC);gl.uniform2f(U.m,mx,my);gl.uniform1f(U.s,st.s);gl.uniform1f(U.tm,(performance.now()-t0)/1000);
+  gl.uniform1f(U.dk,C.dk);gl.uniform3fv(U.bg,C.bg);gl.uniform3fv(U.ink,C.ink);gl.uniform3fv(U.acc,C.acc);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+const ld=src=>new Promise(r=>{const im=new Image();im.decoding="async";im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
+Promise.all([ld(`img/b/house${mob?"-m":""}.webp`),ld("img/b/lines.png")]).then(([a,b])=>{if(!a||!b){document.documentElement.classList.add("nogl-h");return}
+  try{tP=tex(a);tL=tex(b);if(gl.getError()!==gl.NO_ERROR)throw 0}catch(e){document.documentElement.classList.add("nogl-h");const fb=document.createElement("div");fb.setAttribute("aria-hidden","true");cv.removeAttribute("id");cv.style.display="none";fb.id="scene";cv.after(fb);return}IR=[a.width,a.height];readC();size();addEventListener("resize",size);ready=1;cv.classList.add("on");
+  const loop=()=>{draw();requestAnimationFrame(loop)};window.gsap?gsap.ticker.add(draw):loop()});
+document.addEventListener("DOMContentLoaded",()=>new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(document.getElementById("story")));
+/* where a point of the photo lands on screen (for the level markers) */
+window.SCENE={st,ready:true,toScreen(qy){rect();return (RC[1]+qy*RC[3])*innerHeight},rightEdge(){rect();return (RC[0]+RC[2])}};
+})();
+</script>
+</main>
+<section class="cta wrap" aria-labelledby="ctah">
+  <div class="ctop"><p class="num"><span data-i18n="pv">Private viewings</span><i></i><span data-i18n="byapp">By appointment</span></p>
+    <h2 id="ctah" data-split><span class="ln"><span data-i18n="cta1">Step aboard</span></span><span class="ln"><span><span class="cop" data-i18n="cta2">before the tide turns</span></span></span></h2></div>
+  <div class="clinks">
+    <a href="#" data-book=""><span class="k">01</span><span class="t" data-i18n="c1">Book a private viewing</span><span class="d" data-i18n="c1d">Choose a day and time, in person or on video</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="#" data-open-concierge=""><span class="k">02</span><span class="t" data-i18n="c2">Ask the concierge</span><span class="d" data-i18n="c2d">Instant answers on homes, prices and buying in Dubai</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="contact.html"><span class="k">03</span><span class="t" data-i18n="c3">Write to a partner</span><span class="d">private@marea-estates.ae</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+<footer class="site">
+  <div class="ftop wrap">
+    <div><p class="fbig" data-i18n="fbig">Waterfront estates in Dubai, advised by partners, not agents.</p><form class="news" id="nl" novalidate><input type="email" placeholder="Your email for the Marea letter" aria-label="Email address"><button class="pill" type="submit" style="border:0;padding:0 6px" data-i18n="join">Join</button></form></div>
+    <div class="fg">
+      <div><h4 data-i18n="explore">Explore</h4><a href="residences.html" data-i18n="estates">Estates</a><a href="residences.html#map" data-i18n="map">Map search</a><a href="residences.html#saved" data-i18n="shortlist">Your shortlist</a><a href="#" data-open-compare data-i18n="compare">Compare</a><a href="communities.html">Communities</a><a href="valuation.html">Home valuation</a></div>
+      <div><h4 data-i18n="company">Company</h4><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact">Contact</a><a href="portal.html" data-i18n="portal">Client portal</a><a href="admin.html" data-i18n="partners">Partner login</a><a href="journal.html">Journal</a></div>
+      <div><h4 data-i18n="office">Office</h4><p>Bluewaters Island<br>Dubai, UAE</p><p class="clock">Dubai <b id="clock">--:--</b></p></div>
+    </div>
+  </div>
+  <div class="giant" aria-hidden="true"><span>M</span><span>A</span><span>R</span><span>E</span><span>A</span></div>
+  <div class="legal wrap"><span>© 2026 Marea Estates. Demonstration website: brand, listings, prices and people are samples. Photography: Unsplash.</span><span>Design and build by Webtomate</span><button id="totop" type="button">Back to top ↑</button></div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CustomEase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/site.js?v=d10"></script>
+<script src="assets/marea.js"></script>
+<script>
+{
+const {$,$$}=SITE,A=MAREA,U=MAREA_UI;
+/* featured accordion */
+function acc(){const F=A.homes.filter(h=>h.feat).slice(0,5);if(F.length<3)F.push(...A.homes.filter(h=>!h.feat).slice(0,5-F.length));
+  $("#acc").innerHTML=F.map((h,i)=>`<article class="ap${i?"":" on"}" tabindex="0" data-id="${h.id}" aria-label="${U.esc(h.n)}"><img src="img/${h.img[0]}.webp" alt="${U.esc(h.n)}, ${U.esc(h.d)}" loading="lazy"><span class="no">0${i+1}</span><span class="vt">${U.esc(h.n)}</span>
+   <div class="in"><p class="k">${U.esc(h.d)} · ${U.esc(h.tag)}</p><h3>${U.esc(h.n)}</h3><div class="row"><div><p class="sp"><span>${h.b} bedrooms</span><span>${h.a.toLocaleString("en-US")} sq ft</span><span style="color:#e4c07a">${A.short(h.p)}</span></p></div>
+   <div class="bt"><a class="pill cp" href="residence.html#${h.id}" data-label="${U.esc(h.n)}">View estate</a><button class="pill" type="button" data-book="${h.id}">Book</button><button class="pill cmp" type="button" data-id="${h.id}">Compare</button></div></div></div></article>`).join("");
+  $$(".ap").forEach(p=>{const on=()=>{if(p.classList.contains("on"))return;$$(".ap").forEach(x=>x.classList.toggle("on",x===p))};p.addEventListener("mouseenter",()=>matchMedia("(hover:hover)").matches&&on());p.addEventListener("click",e=>{if(!e.target.closest("a,button"))on()});p.addEventListener("focus",on)})}
+acc();
+/* map teaser */
+function mini(){U.mapSVG($("#minimap"),A.homes,{onPin:id=>location.href="residence.html#"+id,onHover:id=>{const h=A.homes.find(x=>x.id===id);$("#mhov").innerHTML=`<img src="img/t/${h.img[0]}.webp" alt=""><div><b class="ser" style="font-size:24px">${U.esc(h.n)}</b><p class="small">${U.esc(h.d)} · ${h.b} bd · ${A.short(h.p)}</p></div>`}})}
+mini();document.addEventListener("marea:data",()=>{acc();mini()});
+/* concierge demo that types itself */
+const demo=[["me","A villa on the Palm with a pool, under 80 million"],["bot","I found 2 villas on Palm Jumeirah under "+A.short(80e6)+":"],["res","harbour-light"],["res","palm-night-estate"],["bot","Shall I book a viewing or compare them side by side?"]];
+let played=false;function playDemo(){if(played)return;played=true;const box=$("#chatdemo");let i=0;(function next(){if(i>=demo.length)return;const [w,v]=demo[i++];let el;
+  if(w==="res"){const h=A.homes.find(x=>x.id===v);if(!h){next();return}el=document.createElement("div");el.className="res";el.innerHTML=`<img src="img/t/${h.img[0]}.webp" alt=""><span><b>${U.esc(h.n)}</b><small>${U.esc(h.d)} · ${h.b} bd · ${A.short(h.p)}</small></span>`}
+  else{el=document.createElement("div");el.className="b"+(w==="me"?" me":"");el.textContent=v}
+  box.appendChild(el);gsap.from(el,{y:16,opacity:0,duration:.5,ease:"power3.out"});setTimeout(next,w==="me"?900:650)})()}
+/* ambient sea sound, generated in the browser (no audio files) */
+let ac=null,gain=null;function sound(on){if(on&&!ac){ac=new (window.AudioContext||window.webkitAudioContext)();const len=ac.sampleRate*4,buf=ac.createBuffer(1,len,ac.sampleRate),d=buf.getChannelData(0);let last=0;for(let i=0;i<len;i++){const w=Math.random()*2-1;last=(last+.02*w)/1.02;d[i]=last*3.2}
+  const src=ac.createBufferSource();src.buffer=buf;src.loop=true;const lp=ac.createBiquadFilter();lp.type="lowpass";lp.frequency.value=520;const lfo=ac.createOscillator(),lg=ac.createGain();lfo.frequency.value=.11;lg.gain.value=320;lfo.connect(lg).connect(lp.frequency);
+  gain=ac.createGain();gain.gain.value=0;src.connect(lp).connect(gain).connect(ac.destination);src.start();lfo.start()}
+  if(!ac)return;ac.resume();gain.gain.cancelScheduledValues(ac.currentTime);gain.gain.linearRampToValueAtTime(on?.22:0,ac.currentTime+1.2);
+  $("#sound").classList.toggle("on",on);$("#sound").setAttribute("aria-pressed",on);$("#soundt").textContent=on?"Sound on":"Sound off"}
+$("#sound").addEventListener("click",()=>sound(!$("#sound").classList.contains("on")));
+/* Dubai clock in the HUD */
+const clk=()=>{try{return new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Dubai",hour:"2-digit",minute:"2-digit"}).format(new Date())}catch(e){return ""}};window.__hud=i=>{const e=$("#hudt");if(e)e.textContent="Dubai "+clk()+" GST · 0"+(i+1)+" / 04"};__hud(0);
+/* districts list */
+const DSI={"Jumeirah Bay":"lakenight","Palm Jumeirah":"palmnight","Dubai Harbour":"nightboat","Bluewaters Island":"rooftop-pool","Pearl Jumeirah":"waterhouse","Dubai Creek Harbour":"dubai-night"},DL=Object.keys(DSI);
+$("#dsl").innerHTML=DL.map((d,i)=>{const hs=A.homes.filter(h=>h.d===d),mn=hs.length?Math.min(...hs.map(h=>h.p)):0;return `<li><a href="residences.html"><span>0${i+1}</span><b>${d}</b><small>${hs.length?hs.length+(hs.length>1?" estates":" estate")+" · from "+A.short(mn):"On request"}</small></a></li>`}).join("");
+$("#dsr").insertAdjacentHTML("afterbegin",DL.map((d,i)=>`<img src="img/${DSI[d]}.webp" alt="${d}" loading="lazy" class="${i?"":"on"}">`).join(""));
+window.__dsOn=i=>{$$("#dsl li").forEach((l,k)=>l.classList.toggle("on",k===i));$$("#dsr img").forEach((m,k)=>m.classList.toggle("on",k===i));$("#dslb").textContent=DL[i]};__dsOn(0);
+$$("#dsl li").forEach((l,i)=>l.addEventListener("mouseenter",()=>__dsOn(i)));
+SITE.ready.push(S=>{
+  const SC=window.SCENE;if(!SC)document.body.classList.add("nogl");
+  const bcs=$$(".bc"),stp=$$("#bhs li"),lvs=$$("#bhlv .lv"),anim=window.gsap&&!S.static;let cur=-1;
+  function cap(i){if(i===cur)return;const prev=cur;cur=i;stp.forEach((l,k)=>{l.classList.toggle("on",k===i);l.classList.toggle("done",k<i)});
+    if(prev>=0){const c=bcs[prev];if(anim){gsap.killTweensOf(c.querySelectorAll(".ln>span,p,.hb"));gsap.to(c.querySelectorAll(".ln>span"),{yPercent:-112,duration:.5,stagger:.04,ease:"power3.in"});gsap.to(c.querySelectorAll("p,.hb"),{opacity:0,duration:.35,onComplete:()=>{if(cur!==prev)c.classList.remove("on")}})}else c.classList.remove("on")}
+    const c=bcs[i];c.classList.add("on");if(anim){gsap.killTweensOf(c.querySelectorAll(".ln>span,p,.hb"));gsap.fromTo(c.querySelectorAll(".ln>span"),{yPercent:112},{yPercent:0,duration:1.15,stagger:.08,ease:"expo.out",delay:prev>=0?.3:.1});gsap.fromTo(c.querySelectorAll("p,.hb"),{opacity:0,y:20},{opacity:1,y:0,duration:1,stagger:.08,ease:"expo.out",delay:prev>=0?.45:.3})}}
+  const upd=s=>{cap(s<.3?0:s<.56?1:s<.8?2:3);const pc=$("#pct2");if(pc)pc.textContent=String(Math.round(s*100)).padStart(3,"0");
+    const f1=Math.min(1,Math.max(0,(s-.03)/.31))*1.12-.04;lvs.forEach(l=>{const q=+l.dataset.q;l.classList.toggle("on",(1-q)<=f1&&s<.8);if(SC){l.style.top=SC.toScreen(q)+"px"}})};
+  const first=document.body.classList.contains("first");
+  const start=()=>{upd(SC?SC.st.s:1);if(anim)gsap.from(".bh-top,.bh-steps",{y:30,autoAlpha:0,stagger:.12,duration:1.3,ease:"expo.out",delay:.3})};
+  if(first){const o={v:0};gsap.timeline().to("#loader .lw span",{y:0,opacity:1,stagger:.05,duration:.8,ease:"expo.out"},0).to(o,{v:100,duration:1.0,ease:"power2.inOut",onUpdate:()=>{$("#pct").textContent=Math.round(o.v);gsap.set("#loader .lline i",{scaleX:o.v/100})}},0)
+    .to("#loader .lw span",{y:"-60%",opacity:0,stagger:.05,duration:.6,ease:"power2.in"},"+=.1").to("#loader",{autoAlpha:0,duration:.8},"-=.2").add(()=>{$("#loader").remove();start()})}
+  else setTimeout(start,250);
+  if(S.static||!SC){if(SC)SC.st.s=1;upd(1);return}
+  addEventListener("resize",()=>upd(SC.st.s));
+  gsap.timeline({scrollTrigger:{trigger:"#story",start:"top top",end:"bottom bottom",scrub:1.2}}).to(SC.st,{s:1,ease:"none",duration:.86,onUpdate:()=>upd(SC.st.s)}).to({},{duration:.14});
+  gsap.to(".bh-top,.bh-steps,.scrollcue",{autoAlpha:0,ease:"none",scrollTrigger:{trigger:".after",start:"top 95%",end:"top 60%",scrub:true}});
+  gsap.to("#scene",{opacity:0,ease:"none",scrollTrigger:{trigger:".after",start:"top 80%",end:"top 20%",scrub:true}});
+  ScrollTrigger.create({trigger:".cgb",start:"top 70%",once:true,onEnter:playDemo});
+  gsap.from(".ap",{y:60,opacity:0,stagger:.08,duration:1.2,ease:"expo.out",scrollTrigger:{trigger:"#acc",start:"top 85%"}});
+  gsap.from("#minimap",{clipPath:"inset(0 0 100% 0 round 16px)",duration:1.6,ease:"expo.inOut",scrollTrigger:{trigger:"#minimap",start:"top 85%"}});
+  /* ===== v3 sections ===== */
+  const m2=$("#m2t");if(m2&&!m2.dataset.done){m2.dataset.done=1;m2.innerHTML=m2.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(" ")}
+  const mm3=gsap.matchMedia();
+  mm3.add("(min-width:901px)",()=>{
+    const t=gsap.timeline({scrollTrigger:{trigger:"#mani2",start:"top top",end:"bottom bottom",scrub:.6}});
+    t.to("#m2t .w",{opacity:1,stagger:.05,ease:"none",duration:.4},0);
+    [["a",-240],["b",-420],["c",-300],["d",-180]].forEach(([k,y],i)=>t.fromTo(".m2f."+k,{y:-y*.5,clipPath:"inset(100% 0% 0% 0% round 14px)",rotate:i%2?4:-4},{y:y,clipPath:"inset(0% 0% 0% 0% round 14px)",rotate:0,ease:"none",duration:1},0));
+    const tr=$("#dwt"),dist=()=>tr.scrollWidth-innerWidth;
+    const tw=gsap.to(tr,{x:()=>-dist(),ease:"none",scrollTrigger:{trigger:"#dayw",start:"top top",end:()=>"+="+dist(),pin:true,scrub:1,invalidateOnRefresh:true,onUpdate:s=>gsap.set("#dwbar",{scaleX:s.progress})}});
+    $$(".dwp .ph img").forEach(im=>gsap.fromTo(im,{xPercent:-7},{xPercent:7,ease:"none",scrollTrigger:{trigger:im.closest(".dwp"),containerAnimation:tw,start:"left right",end:"right left",scrub:true}}));
+    $$(".dwp .tx").forEach(el=>gsap.from(el.children,{y:40,opacity:0,stagger:.08,ease:"expo.out",duration:1.1,scrollTrigger:{trigger:el.closest(".dwp"),containerAnimation:tw,start:"left 78%"}}));
+    const zg=$("#zgg"),zc=$("#zgg .zc"),zs=()=>Math.max(innerWidth/zc.offsetWidth,innerHeight/zc.offsetHeight)*1.03;
+    gsap.timeline({scrollTrigger:{trigger:"#zoomg",start:"top top",end:"bottom bottom",scrub:1,invalidateOnRefresh:true}})
+      .fromTo(zg,{scale:zs},{scale:1,ease:"power2.inOut",duration:1},0)
+      .fromTo("#zgg div:not(.zc) img",{opacity:0,scale:1.35},{opacity:1,scale:1,stagger:.03,duration:.5},.3)
+      .fromTo(".zg-shade",{opacity:0},{opacity:1,duration:.25},.72).fromTo(".zg-cap>div",{opacity:0,y:50},{opacity:1,y:0,duration:.25},.75);
+  });
+  $$("#dsl li").forEach((l,i)=>ScrollTrigger.create({trigger:l,start:"top 58%",end:"bottom 58%",onToggle:s=>s.isActive&&window.__dsOn&&__dsOn(i)}));
+  gsap.from("#dsl li",{x:-60,opacity:0,stagger:.07,duration:1.2,ease:"expo.out",scrollTrigger:{trigger:"#dsl",start:"top 85%"}});
+  gsap.fromTo("#dsr",{clipPath:"inset(12% 12% 12% 12% round 22px)"},{clipPath:"inset(0% 0% 0% 0% round 22px)",ease:"none",scrollTrigger:{trigger:"#dist",start:"top 85%",end:"top 25%",scrub:true}});
+  $$("#p2g>div").forEach(d=>gsap.fromTo(d,{"--p":0},{"--p":1,ease:"none",scrollTrigger:{trigger:"#p2g",start:"top 88%",end:"top 40%",scrub:true}}));
+  gsap.from("#p2g>div",{y:70,opacity:0,stagger:.1,duration:1.3,ease:"expo.out",scrollTrigger:{trigger:"#p2g",start:"top 86%"}});
+  gsap.from(".jc",{y:90,opacity:0,stagger:.12,duration:1.4,ease:"expo.out",scrollTrigger:{trigger:".jg",start:"top 86%"}});
+  ScrollTrigger.sort();ScrollTrigger.refresh();
+});
+}
+</script>
+<div class="cfab"><div class="cf-menu" id="cfmenu"><button type="button" class="cf-it cg" data-open-concierge=""><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></span><span><b>Ask the concierge</b><small>Instant answers, day and night</small></span></button><a class="cf-it wa" href="https://wa.me/97145550177?text=Hello%20Marea%2C%20I%27d%20like%20to%20arrange%20a%20private%20viewing." target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg></span><span><b>WhatsApp a partner</b><small>Usually replies in minutes</small></span></a><a class="cf-it sms" href="sms:+97145550177?&amp;body=Hello%20Marea%2C%20I%27d%20like%20to%20arrange%20a%20private%20viewing."><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><span><b>Text message</b><small>SMS +971 4 555 0177</small></span></a></div><span class="cf-tip">Talk to Marea</span><button class="cf-main mag" type="button" aria-expanded="false" aria-controls="cfmenu" aria-label="Contact Marea: concierge, WhatsApp or text message"><span class="f1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg></span><span class="f2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><span class="cx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><i class="cf-dot">3</i></button></div>
+<script src="assets/polish.js"></script>
+<script>/* Dec 2026: make sure the footer wordmark always rises into view */
+(function(){var g=document.querySelector('.giant');if(!g)return;addEventListener('load',function(){setTimeout(function(){window.ScrollTrigger&&ScrollTrigger.refresh()},400)});
+if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){setTimeout(function(){if(window.gsap)gsap.to(g.children,{yPercent:0,duration:1.2,stagger:.06,ease:'expo.out',overwrite:true});else[].forEach.call(g.children,function(s){s.style.transform='none'})},250);o.disconnect()}})},{threshold:.15}).observe(g)})();</script>
+<script src="wt-fab.js?v=ud1208" data-site="marea" defer></script>
+<script src="wt-tools.js?v=t5" data-langs="en,fr,es,zh-CN,de" data-mobile="float" defer></script>
+<!--x-nav-v1--><script>/* xhero v1 */(function(){var h=document.getElementById('xhero');if(!h)return;
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){document.documentElement.classList.toggle('xh-on',es[0].isIntersecting&&es[0].intersectionRatio>.25)},{threshold:[0,.25,.5]}).observe(h)}
+var started=false;function go(){if(started)return;started=true;var g=window.gsap;if(!g||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var img=h.querySelector('.xh-media img'),media=h.querySelector('.xh-media'),spans=h.querySelectorAll('.xh-h .ln>span'),chars=[];
+if(window.SplitText){spans.forEach(function(s){chars=chars.concat(SplitText.create(s,{type:'chars'}).chars)})}
+var tl=g.timeline({delay:.05});
+tl.fromTo(img,{scale:1.24,filter:'brightness(.35)'},{scale:1.04,filter:'brightness(1)',duration:2.8,ease:'expo.out'},0)
+.from(h.querySelector('.xh-k'),{opacity:0,y:16,duration:.9,ease:'power3.out'},.35)
+.from(chars.length?chars:spans,{yPercent:118,rotateX:-72,opacity:0,filter:'blur(8px)',transformOrigin:'50% 100%',stagger:.022,duration:1.35,ease:'expo.out'},.45)
+.from([h.querySelector('.xh-p'),h.querySelector('.hb')],{opacity:0,y:26,stagger:.12,duration:1,ease:'power3.out'},1.05)
+.from(h.querySelectorAll('.xh-foot>*'),{opacity:0,y:20,stagger:.08,duration:.9,ease:'power3.out'},1.25)
+.add(function(){g.to(img,{scale:1.11,duration:24,ease:'sine.inOut',yoyo:true,repeat:-1})});
+h.querySelectorAll('[data-xc]').forEach(function(b){var v=+b.dataset.xc,d=+(b.dataset.d||0),o={n:0};b.textContent=(0).toFixed(d);g.to(o,{n:v,duration:2.4,delay:1.4,ease:'power3.out',onUpdate:function(){b.textContent=o.n.toFixed(d)}})});
+if(window.ScrollTrigger){g.to(h.querySelector('.xh-in'),{yPercent:-26,opacity:0,ease:'none',scrollTrigger:{trigger:h,start:'top top',end:'bottom top',scrub:true}});
+g.to(media,{yPercent:12,ease:'none',scrollTrigger:{trigger:h,start:'top top',end:'bottom top',scrub:true}});ScrollTrigger.refresh()}
+if(matchMedia('(pointer:fine)').matches&&g.quickTo){var mx=g.quickTo(media,'x',{duration:1.4,ease:'power3'}),my=g.quickTo(media,'y',{duration:1.4,ease:'power3'});
+h.addEventListener('mousemove',function(e){mx((e.clientX/innerWidth-.5)*-22);my((e.clientY/innerHeight-.5)*-14)})}}
+function wait(){if(document.getElementById('loader'))return setTimeout(wait,100);go()}
+if(document.readyState==='complete')wait();else addEventListener('load',wait);setTimeout(go,6000)})();</script>
+<script src="wt-mobilefix.js?v=2" defer></script>
+</body>
+</html>
